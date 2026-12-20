@@ -188,7 +188,7 @@ const HeroSection = () => {
         <AnimatePresence mode="wait" initial={false}>
             <motion.span
                 key={state.key}
-                className={`absolute ${alignClass} flex items-center gap-[0.26em] origin-center transform-gpu text-white tracking-tighter text-[7.6vw] lg:text-[7.8vw] ${state.fontClass}`}
+                className={`absolute ${alignClass} flex items-center gap-[0.26em] origin-center transform-gpu text-white tracking-tighter text-[6.4vw] lg:text-[6.6vw] ${state.fontClass}`}
                 style={{ lineHeight: "1", whiteSpace: "nowrap", color: accentColor }}
             >
                 {state.text.split(" ").map((word, idx) => (
@@ -249,7 +249,7 @@ const HeroSection = () => {
                 </motion.div>
 
                 {/* 1. DESKTOP ONLY: 4-Row Kinetic Typography + Live Showcase Tiles */}
-                <div className="hidden md:flex flex-col gap-3 sm:gap-5 md:gap-6 lg:gap-7 select-none my-auto w-full max-w-5xl text-white">
+                <div className="hidden md:flex flex-col gap-3 sm:gap-5 md:gap-6 lg:gap-7 select-none my-auto w-full max-w-4xl px-8 text-white">
                     {/* Row 1 */}
                     <div className="flex items-center justify-between w-full pl-[4%] pr-[5%]">
                         <div className="relative h-[1.35em] flex items-center flex-1 justify-start z-20 mix-blend-difference">
