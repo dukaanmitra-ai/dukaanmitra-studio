@@ -26,9 +26,9 @@ export default function GrombleGuardian() {
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
         >
-            {/* Grounding mossy/crystal ambient aura */}
+            {/* Mercantile ambient aura */}
             <motion.div
-                className="absolute w-24 h-24 rounded-full bg-[#10b981]/5 dark:bg-[#c5a059]/10 blur-2xl pointer-events-none"
+                className="absolute w-24 h-24 rounded-full bg-accent/15 blur-2xl pointer-events-none"
                 animate={{
                     scale: isHovered ? [1, 1.25, 1.1] : [1, 1.05, 1],
                     opacity: isHovered ? 0.8 : 0.2,

@@ -13,8 +13,8 @@ const CategoryCard = ({ category, delay }: { category: AuditCategory, delay: num
     let colorClass = "text-red-500";
     let bgClass = "bg-red-500/10 border-red-500/20";
     if (category.score >= 80) {
-        colorClass = "text-[#c5a059]"; // Gold
-        bgClass = "bg-[#c5a059]/10 border-[#c5a059]/30";
+        colorClass = "text-primary"; // Mercantile Gold
+        bgClass = "bg-primary/10 border-primary/30";
     } else if (category.score >= 50) {
         colorClass = "text-yellow-500";
         bgClass = "bg-yellow-500/10 border-yellow-500/20";
@@ -277,35 +277,35 @@ const AuditReport: React.FC<AuditReportProps> = ({ result }) => {
 
             {/* Controls */}
             <div className="flex justify-end gap-3 print:hidden">
-                <Button onClick={handleDownloadPDF} className="bg-[#c5a059] hover:bg-[#b08d4b] text-black font-bold">
+                <Button onClick={handleDownloadPDF} className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold">
                     <Download className="w-4 h-4 mr-2" />
                     Download PDF Report
                 </Button>
             </div>
 
             {/* Printable Area */}
-            <div className="bg-[#0d1a12] text-white p-8 md:p-12 rounded-3xl shadow-2xl border border-[#c5a059]/20 relative overflow-hidden">
+            <div className="bg-card text-card-foreground p-8 md:p-12 rounded-3xl shadow-2xl border border-primary/20 relative overflow-hidden">
 
                 {/* Background Elements */}
-                <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#c5a059]/5 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
-                <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-blue-500/10 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/2 pointer-events-none" />
+                <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
+                <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-accent/10 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/2 pointer-events-none" />
 
                 {/* Header */}
-                <div className="relative z-10 flex flex-col md:flex-row justify-between items-start border-b border-[#c5a059]/20 pb-8 mb-8">
+                <div className="relative z-10 flex flex-col md:flex-row justify-between items-start border-b border-primary/20 pb-8 mb-8">
                     <div>
-                        <div className="text-[#c5a059] text-sm font-bold tracking-widest uppercase mb-2">DukaanMitra Intelligence</div>
-                        <h2 className="text-4xl md:text-5xl font-display font-light text-[#f8fafc]">Digital Health Audit</h2>
-                        <div className="mt-4 flex items-center gap-2 text-white/60 text-sm">
+                        <div className="text-primary text-sm font-bold tracking-widest uppercase mb-2">DukaanMitra Intelligence</div>
+                        <h2 className="text-4xl md:text-5xl font-display font-light text-foreground">Digital Health Audit</h2>
+                        <div className="mt-4 flex items-center gap-2 text-muted-foreground text-sm">
                             <span>Target:</span>
-                            <span className="text-[#c5a059] font-mono">{result.url}</span>
+                            <span className="text-primary font-mono">{result.url}</span>
                         </div>
                     </div>
                     <div className="mt-6 md:mt-0 text-right">
-                        <div className="inline-flex flex-col items-center justify-center p-4 bg-[#c5a059]/10 border border-[#c5a059]/30 rounded-2xl backdrop-blur-sm">
-                            <span className="text-xs text-[#c5a059] uppercase tracking-wider mb-1">Overall Grade</span>
-                            <span className="text-5xl font-display font-bold text-[#c5a059]">{grade}</span>
+                        <div className="inline-flex flex-col items-center justify-center p-4 bg-primary/10 border border-primary/30 rounded-2xl backdrop-blur-sm">
+                            <span className="text-xs text-primary uppercase tracking-wider mb-1">Overall Grade</span>
+                            <span className="text-5xl font-display font-bold text-primary">{grade}</span>
                         </div>
-                        <div className="text-xs text-white/40 mt-2">{new Date().toLocaleString()}</div>
+                        <div className="text-xs text-muted-foreground mt-2">{new Date().toLocaleString()}</div>
                     </div>
                 </div>
 
@@ -318,13 +318,13 @@ const AuditReport: React.FC<AuditReportProps> = ({ result }) => {
                 </div>
 
                 {/* Footer */}
-                <div className="relative z-10 mt-12 pt-8 border-t border-[#c5a059]/20 flex justify-between items-end text-xs text-white/40">
+                <div className="relative z-10 mt-12 pt-8 border-t border-primary/20 flex justify-between items-end text-xs text-muted-foreground">
                     <div className="max-w-md">
                         <p className="mb-2">This report is generated using real-time automated analysis heuristics.</p>
                         <p>DukaanMitra analyzes performance, SEO health, and security posture.</p>
                     </div>
                     <div className="text-right">
-                        <p className="font-bold text-[#c5a059]">DUKAANMITRA</p>
+                        <p className="font-bold text-primary">DUKAANMITRA</p>
                         <p>dukaanmitra.in</p>
                     </div>
                 </div>

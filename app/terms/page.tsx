@@ -1,8 +1,8 @@
 import PageLayout from "@/components/PageLayout";
 
 export const metadata = {
-    title: "Terms of Service | DukaanMitra",
-    description: "Terms of Service for DukaanMitra Digital Agency and Template Store.",
+    title: "Terms of Service | DukaanMitra Studio — AEMY Intelligence Labs",
+    description: "Terms of Service for DukaanMitra Studio, MitraOS, Dukan Doctor Starter Kits, and DukaanMitra Munim ERP (operated by AEMY Intelligence Labs, UDYAM-UP-43-0216729).",
     alternates: {
         canonical: "https://dukaanmitra.in/terms/",
     },
@@ -13,7 +13,7 @@ export default function TermsPage() {
         <PageLayout>
             <div className="pt-32 pb-12 px-6 container mx-auto text-center">
                 <h1 className="text-4xl md:text-6xl font-display font-bold mb-4 text-foreground">Terms of Service</h1>
-                <p className="text-xl text-muted-foreground max-w-2xl mx-auto">Defining our digital partnership.</p>
+                <p className="text-xl text-muted-foreground max-w-2xl mx-auto">Operated by AEMY Intelligence Labs (UDYAM-UP-43-0216729, Kanpur) · Clear service terms for Bharat MSMEs.</p>
             </div>
 
             {/* Glassmorphic Container */}

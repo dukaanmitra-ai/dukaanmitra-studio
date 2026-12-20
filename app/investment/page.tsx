@@ -700,7 +700,7 @@ function InvestmentContent() {
                                         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[12vw] font-display font-black text-primary opacity-[0.03] select-none pointer-events-none italic group-hover:scale-110 transition-transform duration-1000">
                                             APEX
                                         </div>
-                                        <Sparkles size={120} className="text-primary opacity-20 mb-12 stroke-[1px] animate-pookie-float" />
+                                        <Sparkles size={120} className="text-primary opacity-20 mb-12 stroke-[1px] animate-mercantile-float" />
                                         <p className="max-w-md text-center text-foreground/60 font-display text-2xl md:text-3xl italic leading-relaxed uppercase tracking-widest">
                                             "Tailored for those who demand <span className="text-primary">absolute hegemony</span>."
                                         </p>

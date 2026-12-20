@@ -68,9 +68,9 @@ const Step1Visual = () => {
         let frameId: number;
 
         const isDark = resolvedTheme === "dark";
-        const goldColor = isDark ? "rgba(200, 241, 105, 0.85)" : "rgba(100, 160, 40, 0.9)";
-        const greenColor = isDark ? "rgba(16, 42, 36, 0.95)" : "rgba(10, 31, 26, 0.9)";
-        const gridColor = isDark ? "rgba(200, 241, 105, 0.08)" : "rgba(10, 31, 26, 0.12)";
+        const goldColor = isDark ? "rgba(197, 155, 87, 0.85)" : "rgba(154, 115, 45, 0.9)";
+        const greenColor = isDark ? "rgba(37, 211, 102, 0.72)" : "rgba(21, 128, 61, 0.78)";
+        const gridColor = isDark ? "rgba(197, 155, 87, 0.1)" : "rgba(15, 23, 42, 0.12)";
 
         const drawScene = () => {
             tick++;
@@ -215,10 +215,10 @@ const Step2Visual = () => {
         let frameId: number;
 
         const isDark = resolvedTheme === "dark";
-        const goldColor = isDark ? "rgba(200, 241, 105, 0.85)" : "rgba(100, 160, 40, 0.9)";
-        const greenColor = isDark ? "rgba(16, 42, 36, 0.95)" : "rgba(10, 31, 26, 0.9)";
+        const goldColor = isDark ? "rgba(197, 155, 87, 0.85)" : "rgba(154, 115, 45, 0.9)";
+        const greenColor = isDark ? "rgba(37, 211, 102, 0.75)" : "rgba(21, 128, 61, 0.8)";
         const monitorColor = isDark ? "rgba(255, 255, 255, 0.08)" : "rgba(0, 0, 0, 0.15)";
-        const screenColor = isDark ? "rgba(16, 185, 129, 0.03)" : "rgba(71, 98, 42, 0.04)";
+        const screenColor = isDark ? "rgba(37, 211, 102, 0.04)" : "rgba(197, 155, 87, 0.05)";
 
         const drawScene = () => {
             tick++;
@@ -313,11 +313,11 @@ const Step2Visual = () => {
     }, [mounted, resolvedTheme]);
 
     return (
-        <div ref={containerRef} className="relative w-full aspect-[16/10] max-h-[280px] flex items-center justify-center bg-[#040905]/40 border border-white/5 rounded-2xl overflow-hidden group p-4 backdrop-blur-md">
+        <div ref={containerRef} className="relative w-full aspect-[16/10] max-h-[280px] flex items-center justify-center bg-card/60 border border-border rounded-2xl overflow-hidden group p-4 backdrop-blur-md">
             <canvas ref={canvasRef} className="absolute inset-0 w-full h-full pointer-events-none z-0" style={{ imageRendering: "pixelated" }} />
-            <div className="absolute bottom-2 flex justify-between w-[90%] px-4 font-mono text-[7px] z-10 text-white/50">
-                <span className="text-emerald-400">LCP: 0.8s</span>
-                <span className="text-[#C8F169]">INP: &lt; 50ms</span>
+            <div className="absolute bottom-2 flex justify-between w-[90%] px-4 font-mono text-[7px] z-10 text-muted-foreground">
+                <span className="text-accent">LCP: 0.8s</span>
+                <span className="text-primary">INP: &lt; 50ms</span>
             </div>
         </div>
     );
@@ -468,11 +468,11 @@ const Step3Visual = () => {
     }, [mounted, resolvedTheme]);
 
     return (
-        <div ref={containerRef} className="relative w-full aspect-[16/10] max-h-[280px] flex items-center justify-center bg-[#040905]/40 border border-white/5 rounded-2xl overflow-hidden group p-4 backdrop-blur-md">
+        <div ref={containerRef} className="relative w-full aspect-[16/10] max-h-[280px] flex items-center justify-center bg-card/60 border border-border rounded-2xl overflow-hidden group p-4 backdrop-blur-md">
             <canvas ref={canvasRef} className="absolute inset-0 w-full h-full pointer-events-none z-0" style={{ imageRendering: "pixelated" }} />
-            <div className="absolute bottom-2 flex justify-between w-[90%] px-4 font-mono text-[7px] z-10 text-white/50">
+            <div className="absolute bottom-2 flex justify-between w-[90%] px-4 font-mono text-[7px] z-10 text-muted-foreground">
                 <span>SPEED INDEX: 0.4s</span>
-                <span className="text-[#C8F169]">SEO CORE: 100</span>
+                <span className="text-primary">SEO CORE: 100</span>
             </div>
         </div>
     );
@@ -669,7 +669,7 @@ export default function InteractiveSetupSection() {
                     className="h-[120px] md:h-[140px]"
                 />
                 <div className="h-6 flex items-center justify-center mt-2 mb-4">
-                    <span className="text-[10px] sm:text-xs md:text-sm font-display tracking-[0.2em] text-[#F5D061] font-black uppercase text-center select-none pointer-events-none whitespace-nowrap">
+                    <span className="text-[10px] sm:text-xs md:text-sm font-display tracking-[0.2em] text-primary font-black uppercase text-center select-none pointer-events-none whitespace-nowrap">
                         TRANSPARENT PRICING FROM ₹1,499 INR
                     </span>
                 </div>

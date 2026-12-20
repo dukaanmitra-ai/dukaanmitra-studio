@@ -2,41 +2,37 @@ import { Metadata } from 'next';
 import OriginalContact from "@/styles/original/Contact";
 
 export const metadata: Metadata = {
-    title: "Contact DukaanMitra | Web Development Agency India",
-    description: "Get in touch with DukaanMitra, India's leading web development agency. Contact us for custom website design, web development projects, digital strategy, or to request a quote. Based in Noida, serving clients worldwide.",
+    title: "Contact DukaanMitra Studio | AEMY Intelligence Labs (Kanpur)",
+    description: "Contact DukaanMitra Studio & AEMY Intelligence Labs (UDYAM-UP-43-0216729, Kanpur) via WhatsApp or hello@dukaanmitra.in to launch MitraOS, DukaanMitra Munim Jewellery ERP, Dukan Doctor starter kits, or custom Next.js storefronts.",
     keywords: [
-        "contact DukaanMitra",
-        "DukaanMitra contact",
-        "web development inquiry",
-        "hire web developers India",
-        "website design quote",
-        "contact digital agency",
-        "web development consultation",
-        "custom website request",
-        "DukaanMitra Noida",
-        "web agency contact"
+        "contact DukaanMitra Studio",
+        "AEMY Intelligence Labs Kanpur",
+        "DukaanMitra Munim ERP demo",
+        "Dukan Doctor starter kit order",
+        "Kanpur Unnao jewellers website demo",
+        "Next.js storefront consultation"
     ],
     alternates: {
         canonical: "https://dukaanmitra.in/contact/",
     },
     openGraph: {
-        title: "Contact DukaanMitra | Web Development Agency India",
-        description: "Get in touch with India's leading web development agency. Contact us for custom website design and development projects.",
+        title: "Contact DukaanMitra Studio | AEMY Intelligence Labs",
+        description: "Book a live walkthrough for MitraOS, Frontier Munim Jewellery ERP, Royal D2C Engine, or Dukan Doctor Starter Kits.",
         url: "https://dukaanmitra.in/contact/",
         images: [
             {
                 url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
-                alt: "Contact DukaanMitra Digital Agency"
+                alt: "Contact DukaanMitra Studio"
             }
         ],
         type: "website",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Contact DukaanMitra | Web Development Agency India",
-        description: "Get in touch with India's leading web development agency for custom website design and development.",
+        title: "Contact DukaanMitra Studio | AEMY Intelligence Labs",
+        description: "Reach DukaanMitra Studio in Kanpur for Bharat MSME storefronts, Jewellery ERP, and AI systems.",
         images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };
@@ -63,17 +59,16 @@ const jsonLdBreadcrumb = {
 const jsonLdContactPage = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "name": "Contact DukaanMitra - Web Development Agency",
-    "description": "Contact India's leading web development agency for custom website design and development projects.",
-    "url": "https://dukaanmitra.in/contact",
+    "name": "Contact DukaanMitra Studio — AEMY Intelligence Labs",
+    "description": "Reach DukaanMitra Studio in Kanpur for MitraOS, Frontier Munim Jewellery ERP, Dukan Doctor starter kits, and Royal D2C storefronts.",
+    "url": "https://dukaanmitra.in/contact/",
     "mainEntity": {
         "@type": "Organization",
-        "name": "DukaanMitra Digital Agency",
-        "telephone": "+91-9452476331",
-        "email": "tech@dukaanmitra.in",
+        "name": "DukaanMitra Studio · AEMY Intelligence Labs",
+        "email": "hello@dukaanmitra.in",
         "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Noida",
+            "addressLocality": "Kanpur",
             "addressRegion": "Uttar Pradesh",
             "addressCountry": "IN"
         }

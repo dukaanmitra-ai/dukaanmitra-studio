@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import WebsiteRedesignClient from "./WebsiteRedesignClient";
 
 export const metadata: Metadata = {
-    title: "Website Redesign & Digital Evolution | DukaanMitra Digital Agency",
+    title: "Website Redesign & Digital Evolution | DukaanMitra Studio",
     description: "Transform your outdated website into a blazing-fast, modern digital experience. Next.js modernization, 100/100 Core Web Vitals, zero SEO loss, and high-conversion UI/UX redesigns.",
     keywords: [
         "website redesign services",
@@ -71,7 +71,7 @@ const jsonLdService = {
     "serviceType": "Website Redesign & Digital Modernization",
     "provider": {
         "@type": "Organization",
-        "name": "DukaanMitra Digital Agency"
+        "name": "DukaanMitra Studio"
     },
     "areaServed": {
         "@type": "Place",

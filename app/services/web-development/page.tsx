@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import WebDevelopmentClient from "./WebDevelopmentClient";
 
 export const metadata: Metadata = {
-    title: "Robust Engineering & Web Development | DukaanMitra Digital Agency",
+    title: "Robust Engineering & Web Development | DukaanMitra Studio",
     description: "High-performance full-stack web development and software engineering. Next.js 16, React 19, TypeScript, scalable cloud architectures, sub-second load times, and enterprise security.",
     keywords: [
         "web development agency",
@@ -72,7 +72,7 @@ const jsonLdService = {
     "serviceType": "Full-Stack Web Development & Software Engineering",
     "provider": {
         "@type": "Organization",
-        "name": "DukaanMitra Digital Agency"
+        "name": "DukaanMitra Studio"
     },
     "areaServed": {
         "@type": "Place",

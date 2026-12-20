@@ -93,7 +93,7 @@ const AuditButton = () => {
                                     transition={{ duration: 0.25, ease: 'easeOut' }}
                                     className="flex flex-col items-end"
                                 >
-                                    <span className="text-[10px] font-mono tracking-[0.25em] uppercase text-[#c5a059]/70">100% Free</span>
+                                    <span className="text-[10px] font-mono tracking-[0.25em] uppercase text-primary/80">100% Free</span>
                                     <span className="text-base font-display font-bold uppercase tracking-widest text-foreground whitespace-nowrap">Get Free Audit</span>
                                 </motion.div>
                             )}
@@ -105,7 +105,7 @@ const AuditButton = () => {
                             <motion.span
                                 animate={{ scale: [1, 1.35, 1], opacity: [0.4, 0, 0.4] }}
                                 transition={{ duration: 2.5, repeat: Infinity, ease: 'easeInOut' }}
-                                className="absolute inset-0 rounded-full border border-[#c5a059]/50 pointer-events-none"
+                                className="absolute inset-0 rounded-full border border-primary/50 pointer-events-none"
                             />
 
                             {/* Rotating SVG text ring */}
@@ -120,7 +120,7 @@ const AuditButton = () => {
                                         <textPath
                                             ref={svgRef}
                                             href="#btnCircle"
-                                            fill="#c5a059"
+                                            fill="hsl(var(--primary))"
                                             style={{ fontFamily: 'var(--font-display, sans-serif)', fontWeight: 700 }}
                                         >
                                             FREE AUDIT • FREE AUDIT • FREE AUDIT •
@@ -133,23 +133,23 @@ const AuditButton = () => {
                             <motion.div
                                 animate={{
                                     backgroundColor: isHovered
-                                        ? 'rgba(197,160,89,1)'
-                                        : 'rgba(197,160,89,0.12)',
+                                        ? 'hsl(var(--primary))'
+                                        : 'hsl(var(--primary) / 0.14)',
                                     boxShadow: isHovered
-                                        ? '0 0 40px rgba(197,160,89,0.5), 0 0 80px rgba(197,160,89,0.2)'
-                                        : '0 0 0px rgba(197,160,89,0)',
+                                        ? '0 0 40px hsl(var(--primary) / 0.5), 0 0 80px hsl(var(--primary) / 0.2)'
+                                        : '0 0 0px hsl(var(--primary) / 0)',
                                 }}
                                 transition={{ duration: 0.35 }}
-                                className="relative w-12 h-12 rounded-full border border-[#c5a059]/40 backdrop-blur-xl flex items-center justify-center"
+                                className="relative w-12 h-12 rounded-full border border-primary/40 backdrop-blur-xl flex items-center justify-center"
                             >
                                 <motion.div
                                     animate={{ rotate: isHovered ? 45 : 0 }}
                                     transition={{ duration: 0.3 }}
                                 >
                                     {isHovered ? (
-                                        <ArrowUpRight className="w-5 h-5 text-black" strokeWidth={2.5} />
+                                        <ArrowUpRight className="w-5 h-5 text-primary-foreground" strokeWidth={2.5} />
                                     ) : (
-                                        <Sparkles className="w-5 h-5 text-[#c5a059]" />
+                                        <Sparkles className="w-5 h-5 text-primary" />
                                     )}
                                 </motion.div>
                             </motion.div>
@@ -182,11 +182,11 @@ const AuditButton = () => {
                         >
                             {/* Brand */}
                             <div className="flex items-center gap-3">
-                                <div className="w-8 h-8 rounded-full bg-[#c5a059] flex items-center justify-center shadow-[0_0_16px_rgba(197,160,89,0.4)]">
-                                    <Sparkles className="w-4 h-4 text-black" />
+                                <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-[0_0_16px_hsl(var(--primary)/0.4)]">
+                                    <Sparkles className="w-4 h-4 text-primary-foreground" />
                                 </div>
                                 <div className="flex flex-col leading-none">
-                                    <span className="text-[11px] font-display font-bold tracking-[0.3em] uppercase text-[#c5a059]">DukaanMitra</span>
+                                    <span className="text-[11px] font-display font-bold tracking-[0.3em] uppercase text-primary">DukaanMitra</span>
                                     <span className="text-[9px] font-mono opacity-40 tracking-widest uppercase">Free Audit Engine</span>
                                 </div>
                             </div>
@@ -197,7 +197,7 @@ const AuditButton = () => {
                                 whileTap={{ scale: 0.93 }}
                                 onClick={close}
                                 aria-label="Close Audit"
-                                className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/10 bg-white/5 hover:bg-[#c5a059] hover:border-[#c5a059] text-foreground hover:text-black transition-all duration-300 text-sm font-display font-bold uppercase tracking-widest"
+                                className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-border bg-card/50 hover:bg-primary hover:border-primary text-foreground hover:text-primary-foreground transition-all duration-300 text-sm font-display font-bold uppercase tracking-widest"
                             >
                                 <X className="w-4 h-4" />
                                 <span>Close</span>

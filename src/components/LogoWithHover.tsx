@@ -42,7 +42,7 @@ export default function LogoWithHover({
             <motion.div
                 animate={{ scale: hovered ? 1.06 : 1 }}
                 transition={{ type: "spring", stiffness: 300, damping: 20 }}
-                className="relative rounded-full overflow-hidden border border-[#F5D061]/20 bg-black/20 backdrop-blur-sm flex-shrink-0"
+                className="relative rounded-full overflow-hidden border border-primary/25 bg-card/40 backdrop-blur-sm flex-shrink-0"
                 style={{ width: iconSize, height: iconSize }}
             >
                 <Image

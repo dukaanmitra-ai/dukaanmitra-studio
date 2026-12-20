@@ -30,24 +30,16 @@ import { useCurrency, CurrencyType } from "@/context/CurrencyContext";
 import { useLanguage, Language } from "@/context/LanguageContext";
 import { useTheme } from "next-themes";
 
-// OpenPets v1 Spritesheet format (1536x1872: 8 columns x 9 rows of 192x208px frames)
-const FRAME_WIDTH = 192;
-const FRAME_HEIGHT = 208;
-const NUM_COLS = 8;
-
-const ROW_MAP = {
-  idle: 0,
-  walkRight: 1,
-  walkLeft: 2,
-  wave: 3,
-  jump: 4,
-  error: 5,
-  thinking: 6,
-  runAlt: 7,
-  celebrate: 8,
-} as const;
-
-type PetState = keyof typeof ROW_MAP;
+type PetState =
+  | "idle"
+  | "walkRight"
+  | "walkLeft"
+  | "wave"
+  | "jump"
+  | "error"
+  | "thinking"
+  | "runAlt"
+  | "celebrate";
 
 interface ValueThought {
   id: string;
@@ -75,160 +67,100 @@ interface PetForm {
 
 const PET_FORMS: PetForm[] = [
   {
-    id: "mint-bot",
-    name: "Pixel Terminal",
-    emoji: "📟",
-    badge: "🌱 Mint Original",
-    outfitName: "Mint Cyber-Hoodie & Tech Cargo",
-    outfitBadge: "🌱 Mint Streetwear",
-    glowColor: "rgba(200, 241, 105, 0.5)",
-    filterStyle: "drop-shadow(0 4px 14px rgba(200, 241, 105, 0.45))",
-    rageSound: "BEEP BEEP!",
-    rageQuote: "Calming down... Resetting to default DukaanMitra Mint Cyber-Bot! Ready to build fast websites.",
-    powerTrait: "5-Day High-Speed Web Launch"
+    id: "munim-core",
+    name: "Munim AI",
+    emoji: "📒",
+    badge: "📒 Munim Core",
+    outfitName: "Mercantile Ink & Mint Badge",
+    outfitBadge: "📒 Munim AI",
+    glowColor: "hsl(var(--primary))",
+    filterStyle: "drop-shadow(0 6px 18px hsl(var(--primary) / 0.45))",
+    rageSound: "LEDGER SYNCED!",
+    rageQuote: "Namaste! Main hoon DukaanMitra Munim AI — aapka 24x7 WhatsApp Khata, GST aur Storefront assistant.",
+    powerTrait: "WhatsApp-First Retail OS & Khata"
   },
   {
-    id: "inferno-beast",
-    name: "Inferno Berserker",
-    emoji: "🔥",
-    badge: "🔥 Rage Inferno",
-    outfitName: "Crimson Lava Blazer & Scarf",
-    outfitBadge: "🧥 Crimson Lava Blazer",
-    glowColor: "rgba(239, 68, 68, 0.8)",
-    filterStyle: "hue-rotate(335deg) saturate(3.5) contrast(1.3) drop-shadow(0 0 16px rgba(239, 68, 68, 0.85))",
-    rageSound: "GRRR! ROAR!",
-    rageQuote: "GRRR! Kitni baar poke karoge?! Gusse me aake Inferno Form le liya! Burning down slow websites! 🔥",
-    powerTrait: "100% Destruction of Sluggish Page Loads"
+    id: "frontier-gold",
+    name: "Frontier Bullion",
+    emoji: "🪙",
+    badge: "🪙 Frontier ERP",
+    outfitName: "Royal Gold Jeweller Crown",
+    outfitBadge: "🪙 Frontier 24K",
+    glowColor: "hsl(var(--accent))",
+    filterStyle: "drop-shadow(0 6px 18px hsl(var(--accent) / 0.55))",
+    rageSound: "RATE LOCKED!",
+    rageQuote: "Frontier Jewellery ERP active: 24K/22K/18K Gold, 999 Silver, 3% GST double-entry aur Girvi ledger ready!",
+    powerTrait: "Live Jewellery Rate & 3% GST ERP"
   },
   {
-    id: "cosmic-phantom",
-    name: "Cosmic Specter",
-    emoji: "🌌",
-    badge: "🌌 Cosmic Void",
-    outfitName: "Galaxy Void Cloak & Stardust Mask",
-    outfitBadge: "🌌 Cosmic Void Cloak",
-    glowColor: "rgba(168, 85, 247, 0.8)",
-    filterStyle: "hue-rotate(225deg) saturate(2.6) brightness(1.2) drop-shadow(0 0 16px rgba(168, 85, 247, 0.85))",
-    rageSound: "WARP!",
-    rageQuote: "You tapped across spacetime dimensions! Cosmic Void Form unlocked — bringing 3D galaxy magic to your brand!",
-    powerTrait: "Immersive 3D & Digital Galaxy Aesthetics"
+    id: "royal-d2c",
+    name: "Royal D2C Bot",
+    emoji: "🛍️",
+    badge: "🛍️ Royal D2C",
+    outfitName: "Multi-Brand Storefront Prism",
+    outfitBadge: "🛍️ Royal D2C",
+    glowColor: "hsl(var(--primary))",
+    filterStyle: "drop-shadow(0 6px 18px hsl(var(--primary) / 0.55))",
+    rageSound: "STORE LIVE!",
+    rageQuote: "Royal D2C Engine mode: Storefront PWA, Shiprocket/Delhivery shipping, Supabase connectors & MCP ready!",
+    powerTrait: "Multi-Brand Storefront PWA + MCP"
   },
   {
-    id: "golden-overclock",
-    name: "Golden Deity",
+    id: "aemy-lab",
+    name: "AEMY Sentinel",
     emoji: "⚡",
-    badge: "⚡ Supercharged Gold",
-    outfitName: "Royal Golden Sherwani & Crown",
-    outfitBadge: "👑 Royal Golden Sherwani",
-    glowColor: "rgba(234, 179, 8, 0.85)",
-    filterStyle: "hue-rotate(60deg) saturate(3.8) brightness(1.3) contrast(1.15) drop-shadow(0 0 18px rgba(234, 179, 8, 0.9))",
-    rageSound: "OVERCLOCK!",
-    rageQuote: "MAXIMUM OVERCLOCK! Golden Cyber Deity form activated! 100% code ownership with zero recurring traps!",
-    powerTrait: "Zero Agency Lock-ins & 100% Ownership"
-  },
-  {
-    id: "shadow-matrix",
-    name: "Shadow Matrix",
-    emoji: "👾",
-    badge: "👾 Matrix Glitch",
-    outfitName: "Stealth Matrix Trenchcoat & Shades",
-    outfitBadge: "🕶️ Matrix Trenchcoat",
-    glowColor: "rgba(34, 197, 94, 0.9)",
-    filterStyle: "invert(0.85) hue-rotate(130deg) contrast(1.4) drop-shadow(0 0 16px rgba(34, 197, 94, 0.9))",
-    rageSound: "GLITCH DETECTED!",
-    rageQuote: "SYSTEM OVERLOAD! Bypassing agency gatekeepers... Entering stealth Shadow Matrix dragon mode!",
-    powerTrait: "Unbeatable Transparent Pricing from ₹5,000"
-  },
-  {
-    id: "neon-synthwave",
-    name: "Cyber Neon Rider",
-    emoji: "💜",
-    badge: "⚡ Neon Synthwave",
-    outfitName: "Neon Cyber-Jacket & Hologram Visor",
-    outfitBadge: "⚡ Neon Bomber Jacket",
-    glowColor: "rgba(236, 72, 153, 0.9)",
-    filterStyle: "hue-rotate(280deg) saturate(3.2) brightness(1.2) drop-shadow(0 0 16px rgba(236, 72, 153, 0.85))",
-    rageSound: "SYNTH OVERDRIVE!",
-    rageQuote: "Retro-futuristic vibes! Neon Cyber outfit unlocked — electrifying your digital brand with bold styling!",
-    powerTrait: "High-Converting Neon Visual Physics"
-  },
-  {
-    id: "safari-explorer",
-    name: "Jungle DukaanMitra",
-    emoji: "🌿",
-    badge: "🌿 Wild Safari",
-    outfitName: "Safari Khaki Explorer Gear & Boots",
-    outfitBadge: "🌿 Safari Explorer Suit",
-    glowColor: "rgba(34, 197, 94, 0.8)",
-    filterStyle: "sepia(0.6) hue-rotate(50deg) saturate(2.4) contrast(1.1) drop-shadow(0 0 14px rgba(34, 197, 94, 0.65))",
-    rageSound: "WELCOME TO THE JUNGLE!",
-    rageQuote: "Wild safari expedition active! Navigating your startup through the digital jungle to guaranteed growth!",
-    powerTrait: "Zero-Friction Client Onboarding"
-  },
-  {
-    id: "arctic-frost",
-    name: "Arctic Frostwalker",
-    emoji: "❄️",
-    badge: "❄️ Glacier Frost",
-    outfitName: "Glacier Thermal Parka & Snow Goggles",
-    outfitBadge: "❄️ Glacier Frost Parka",
-    glowColor: "rgba(56, 189, 248, 0.9)",
-    filterStyle: "hue-rotate(170deg) saturate(2.8) brightness(1.25) drop-shadow(0 0 16px rgba(56, 189, 248, 0.85))",
-    rageSound: "SUB-ZERO FREEZE!",
-    rageQuote: "Cooling all high-heat server bottlenecks! Arctic sub-zero speed keeping your website icy smooth under heavy traffic!",
-    powerTrait: "Sub-Second Global Edge Latency"
+    badge: "⚡ 1nsharma-labs",
+    outfitName: "Sovereign AI Armor Shield",
+    outfitBadge: "⚡ AEMY Labs",
+    glowColor: "hsl(var(--accent))",
+    filterStyle: "drop-shadow(0 6px 18px hsl(var(--accent) / 0.5))",
+    rageSound: "GUARDRAILS ON!",
+    rageQuote: "AEMY Intelligence Labs mode: PromptArmor (<2ms), TokenArmor, DroidArmor, SecretArmor & Mimik Guide Me tours!",
+    powerTrait: "UDYAM-UP-43-0216729 Open-Core AI"
   }
 ];
 
-// Consumer-focused, client-friendly insights
+// Bharat MSME & Studio Insights
 const CONSUMER_VALUE_STREAM: ValueThought[] = [
   {
-    id: "why-mowglai",
-    badge: "💡 Why DukaanMitra",
-    title: "Fast, High-Converting Websites",
-    thought: "Unlike traditional agencies that take months, DukaanMitra builds premium, high-speed websites tailored for your business and launches in just 5 days.",
-    actionText: "Chat on WhatsApp",
-    actionHref: "/contact'm%20interested%20in%20building%20a%20website%20for%20my%20business."
+    id: "frontier-munim",
+    badge: "🪙 Frontier Munim ERP",
+    title: "Jewellery ERP & Live Rates",
+    thought: "DukaanMitra Munim (1nsharma/frontier) powers live 24K/22K/18K gold & 999 silver calculators, 3% GST bills, Girvi loan ledger & dynamic UPI QR.",
+    actionText: "Try Mimik Demo",
+    actionHref: "/previews/munim-erp.html"
   },
   {
-    id: "no-lockins",
-    badge: "🚫 Zero Agency Traps",
-    title: "100% Code Ownership",
-    thought: "Traditional agencies trap you with costly monthly retainers and surprise fees. With DukaanMitra, you get fixed upfront pricing and 100% full ownership of your code.",
-    actionText: "Explore Plans",
+    id: "royal-d2c",
+    badge: "🛍️ Royal D2C Engine",
+    title: "Multi-Brand Client Storefronts",
+    thought: "Built with 1nsharma/royal-d2c-engine: pluggable Supabase/Upstash connectors, Shiprocket logistics & native MCP server.",
+    actionText: "Open D2C Demo",
+    actionHref: "/previews/royal-d2c.html"
+  },
+  {
+    id: "dukan-doctor",
+    badge: "📦 Dukan Doctor Kits",
+    title: "Starter Kits from ₹1,199",
+    thought: "Physical + Digital cashflow kits for Bharat dukandars: Daily Packing (₹1,199), Counter Setup (₹1,499), New Shop Complete (₹2,499).",
+    actionText: "See Plans",
     actionHref: "/investment"
   },
   {
     id: "gmb-local",
     badge: "📍 Local Growth",
-    title: "48-Hour Google Maps 3-Pack",
-    thought: "Dominate local searches! We optimize your Google Business Profile so local customers nearby find you and call you directly within 48 hours.",
-    actionText: "Claim 48h GMB",
+    title: "48-Hour Google Maps & AEO",
+    thought: "Kanpur, Unnao, Lucknow aur NCR ke businesses ke liye GMB 3-Pack setup + WhatsApp storefront.",
+    actionText: "Book Setup",
     actionHref: "/contact"
   },
   {
-    id: "pricing",
-    badge: "💎 Unbeatable Pricing",
-    title: "Starter Plans from ₹1,499",
-    thought: "Get a modern, mobile-responsive business website with SEO and contact setup starting at just ₹1,499 INR (Starter Kits & Storefronts) flat. No monthly maintenance bill.",
-    actionText: "View Packages",
-    actionHref: "/investment"
-  },
-  {
-    id: "fast-delivery",
-    badge: "⚡ Instant Loading Speed",
-    title: "Convert Visitors to Buyers",
-    thought: "Over 70% of visitors leave slow websites. DukaanMitra websites load instantly on any mobile device, giving your customers an effortless buying experience.",
-    actionText: "Free Website Audit",
-    actionHref: "/ai-analyze"
-  },
-  {
-    id: "direct-support",
-    badge: "🤝 1-on-1 Support",
-    title: "Real Humans, No Runaround",
-    thought: "Skip confusing ticket queues. You work directly with our engineering team on WhatsApp and phone for quick updates and dedicated guidance.",
-    actionText: "Talk to Us",
-    actionHref: "/contact"
+    id: "aemy-ai",
+    badge: "⚡ 1nsharma-labs AI",
+    title: "Open-Core Guardrails & MCP",
+    thought: "Explore PromptArmor, TokenArmor, DroidArmor, SecretArmor, SlashGraph & OmniMCP engineered in Kanpur (UDYAM-UP-43-0216729).",
+    actionText: "Explore Systems",
+    actionHref: "/explore"
   }
 ];
 
@@ -241,28 +173,28 @@ interface QuickQnA {
 
 const CONSUMER_FAQS: QuickQnA[] = [
   {
-    q: "Why DukaanMitra over an agency?",
-    a: "Agencies charge heavy monthly retainers and drag projects for months. DukaanMitra gives you transparent flat rates starting at ₹1,499, 5-day delivery, and 100% code ownership.",
+    q: "Frontier Munim ERP kya hai?",
+    a: "Jewellers ke liye full GST billing, double-entry accounting, Girvi khata aur live 24K/22K gold + 999 silver rate storefront.",
+    actionText: "Munim Demo",
+    actionHref: "/previews/munim-erp.html"
+  },
+  {
+    q: "Starter kit prices kya hain?",
+    a: "Daily Packing ₹1,199 • Counter Starter ₹1,499 • New Shop + MitraOS ₹2,499 • Full Munim ERP ₹4,999.",
     actionText: "See Pricing",
     actionHref: "/investment"
   },
   {
-    q: "What are your starter plans?",
-    a: "Starter Web: ₹1,499 INR • Scale Multi-page: ₹2,499 INR • Full E-Commerce: ₹12,999 INR ($149 USD). Transparent, fixed rates.",
-    actionText: "Compare Packages",
-    actionHref: "/investment"
+    q: "Client D2C storefronts?",
+    a: "Royal D2C Engine, TapSolar, PetsJanu, Banke Bihari Traders, Kanha Interiors & Tulika Salon ke live demos dekhein.",
+    actionText: "Explore Systems",
+    actionHref: "/explore"
   },
   {
-    q: "How fast is delivery?",
-    a: "Starter websites are live in 5 business days with full mobile responsiveness, contact forms, domain & SSL configuration.",
-    actionText: "WhatsApp Lead",
-    actionHref: "/contact"
-  },
-  {
-    q: "Google Maps 48h setup?",
-    a: "We verify and optimize your Google Business Profile to rank in the Local 3-Pack so nearby customers find you and call you directly.",
-    actionText: "Book GMB Setup",
-    actionHref: "/contact"
+    q: "Mimik Interactive Demo?",
+    a: "Har blueprint mein 'Guide Me' button hai jo step-by-step live walkthrough dikhata hai.",
+    actionText: "Try Now",
+    actionHref: "/previews/royal-d2c.html"
   }
 ];
 
@@ -275,15 +207,12 @@ interface FloatingParticle {
 
 export default function InteractivePet() {
   const pathname = usePathname();
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const imageRef = useRef<HTMLImageElement | null>(null);
 
   // Global Contexts: Currency, Language, Theme
   const { currency, setCurrency } = useCurrency();
   const { language, setLanguage } = useLanguage();
   const { theme, setTheme } = useTheme();
 
-  const [isLoaded, setIsLoaded] = useState(false);
   const [petState, setPetState] = useState<PetState>("idle");
   const [isBubbleVisible, setIsBubbleVisible] = useState(false);
   const [isHubOpen, setIsHubOpen] = useState(false);
@@ -331,11 +260,13 @@ export default function InteractivePet() {
   const autoHideTimer = useRef<NodeJS.Timeout | null>(null);
   const progressInterval = useRef<NodeJS.Timeout | null>(null);
 
-  const phoneNumber = "";
-  const email = "tech@dukaanmitra.in";
-  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent("Hi DukaanMitra, I'm interested in your web services. I'd like a quote and next steps.")}`;
-  const telUrl = `tel:+${phoneNumber}`;
-  const mailtoUrl = `mailto:${email}?subject=${encodeURIComponent("Inquiry regarding DukaanMitra Services")}`;
+  const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
+  const email = "hello@dukaanmitra.in";
+  const whatsappUrl = phoneNumber
+    ? `https://wa.me/${phoneNumber}?text=${encodeURIComponent("Hi DukaanMitra, I'm interested in MitraOS / Studio. I'd like a demo.")}`
+    : "/contact";
+  const telUrl = phoneNumber ? `tel:+${phoneNumber}` : "/contact";
+  const mailtoUrl = `mailto:${email}?subject=${encodeURIComponent("Inquiry regarding DukaanMitra Studio & MitraOS")}`;
 
   // Helper: spawn floating particle reactions
   const spawnParticles = useCallback((count = 1, icon: "heart" | "star" | "sparkle" | "zap" | "flame" = "heart", label?: string) => {
@@ -354,73 +285,7 @@ export default function InteractivePet() {
     }, 1200);
   }, [posX]);
 
-  // 1. Load Spritesheet
-  useEffect(() => {
-    const img = new Image();
-    img.src = "/pet/spritesheet.webp";
-    img.onload = () => {
-      imageRef.current = img;
-      setIsLoaded(true);
-    };
-  }, []);
-
-  // 2. Sprite Canvas Animation Loop
-  useEffect(() => {
-    if (!isLoaded || isMinimized) return;
-
-    let frame = 0;
-    let timer: NodeJS.Timeout;
-
-    const render = () => {
-      const canvas = canvasRef.current;
-      const img = imageRef.current;
-      if (!canvas || !img) return;
-
-      const ctx = canvas.getContext("2d");
-      if (!ctx) return;
-
-      const row = ROW_MAP[petState] ?? 0;
-      const col = frame % NUM_COLS;
-
-      const sx = col * FRAME_WIDTH;
-      const sy = row * FRAME_HEIGHT;
-
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.imageSmoothingEnabled = false;
-
-      ctx.drawImage(
-        img,
-        sx,
-        sy,
-        FRAME_WIDTH,
-        FRAME_HEIGHT,
-        0,
-        0,
-        canvas.width,
-        canvas.height
-      );
-
-      frame = (frame + 1) % NUM_COLS;
-
-      const speedDelay =
-        petState === "runAlt"
-          ? 70
-          : petState === "celebrate" || petState === "jump"
-          ? 90
-          : petState === "error"
-          ? 60
-          : petState === "walkRight" || petState === "walkLeft"
-          ? 110
-          : 140;
-
-      timer = setTimeout(render, speedDelay);
-    };
-
-    render();
-    return () => clearTimeout(timer);
-  }, [isLoaded, petState, isMinimized]);
-
-  // 3. Smooth Physical Movement Lerp Loop
+  // 1. Smooth Physical Movement Lerp Loop
   useEffect(() => {
     if (isMinimized) return;
 
@@ -749,8 +614,6 @@ export default function InteractivePet() {
       setTimeout(() => setPetState("idle"), 1400);
     }, 450);
   };
-
-  if (!isLoaded) return null;
 
   // Determine speech bubble alignment
   const isRightSide = typeof window !== "undefined" && posX > (window.innerWidth / 2);
@@ -1086,19 +949,19 @@ export default function InteractivePet() {
                     Connect Directly:
                   </div>
 
-                  {/* WhatsApp */}
+                  {/* WhatsApp / Contact */}
                   <a
                     href={whatsappUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 p-2 rounded-xl border border-[#25D366]/40 hover:border-[#25D366] hover:bg-[#25D366]/10 transition-all group cursor-pointer"
+                    target={phoneNumber ? "_blank" : undefined}
+                    rel={phoneNumber ? "noopener noreferrer" : undefined}
+                    className="flex items-center gap-2.5 p-2 rounded-xl border border-primary/40 hover:border-primary hover:bg-primary/10 transition-all group cursor-pointer"
                   >
-                    <div className="w-7 h-7 rounded-full bg-[#25D366]/20 flex items-center justify-center shrink-0">
-                      <MessageCircle className="w-3.5 h-3.5 text-[#25D366] fill-current" />
+                    <div className="w-7 h-7 rounded-full bg-primary/20 flex items-center justify-center shrink-0">
+                      <MessageCircle className="w-3.5 h-3.5 text-primary fill-current" />
                     </div>
                     <div className="text-left flex-1 min-w-0">
-                      <div className="font-bold text-[11.5px] text-foreground">WhatsApp Direct</div>
-                      <div className="text-[10px] text-muted-foreground truncate">Instant quotes & answers</div>
+                      <div className="font-bold text-[11.5px] text-foreground">Connect Desk</div>
+                      <div className="text-[10px] text-muted-foreground truncate">Demo &amp; instant scope</div>
                     </div>
                   </a>
 
@@ -1175,22 +1038,36 @@ export default function InteractivePet() {
                 aria-label={`Interact with DukaanMitra Pet (${currentForm.name})`}
                 title={`Click me to open Hub! Rapidly tap 3+ times to make me angry and morph roop!`}
               >
-                <canvas
-                  ref={canvasRef}
-                  width={56}
-                  height={62}
-                  className="w-[52px] h-[58px] sm:w-[58px] sm:h-[64px] transition-all duration-300"
+                {/* Redesigned DukaanMitra Munim AI Mercantile Companion Avatar */}
+                <div
+                  className="w-[54px] h-[60px] sm:w-[60px] sm:h-[66px] flex items-center justify-center transition-all duration-300"
                   style={{
-                    imageRendering: "pixelated",
                     filter: currentForm.filterStyle,
                     transform:
                       petState === "runAlt" && direction === "left"
                         ? "scaleX(-1)"
                         : isRageMorphing
-                        ? "scale(1.2) rotate(12deg)"
-                        : "none"
+                        ? "scale(1.16) rotate(8deg)"
+                        : "none",
                   }}
-                />
+                >
+                  <svg viewBox="0 0 80 88" className="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24 22 L40 8 L56 22" stroke="hsl(var(--accent))" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+                    <circle cx="40" cy="7" r="3.5" fill="hsl(var(--primary))" />
+                    <rect x="14" y="22" width="52" height="46" rx="14" fill="hsl(var(--card))" stroke="hsl(var(--accent))" strokeWidth="2.5" />
+                    <rect x="20" y="28" width="40" height="34" rx="9" fill="hsl(var(--background))" stroke="hsl(var(--border))" strokeWidth="1" />
+                    <rect x="27" y="39" width="7" height={petState === "jump" || petState === "celebrate" ? 4 : 8} rx="3" fill="hsl(var(--primary))" />
+                    <rect x="46" y="39" width="7" height={petState === "jump" || petState === "celebrate" ? 4 : 8} rx="3" fill="hsl(var(--primary))" />
+                    <path
+                      d={petState === "celebrate" || petState === "wave" ? "M31 53 Q40 60 49 53" : "M33 54 H47"}
+                      stroke="hsl(var(--accent))"
+                      strokeWidth="2.5"
+                      strokeLinecap="round"
+                    />
+                    <rect x="26" y="70" width="28" height="12" rx="6" fill="hsl(var(--card))" stroke="hsl(var(--primary))" strokeWidth="1.8" />
+                    <circle cx="40" cy="76" r="2.5" fill="hsl(var(--accent))" />
+                  </svg>
+                </div>
 
                 {/* State Glow Badge */}
                 <span className="absolute -top-0.5 -right-0.5 flex h-2 w-2">
@@ -1237,13 +1114,13 @@ export default function InteractivePet() {
 
                 <span className="text-foreground/30">•</span>
 
-                {/* Direct WhatsApp Action */}
+                {/* Direct Connect Action */}
                 <a
                   href={whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#25D366] text-[#25D366] font-bold transition flex items-center gap-0.5 px-1 py-0.5 rounded hover:bg-[#25D366]/10"
-                  title="Chat on WhatsApp"
+                  target={phoneNumber ? "_blank" : undefined}
+                  rel={phoneNumber ? "noopener noreferrer" : undefined}
+                  className="hover:text-primary text-primary font-bold transition flex items-center gap-0.5 px-1 py-0.5 rounded hover:bg-primary/10"
+                  title="Connect with DukaanMitra"
                 >
                   <MessageCircle className="w-2.5 h-2.5 fill-current" />
                   <span>Chat</span>

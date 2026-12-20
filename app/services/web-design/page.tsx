@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import WebDesignClient from "./WebDesignClient";
 
 export const metadata: Metadata = {
-    title: "Aesthetic Excellence & Web Design | DukaanMitra Digital Agency",
+    title: "Aesthetic Excellence & Web Design | DukaanMitra Studio",
     description: "Award-winning bespoke web design and UI/UX engineering. Immersive 3D experiences, spatial typography, fluid micro-interactions, responsive design systems, and high-converting interfaces.",
     keywords: [
         "web design agency",
@@ -72,7 +72,7 @@ const jsonLdService = {
     "serviceType": "UI/UX Web Design & Digital Aesthetics",
     "provider": {
         "@type": "Organization",
-        "name": "DukaanMitra Digital Agency"
+        "name": "DukaanMitra Studio"
     },
     "areaServed": {
         "@type": "Place",

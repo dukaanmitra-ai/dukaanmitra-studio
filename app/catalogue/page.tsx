@@ -2,41 +2,38 @@ import { Metadata } from "next";
 import CatalogueView from "@/components/catalogue/CatalogueView";
 
 export const metadata: Metadata = {
-    title: "Official Business Catalogue | DukaanMitra Digital Agency",
-    description: "Explore the DukaanMitra Business Catalogue: Our core capabilities (Next.js 16, SaaS MVPs, 3D WebGL, SEO/GEO), flagship client platforms including More Interior, Clarity Cartel, and our 5-phase operating framework. Download our official PDF catalogue.",
+    title: "Built Systems & Business Catalogue | DukaanMitra Studio",
+    description: "Explore the DukaanMitra Studio & AEMY Intelligence Labs Catalogue: MitraOS WhatsApp Retail OS, Frontier Munim Jewellery ERP, Royal D2C Engine, Dukan Doctor starter kits (₹1,199–₹2,499), TapSolar, PetsJanu, and interactive Mimik walkthroughs.",
     keywords: [
-        "DukaanMitra catalogue",
-        "DukaanMitra business catalogue",
-        "DukaanMitra portfolio",
-        "More Interior website",
-        "DukaanMitra case studies",
-        "Next.js agency catalogue",
-        "SaaS MVP agency India",
-        "3D web development portfolio",
-        "how DukaanMitra works",
-        "digital agency capabilities"
+        "DukaanMitra Studio catalogue",
+        "MitraOS WhatsApp Retail OS",
+        "Frontier Munim Jewellery ERP",
+        "Royal D2C Engine storefront",
+        "TapSolar platform",
+        "PetsJanu D2C",
+        "AEMY Intelligence Labs Kanpur"
     ],
     alternates: {
         canonical: "https://dukaanmitra.in/catalogue/",
     },
     openGraph: {
-        title: "Official Business Catalogue | DukaanMitra Digital Agency",
-        description: "Bespoke web development, SaaS platforms, 3D WebGL, and proven client platforms like More Interior. Download the official PDF catalogue.",
+        title: "Built Systems & Business Catalogue | DukaanMitra Studio",
+        description: "Production systems engineered in Kanpur by AEMY Intelligence Labs: MitraOS, Munim Jewellery ERP, Royal D2C, TapSolar, and Mimik-guided storefronts.",
         url: "https://dukaanmitra.in/catalogue/",
         images: [
             {
                 url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
-                alt: "DukaanMitra Official Business Catalogue"
+                alt: "DukaanMitra Studio Built Systems Catalogue"
             }
         ],
         type: "website"
     },
     twitter: {
         card: "summary_large_image",
-        title: "Official Business Catalogue | DukaanMitra Digital Agency",
-        description: "Explore what we do, our proven client platforms like More Interior, and how we function.",
+        title: "Built Systems & Business Catalogue | DukaanMitra Studio",
+        description: "Explore MitraOS, Munim Jewellery ERP, Dukan Doctor Starter Kits & Royal D2C client platforms.",
         images: ["https://dukaanmitra.in/brand-logo.svg"],
     }
 };

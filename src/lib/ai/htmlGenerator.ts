@@ -44,8 +44,8 @@ export function generateBespokeWebsiteHtml(
             ]
         },
         gym: {
-            primaryColor: '#c8f169',
-            accentColor: '#10b981',
+            primaryColor: '#C59B57',
+            accentColor: '#25D366',
             badge: 'Elite Fitness & Performance Hub',
             headline: `Transform Your Body at ${businessName}`,
             subheadline: `High-energy strength training, certified personal coaches, and Olympic-grade equipment designed to achieve your peak physical goals.`,
@@ -146,8 +146,8 @@ export function generateBespokeWebsiteHtml(
             ]
         },
         portfolio: {
-            primaryColor: '#c8f169',
-            accentColor: '#10b981',
+            primaryColor: '#C59B57',
+            accentColor: '#25D366',
             badge: 'High-Performance Digital Architecture',
             headline: `Elevating Brands Through Digital Craft in ${city}`,
             subheadline: `Award-winning design, lightning-fast Next.js engineering, and conversion-focused digital experiences built for visionary businesses.`,
@@ -183,8 +183,8 @@ export function generateBespokeWebsiteHtml(
           colors: {
             brand: '${config.primaryColor}',
             brandAccent: '${config.accentColor}',
-            obsidian: '#040a07',
-            cardBg: '#08140e',
+            obsidian: '#040507',
+            cardBg: '#0c1017',
           }
         }
       }
@@ -194,7 +194,7 @@ export function generateBespokeWebsiteHtml(
     @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap');
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background: radial-gradient(ellipse 130% 100% at 50% -10%, #0d2e24 0%, #061610 40%, #030906 100%);
+      background: radial-gradient(ellipse 130% 100% at 50% -10%, #111824 0%, #070a0f 45%, #040507 100%);
       color: #f4f7f5;
       min-height: 100vh;
     }

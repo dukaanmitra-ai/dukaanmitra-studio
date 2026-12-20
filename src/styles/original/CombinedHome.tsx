@@ -41,14 +41,14 @@ function SectionDivider({ className = "" }: { className?: string }) {
     return (
         <div className={`relative h-24 overflow-hidden ${className}`}>
             <motion.div
-                className="absolute left-1/2 -translate-x-1/2 w-[1.5px] h-full bg-gradient-to-b from-transparent via-[#4ade80]/40 to-transparent"
+                className="absolute left-1/2 -translate-x-1/2 w-[1.5px] h-full bg-gradient-to-b from-transparent via-accent/40 to-transparent"
                 initial={{ scaleY: 0 }}
                 whileInView={{ scaleY: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 1, ease: "easeInOut" }}
             />
             <motion.div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-[#14532d]/40 backdrop-blur-sm border border-[#4ade80]/40"
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-primary/25 backdrop-blur-sm border border-accent/40"
                 initial={{ scale: 0, opacity: 0 }}
                 whileInView={{ scale: 1, opacity: 1 }}
                 viewport={{ once: true }}
@@ -131,7 +131,7 @@ function AmbientParticles() {
             {[...Array(8)].map((_, i) => (
                 <div
                     key={i}
-                    className="absolute w-1 h-1 rounded-full bg-[#4ade80]/40 shadow-[0_0_8px_rgba(74,222,128,0.5)] animate-ambient-float"
+                    className="absolute w-1 h-1 rounded-full bg-accent/40 shadow-[0_0_8px_hsl(var(--accent)/0.5)] animate-ambient-float"
                     style={{
                         left: `${10 + i * 12}%`,
                         top: `${20 + (i % 3) * 25}%`,
@@ -221,9 +221,9 @@ export default function CombinedHome() {
                                     Showcase
                                 </div>
                                 <h2 className="text-4xl md:text-6xl font-display font-black tracking-tight text-foreground uppercase leading-[1.2]">
-                                    Our <span className="text-jungle-emerald italic inline-block pr-[0.15em]">Works</span> &{" "}
-                                    <br className="mb-2" />High-End{" "}
-                                    <span className="text-jungle-gold italic inline-block pr-[0.15em]">Templates</span>
+                                    Our <span className="text-accent italic inline-block pr-[0.15em]">Works</span> &{" "}
+                                    <br className="mb-2" />Built{" "}
+                                    <span className="text-primary italic inline-block pr-[0.15em]">Systems</span>
                                 </h2>
                             </ScrollReveal>
                             <ScrollReveal direction="right" delay={0.2}>
@@ -293,9 +293,9 @@ export default function CombinedHome() {
                                 <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.98 }}>
                                     <Link
                                         href="/custom-request"
-                                        className="group relative inline-flex items-center justify-center px-8 md:px-10 py-4 md:py-5 text-sm md:text-base font-bold uppercase tracking-[0.2em] rounded-full overflow-hidden transition-all duration-500 bg-card/40 backdrop-blur-md border border-[#F5D061]/20 text-[#F5D061] hover:shadow-[0_0_40px_rgba(245,208,97,0.3)]"
+                                        className="group relative inline-flex items-center justify-center px-8 md:px-10 py-4 md:py-5 text-sm md:text-base font-bold uppercase tracking-[0.2em] rounded-full overflow-hidden transition-all duration-500 bg-card/40 backdrop-blur-md border border-primary/25 text-primary hover:shadow-[0_0_40px_hsl(var(--primary)/0.3)]"
                                     >
-                                        <motion.span className="absolute inset-0 bg-gradient-to-r from-[#14532d] via-[#22c55e] to-[#F5D061]" initial={{ x: "-100%", opacity: 0 }} whileHover={{ x: 0, opacity: 1 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} />
+                                        <motion.span className="absolute inset-0 bg-gradient-to-r from-primary via-accent to-primary" initial={{ x: "-100%", opacity: 0 }} whileHover={{ x: 0, opacity: 1 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} />
                                         <span className="relative z-10 flex items-center gap-3">
                                             Start a project
                                             <motion.span animate={{ x: [0, 5, 0] }} transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}>
@@ -312,7 +312,7 @@ export default function CombinedHome() {
                                         href="/about"
                                         className="group relative inline-flex items-center justify-center px-8 md:px-10 py-4 md:py-5 text-sm md:text-base font-bold uppercase tracking-[0.2em] rounded-full overflow-hidden transition-all duration-500 bg-background/10 backdrop-blur-xl border border-primary/10 text-primary hover:border-primary/50"
                                     >
-                                        <motion.span className="absolute inset-0 bg-gradient-to-r from-[#D4AF37] to-[#14532d]" initial={{ x: "-100%", opacity: 0 }} whileHover={{ x: 0, opacity: 1 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} />
+                                        <motion.span className="absolute inset-0 bg-gradient-to-r from-primary to-accent" initial={{ x: "-100%", opacity: 0 }} whileHover={{ x: 0, opacity: 1 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} />
                                         <span className="relative z-10 flex items-center gap-3 transition-colors duration-300 group-hover:text-primary-foreground">
                                             Our story
                                             <motion.span animate={{ x: [0, 5, 0] }} transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}>

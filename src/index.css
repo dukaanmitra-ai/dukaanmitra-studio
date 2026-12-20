@@ -294,7 +294,7 @@
 
 /* --- ANIMATIONS --- */
 
-@keyframes pookie-float {
+@keyframes mercantile-float {
 
   0%,
   100% {
@@ -306,7 +306,7 @@
   }
 }
 
-@keyframes pookie-bounce {
+@keyframes mercantile-bounce {
 
   0%,
   100% {
@@ -332,12 +332,12 @@
   }
 }
 
-.animate-pookie-float {
-  animation: pookie-float 5s ease-in-out infinite;
+.animate-mercantile-float {
+  animation: mercantile-float 5s ease-in-out infinite;
 }
 
-.animate-pookie-bounce {
-  animation: pookie-bounce 3s ease-in-out infinite;
+.animate-mercantile-bounce {
+  animation: mercantile-bounce 3s ease-in-out infinite;
 }
 
 @keyframes marquee-vertical {

@@ -163,7 +163,7 @@ export default function AuditPage() {
                 <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(var(--primary-rgb),0.02)_1px,transparent_1px),linear-gradient(to_bottom,rgba(var(--primary-rgb),0.02)_1px,transparent_1px)] bg-[size:60px_60px]" />
             </div>
 
-            {/* ── Jungle Background ───────────── */}
+            {/* ── Mercantile Ambient Background ── */}
             <div className="fixed inset-0 pointer-events-none -z-20">
                 <JungleBackground />
             </div>

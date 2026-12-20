@@ -129,9 +129,9 @@ export default function OriginalInvestment() {
                 >
                     <div className="flex flex-col md:flex-row justify-between items-start md:items-end border-b-2 border-primary/20 pb-12 gap-12">
                         <div>
-                            <span className="text-[10px] md:text-xs font-bold uppercase tracking-[0.5em] text-primary block mb-6">Financial Strategy</span>
+                            <span className="text-[10px] md:text-xs font-bold uppercase tracking-[0.5em] text-primary block mb-6">AEMY Intelligence Labs · Bharat Pricing</span>
                             <h1 className="text-5xl md:text-[6.5rem] lg:text-[7.5rem] font-display font-black leading-tight uppercase tracking-tighter">
-                                The <br /> <span className="text-primary italic">Economy</span>
+                                Starter Kits <br /> <span className="text-primary italic">&amp; Systems</span>
                             </h1>
                         </div>
 
@@ -324,7 +324,7 @@ export default function OriginalInvestment() {
                                         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[12vw] font-display font-black text-primary opacity-[0.03] select-none pointer-events-none italic group-hover:scale-110 transition-transform duration-1000">
                                             APEX
                                         </div>
-                                        <Sparkles size={120} className="text-primary opacity-20 mb-12 stroke-[1px] animate-pookie-float" />
+                                        <Sparkles size={120} className="text-primary opacity-20 mb-12 stroke-[1px] animate-mercantile-float" />
                                         <p className="max-w-md text-center text-foreground/60 font-display text-2xl md:text-3xl italic leading-relaxed uppercase tracking-widest">
                                             "Tailored for those who demand <span className="text-primary">absolute hegemony</span>."
                                         </p>

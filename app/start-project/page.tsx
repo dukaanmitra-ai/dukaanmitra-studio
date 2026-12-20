@@ -3,14 +3,14 @@ import OriginalCustomRequest from "@/styles/original/CustomRequest";
 import { Suspense } from "react";
 
 export const metadata = {
-    title: "Start Project | DukaanMitra",
-    description: "Begin your journey with DukaanMitra. Select your plan and tell us about your vision. We are ready to build.",
+    title: "Start Your System | DukaanMitra Studio",
+    description: "Launch your MitraOS storefront, Frontier Munim Jewellery ERP, or Dukan Doctor starter kit with DukaanMitra Studio (AEMY Intelligence Labs).",
     alternates: {
         canonical: "https://dukaanmitra.in/start-project/",
     },
     openGraph: {
-        title: "Start Project | DukaanMitra",
-        description: "Begin your journey with DukaanMitra. Select your plan and tell us about your vision. We are ready to build.",
+        title: "Start Your System | DukaanMitra Studio",
+        description: "Select a starter kit or custom system blueprint and launch rapidly with DukaanMitra Studio.",
         url: "https://dukaanmitra.in/start-project/",
         type: "website",
     },

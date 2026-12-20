@@ -218,8 +218,8 @@ export default function RootLayout({
                                         "@type": "WebSite",
                                         "@id": "https://dukaanmitra.in/#website",
                                         "url": "https://dukaanmitra.in",
-                                        "name": "DukaanMitra - Best Web Services in NCR, Delhi, Noida & Kanpur",
-                                        "description": "Top-tier web development and digital agency providing the best web services across NCR, Delhi, Noida, and Kanpur. High-performance Next.js websites, 3D web applications, and search optimization starting at ₹1,499 INR (Starter Kits & Storefronts).",
+                                        "name": "DukaanMitra Studio — Bharat MSME OS, Jewellery ERP & AI Systems",
+                                        "description": "DukaanMitra Studio by AEMY Intelligence Labs (UDYAM-UP-43-0216729, Kanpur) delivers WhatsApp-first MitraOS storefronts, Dukan Doctor kits (₹1,199–₹2,499), Frontier Munim Jewellery ERP, TapSolar & Royal D2C platforms.",
                                         "publisher": {
                                             "@id": "https://dukaanmitra.in/#organization"
                                         },
@@ -235,29 +235,28 @@ export default function RootLayout({
                                     {
                                         "@type": ["ProfessionalService", "LocalBusiness"],
                                         "@id": "https://dukaanmitra.in/#organization",
-                                        "name": "DukaanMitra Digital Agency",
-                                        "alternateName": ["DukaanMitra Web Services", "DukaanMitra Web Development NCR", "DukaanMitra Technologies"],
+                                        "name": "DukaanMitra Studio · AEMY Intelligence Labs",
+                                        "alternateName": ["DukaanMitra", "AEMY Intelligence Labs", "MitraOS", "Dukan Doctor", "DukaanMitra Munim ERP"],
                                         "url": "https://dukaanmitra.in",
                                         "logo": "https://dukaanmitra.in/brand-logo.svg",
                                         "image": "https://dukaanmitra.in/brand-logo.svg",
-                                        "priceRange": "₹5,000 - ₹50,000+ / $55 - $599+",
+                                        "priceRange": "₹1,199 - ₹49,999+",
                                         "currenciesAccepted": "INR, USD, EUR, GBP",
-                                        "paymentAccepted": "Cash, Credit Card, Debit Card, UPI, Net Banking, Razorpay, Stripe",
-                                        "description": "Premier digital agency delivering the best web services in NCR, Delhi, Noida, and Kanpur. We specialize in custom website development, SaaS MVPs, 3D web experiences, e-commerce stores, and generative AI search optimization (AIO/GEO).",
-                                        "telephone": "+91-9452476331",
-                                        "email": "contact@dukaanmitra.in",
+                                        "paymentAccepted": "UPI, Razorpay, Cash, Credit Card, Debit Card, Net Banking",
+                                        "description": "DukaanMitra Studio by AEMY Intelligence Labs (UDYAM-UP-43-0216729, Kanpur) builds WhatsApp-first MitraOS retail operating systems, Dukan Doctor starter kits (₹1,199–₹2,499), Frontier Munim Jewellery ERP (live 24K/22K gold rates + Girvi ledger), and Royal D2C custom Next.js storefronts.",
+                                        "email": "hello@dukaanmitra.in",
                                         "address": {
                                             "@type": "PostalAddress",
-                                            "streetAddress": "Sector 62",
-                                            "addressLocality": "Noida",
+                                            "streetAddress": "Kalyanpur",
+                                            "addressLocality": "Kanpur",
                                             "addressRegion": "Uttar Pradesh",
-                                            "postalCode": "201301",
+                                            "postalCode": "208017",
                                             "addressCountry": "IN"
                                         },
                                         "geo": {
                                             "@type": "GeoCoordinates",
-                                            "latitude": "28.5355",
-                                            "longitude": "77.3910"
+                                            "latitude": "26.4499",
+                                            "longitude": "80.3319"
                                         },
                                         "areaServed": [
                                             {
@@ -316,10 +315,10 @@ export default function RootLayout({
                                         "contactPoint": [
                                             {
                                                 "@type": "ContactPoint",
-                                                "telephone": "+91-9452476331",
+                                                "email": "hello@dukaanmitra.in",
                                                 "contactType": "customer service",
                                                 "areaServed": ["IN", "US", "GB", "EU"],
-                                                "availableLanguage": ["English", "Hindi"]
+                                                "availableLanguage": ["Hindi", "English"]
                                             }
                                         ],
                                         "sameAs": [
@@ -342,41 +341,41 @@ export default function RootLayout({
                                         },
                                         "hasOfferCatalog": {
                                             "@type": "OfferCatalog",
-                                            "name": "DukaanMitra Web Services Catalog",
+                                            "name": "DukaanMitra Studio & Dukan Doctor Catalog",
                                             "itemListElement": [
                                                 {
                                                     "@type": "Offer",
-                                                    "name": "Basic Web Package",
-                                                    "description": "Essential single-page high performance website, mobile responsive with contact integration and SEO.",
-                                                    "price": "5000",
+                                                    "name": "Dukan Doctor Daily Packing Kit",
+                                                    "description": "Retail counter supplies and QR setup kit built for Indian kirana and MSME counters.",
+                                                    "price": "1199",
                                                     "priceCurrency": "INR"
                                                 },
                                                 {
                                                     "@type": "Offer",
-                                                    "name": "Advanced Scale Architecture",
-                                                    "description": "Multi-page website (up to 5 pages), custom animations, CMS integration, and advanced SEO.",
-                                                    "price": "9999",
+                                                    "name": "Dukan Doctor Counter Setup & Storefront",
+                                                    "description": "Complete digital storefront starter with WhatsApp catalog and UPI QR ready for local discovery.",
+                                                    "price": "1499",
                                                     "priceCurrency": "INR"
                                                 },
                                                 {
                                                     "@type": "Offer",
-                                                    "name": "Store Essential E-Commerce",
-                                                    "description": "High-converting online storefront with product catalog, cart, checkout, and payment gateways.",
+                                                    "name": "New Shop + MitraOS Kit",
+                                                    "description": "Multi-page business platform, WhatsApp CRM ingress, GST-ready catalog, and GMB + AEO optimization.",
+                                                    "price": "2499",
+                                                    "priceCurrency": "INR"
+                                                },
+                                                {
+                                                    "@type": "Offer",
+                                                    "name": "DukaanMitra Munim Jewellery ERP (Frontier)",
+                                                    "description": "Double-entry GST billing, Girvi ledger, live 24K/22K/18K gold & 999 silver rate storefront, and WhatsApp invoices.",
+                                                    "price": "4999",
+                                                    "priceCurrency": "INR"
+                                                },
+                                                {
+                                                    "@type": "Offer",
+                                                    "name": "Royal D2C Engine & Enterprise AI Stack",
+                                                    "description": "Custom multi-brand D2C PWA with Supabase, Shiprocket/Delhivery, Mimik guided UI, and MCP AI workflows.",
                                                     "price": "12999",
-                                                    "priceCurrency": "INR"
-                                                },
-                                                {
-                                                    "@type": "Offer",
-                                                    "name": "Commerce Pro & Marketplace",
-                                                    "description": "Full-scale e-commerce marketplace platform with inventory sync and courier API logistics.",
-                                                    "price": "24999",
-                                                    "priceCurrency": "INR"
-                                                },
-                                                {
-                                                    "@type": "Offer",
-                                                    "name": "Apex Enterprise & 3D Web Solution",
-                                                    "description": "Bespoke digital architecture, liquid motion graphics, neural AI workflows, and enterprise support.",
-                                                    "price": "49999",
                                                     "priceCurrency": "INR"
                                                 }
                                             ]

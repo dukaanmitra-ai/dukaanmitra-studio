@@ -60,13 +60,13 @@ const jsonLdBreadcrumb = {
 const jsonLdWebPage = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "DukaanMitra - Best Web Services in NCR, Delhi, Noida & Kanpur",
-  "description": "Premium web development and digital agency delivering the best web services in NCR, Delhi, Noida, and Kanpur. Specializing in Next.js, React, 3D websites, and AI-driven growth starting at ₹1,499 INR (Starter Kits & Storefronts).",
+  "name": "DukaanMitra Studio — WhatsApp Retail OS, Jewellery ERP & Storefront Engine",
+  "description": "DukaanMitra Studio by AEMY Intelligence Labs (UDYAM-UP-43-0216729, Kanpur) delivers WhatsApp-first MitraOS storefronts, Dukan Doctor starter kits (₹1,199–₹2,499), Frontier Munim Jewellery ERP, and Royal D2C systems.",
   "url": "https://dukaanmitra.in/",
   "image": "https://dukaanmitra.in/brand-logo.svg",
   "provider": {
     "@type": "Organization",
-    "name": "DukaanMitra Digital Agency",
+    "name": "AEMY Intelligence Labs (DukaanMitra Studio)",
     "url": "https://dukaanmitra.in"
   }
 };
@@ -77,42 +77,34 @@ const jsonLdFaq = {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Which agency provides the best web services in NCR, Delhi, Noida, and Kanpur?",
+      "name": "What is DukaanMitra Studio and AEMY Intelligence Labs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "DukaanMitra is recognized as a premier digital agency delivering the best web services across NCR, Delhi, Noida, and Kanpur. We engineer ultra-fast Next.js websites, bespoke web applications, interactive 3D experiences, and search engine optimization (SEO/AIO) tailored for modern businesses."
+        "text": "DukaanMitra Studio is the storefront, interactive demo, and retail engineering hub built by AEMY Intelligence Labs (UDYAM-UP-43-0216729, Kanpur). It powers MitraOS, Dukan Doctor starter kits, Frontier Munim Jewellery ERP, and bespoke client platforms like TapSolar, PetsJanu, and Royal D2C Engine."
       }
     },
     {
       "@type": "Question",
-      "name": "How much does website development cost in Delhi NCR, Noida, or Kanpur?",
+      "name": "What do Dukan Doctor starter kits and MitraOS cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "DukaanMitra offers clear and transparent pricing starting at ₹1,499 INR for essential single-page platforms, ₹2,499 INR for multi-page scale architecture, ₹12,999 INR ($149 USD) for full-featured e-commerce storefronts, and customized rates for enterprise web systems."
+        "text": "DukaanMitra Studio offers transparent Bharat pricing starting at ₹1,199 INR for the Daily Packing Kit, ₹1,499 INR for Counter Setup + digital storefront, ₹2,499 INR for New Shop + MitraOS WhatsApp CRM, ₹4,999 INR for Frontier Munim Jewellery ERP, and ₹12,999 INR for full Royal D2C e-commerce storefronts."
       }
     },
     {
       "@type": "Question",
-      "name": "What web development technologies does DukaanMitra specialize in?",
+      "name": "What features are included in DukaanMitra Munim Jewellery ERP?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We specialize in modern, high-performance tech stacks including React, Next.js (App Router), TypeScript, Tailwind CSS, Three.js (@react-three/fiber) for 3D interactions, GSAP and Framer Motion for smooth animations, and robust API integrations."
+        "text": "DukaanMitra Munim (powered by Frontier) includes 3% GST jewellery billing, double-entry gold/silver khata, Girvi (pledge) ledgers, a live 24K/22K/18K gold and 999/925 silver rate calculator storefront, dynamic UPI QR reconciliation, and WhatsApp invoice delivery."
       }
     },
     {
       "@type": "Question",
-      "name": "How does DukaanMitra optimize websites for search visibility in NCR, Delhi, Noida, and Kanpur?",
+      "name": "Does DukaanMitra Studio support Google Business Profile and AEO in Kanpur & Unnao?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Every website engineered by DukaanMitra is built with technical SEO fundamentals, Google Core Web Vitals optimization, semantic structured data markup (JSON-LD), and localized geographic indexing to maximize organic search visibility across search engines and AI platforms."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can DukaanMitra deliver a web development project?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Essential websites and MVPs can be delivered in 1-2 weeks. Full-scale custom web platforms and e-commerce stores typically take 3-6 weeks, with agile sprints and continuous milestone demonstrations."
+        "text": "Yes. Every DukaanMitra storefront ships with Core Web Vitals optimization, LocalBusiness & FAQ JSON-LD structured data, dynamic sitemaps, llms.txt context, and interactive Mimik product walkthroughs built for Google Search, Maps, and AI Answer Engines."
       }
     }
   ]

@@ -38,9 +38,9 @@ export default function KozmoSpirit() {
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
         >
-            {/* Nebula Background Cloud Glow */}
+            {/* Mercantile Mint & Gold Halo */}
             <motion.div
-                className="absolute w-28 h-28 rounded-full bg-[#3b82f6]/10 dark:bg-[#8b5cf6]/10 blur-xl pointer-events-none"
+                className="absolute w-28 h-28 rounded-full bg-primary/15 blur-xl pointer-events-none"
                 animate={{
                     scale: isHovered ? [1, 1.3, 1.1] : [1, 1.1, 1],
                     opacity: isHovered ? 0.7 : 0.3,
@@ -61,9 +61,9 @@ export default function KozmoSpirit() {
                 >
                     <defs>
                         <linearGradient id="cosmicGrad" x1="75" y1="40" x2="75" y2="110" gradientUnits="userSpaceOnUse">
-                            <stop offset="0%" stopColor="#8b5cf6" /> {/* Indigo / Purple */}
-                            <stop offset="50%" stopColor="#3b82f6" /> {/* Cyan / Blue */}
-                            <stop offset="100%" stopColor="#C5A059" /> {/* DukaanMitra Gold highlights */}
+                            <stop offset="0%" stopColor="hsl(var(--primary))" />
+                            <stop offset="50%" stopColor="hsl(var(--accent))" />
+                            <stop offset="100%" stopColor="hsl(var(--primary))" />
                         </linearGradient>
                         <filter id="cosmicGlow" x="-20%" y="-20%" width="140%" height="140%">
                             <feGaussianBlur stdDeviation="6" result="blur" />
@@ -78,7 +78,7 @@ export default function KozmoSpirit() {
                             cy="75"
                             rx="55"
                             ry="18"
-                            stroke="#8b5cf6"
+                            stroke="hsl(var(--primary))"
                             strokeWidth="1.5"
                             strokeDasharray="6, 12"
                             opacity="0.4"
@@ -95,9 +95,9 @@ export default function KozmoSpirit() {
 
                     {/* Floating Space Dust Particles */}
                     {[
-                        { cx: 35, cy: 60, r: 2.5, color: "#8b5cf6", delay: 0 },
-                        { cx: 110, cy: 90, r: 2, color: "#3b82f6", delay: 0.5 },
-                        { cx: 85, cy: 35, r: 1.5, color: "#C5A059", delay: 1 }
+                        { cx: 35, cy: 60, r: 2.5, color: "hsl(var(--primary))", delay: 0 },
+                        { cx: 110, cy: 90, r: 2, color: "hsl(var(--accent))", delay: 0.5 },
+                        { cx: 85, cy: 35, r: 1.5, color: "hsl(var(--primary))", delay: 1 }
                     ].map((particle, idx) => (
                         <motion.circle
                             key={idx}

@@ -2,41 +2,38 @@ import { Metadata } from 'next';
 import OriginalAbout from "@/styles/original/About";
 
 export const metadata: Metadata = {
-    title: "About DukaanMitra | Leading Web Development Company in India",
-    description: "Learn about DukaanMitra, India's premier web development and digital agency. Discover our mission to create award-winning websites, our expert team of React & Next.js developers, and our commitment to digital excellence. Based in Noida, serving clients worldwide.",
+    title: "About DukaanMitra Studio | AEMY Intelligence Labs (Kanpur)",
+    description: "Learn about DukaanMitra Studio and AEMY Intelligence Labs (UDYAM-UP-43-0216729, Kanpur). Building WhatsApp-first MitraOS, Frontier Munim Jewellery ERP, Dukan Doctor starter kits, and open-source AI systems for Bharat MSMEs.",
     keywords: [
-        "about DukaanMitra",
-        "DukaanMitra team",
-        "DukaanMitra company",
-        "web development company India",
-        "digital agency Noida",
-        "React developers India",
-        "web design team",
-        "DukaanMitra mission",
-        "DukaanMitra vision",
-        "best web agency India"
+        "about DukaanMitra Studio",
+        "AEMY Intelligence Labs Kanpur",
+        "UDYAM-UP-43-0216729",
+        "MitraOS WhatsApp Retail OS",
+        "DukaanMitra Munim ERP",
+        "Dukan Doctor Starter Kits",
+        "1nsharma-labs open source"
     ],
     alternates: {
         canonical: "https://dukaanmitra.in/about/",
     },
     openGraph: {
-        title: "About DukaanMitra | Leading Web Development Company in India",
-        description: "Discover India's premier web development agency. Learn about our mission, expert team, and commitment to digital excellence.",
+        title: "About DukaanMitra Studio | AEMY Intelligence Labs",
+        description: "Engineered in Kanpur by Amit Sharma (AEMY Intelligence Labs): MitraOS, Frontier Munim Jewellery ERP, and Bharat MSME retail technology.",
         url: "https://dukaanmitra.in/about/",
         images: [
             {
                 url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
-                alt: "About DukaanMitra Digital Agency"
+                alt: "DukaanMitra Studio · AEMY Intelligence Labs"
             }
         ],
         type: "website",
     },
     twitter: {
         card: "summary_large_image",
-        title: "About DukaanMitra | Leading Web Development Company in India",
-        description: "Discover India's premier web development agency. Learn about our mission and expert team.",
+        title: "About DukaanMitra Studio | AEMY Intelligence Labs",
+        description: "WhatsApp-first retail systems, Jewellery ERP & AI tooling engineered from Kanpur for Bharat MSMEs.",
         images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };

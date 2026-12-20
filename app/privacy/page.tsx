@@ -1,8 +1,8 @@
 import PageLayout from "@/components/PageLayout";
 
 export const metadata = {
-    title: "Privacy Policy | DukaanMitra",
-    description: "Privacy Policy for DukaanMitra Digital Agency and Template Store.",
+    title: "Privacy Policy | DukaanMitra Studio — AEMY Intelligence Labs",
+    description: "Privacy Policy for DukaanMitra Studio, MitraOS, Dukan Doctor Starter Kits, and DukaanMitra Munim ERP (operated by AEMY Intelligence Labs, UDYAM-UP-43-0216729).",
     alternates: {
         canonical: "https://dukaanmitra.in/privacy/",
     },
@@ -13,7 +13,7 @@ export default function PrivacyPage() {
         <PageLayout>
             <div className="pt-32 pb-12 px-6 container mx-auto text-center">
                 <h1 className="text-4xl md:text-6xl font-display font-bold mb-4 text-foreground">Privacy Policy</h1>
-                <p className="text-xl text-muted-foreground max-w-2xl mx-auto">Transparency in every pixel and practice.</p>
+                <p className="text-xl text-muted-foreground max-w-2xl mx-auto">AEMY Intelligence Labs (UDYAM-UP-43-0216729) · Transparency in every ledger and storefront.</p>
             </div>
 
             {/* Glassmorphic Container */}

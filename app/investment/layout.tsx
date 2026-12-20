@@ -1,41 +1,37 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Pricing & Investment | DukaanMitra Web Development Services",
-    description: "Explore DukaanMitra's transparent pricing for web development services. From $499 basic websites to custom enterprise solutions. View our website packages, maintenance plans, and add-on services. Get 10% off with code MOWGLAI10.",
+    title: "Pricing & Starter Kits | DukaanMitra Studio & Dukan Doctor",
+    description: "Transparent Bharat MSME pricing by DukaanMitra Studio (AEMY Intelligence Labs): Dukan Doctor Daily Packing ₹1,199, Counter Setup ₹1,499, New Shop + MitraOS ₹2,499, Frontier Munim Jewellery ERP ₹4,999, and Royal D2C Storefronts.",
     keywords: [
-        "DukaanMitra pricing",
-        "web development cost",
-        "website design pricing",
-        "custom website cost India",
-        "web development packages",
-        "affordable web design",
-        "website maintenance plans",
-        "ecommerce development cost",
-        "React development pricing",
-        "Next.js development cost"
+        "DukaanMitra Studio pricing",
+        "Dukan Doctor starter kit price",
+        "MitraOS WhatsApp ERP pricing",
+        "Munim Jewellery ERP cost",
+        "Kanpur website pricing INR",
+        "Next.js storefront cost India"
     ],
     alternates: {
         canonical: "https://dukaanmitra.in/investment/",
     },
     openGraph: {
-        title: "Pricing & Investment | DukaanMitra Web Development Services",
-        description: "Transparent pricing for web development services. From $499 basic websites to custom enterprise solutions. View packages and get 10% off.",
+        title: "Pricing & Starter Kits | DukaanMitra Studio",
+        description: "Transparent MSME & enterprise pricing starting from ₹1,199 INR for Dukan Doctor Starter Kits to custom Next.js storefronts & Munim Jewellery ERP.",
         url: "https://dukaanmitra.in/investment/",
         images: [
             {
                 url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
-                alt: "DukaanMitra Pricing and Investment"
+                alt: "DukaanMitra Studio Pricing and Starter Kits"
             }
         ],
         type: "website",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Pricing & Investment | DukaanMitra Web Development Services",
-        description: "Transparent pricing for web development services. From $499 basic websites to enterprise solutions.",
+        title: "Pricing & Starter Kits | DukaanMitra Studio",
+        description: "From ₹1,199 Dukan Doctor starter kits to ₹4,999 Frontier Munim Jewellery ERP and Royal D2C storefronts.",
         images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };

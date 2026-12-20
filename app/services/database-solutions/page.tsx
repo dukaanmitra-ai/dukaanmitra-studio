@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import DatabaseSolutionsClient from "./DatabaseSolutionsClient";
 
 export const metadata: Metadata = {
-    title: "Data Intelligence & Database Solutions | DukaanMitra Digital Agency",
+    title: "Data Intelligence & Database Solutions | DukaanMitra Studio",
     description: "Enterprise database architecture, cloud data migrations, and high-performance data intelligence. Scalable PostgreSQL, Supabase, Redis caching, vector databases, and zero-downtime backups.",
     keywords: [
         "database architecture services",
@@ -71,7 +71,7 @@ const jsonLdService = {
     "serviceType": "Database Architecture & Data Intelligence",
     "provider": {
         "@type": "Organization",
-        "name": "DukaanMitra Digital Agency"
+        "name": "DukaanMitra Studio"
     },
     "areaServed": {
         "@type": "Place",

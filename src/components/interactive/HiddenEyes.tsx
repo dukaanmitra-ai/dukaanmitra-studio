@@ -73,13 +73,13 @@ function EyePair({ id }: EyePairProps) {
                         <svg width="60" height="30" viewBox="0 0 120 60" overflow="visible">
                             <defs>
                                 <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stopColor="#FFE600" />
-                                    <stop offset="100%" stopColor="#22c55e" />
+                                    <stop offset="0%" stopColor="hsl(var(--primary))" />
+                                    <stop offset="100%" stopColor="hsl(var(--accent))" />
                                 </linearGradient>
                             </defs>
                             <path d="M10 22 C45 8, 75 12, 110 36 C75 44, 45 40, 10 22 Z"
-                                fill="#FFE600" stroke={`url(#${gradId})`} strokeWidth="2.5"
-                                style={{ filter: "drop-shadow(0 0 12px rgba(255,230,0,0.8))" }}
+                                fill="hsl(var(--primary))" stroke={`url(#${gradId})`} strokeWidth="2.5"
+                                style={{ filter: "drop-shadow(0 0 12px hsl(var(--primary) / 0.7))" }}
                             />
                             <motion.circle cx="60" cy="29" r="9" fill="#000"
                                 style={{ x: pupilLX, y: pupilLY }}
@@ -90,13 +90,13 @@ function EyePair({ id }: EyePairProps) {
                         {/* Right Eye */}
                         <svg width="60" height="30" viewBox="0 0 120 60" overflow="visible">
                             <path d="M10 36 C45 12, 75 8, 110 22 C75 40, 45 44, 10 36 Z"
-                                fill="#FFE600" stroke={`url(#${gradId})`} strokeWidth="2.5"
-                                style={{ filter: "drop-shadow(0 0 12px rgba(255,230,0,0.8))" }}
+                                fill="hsl(var(--primary))" stroke={`url(#${gradId})`} strokeWidth="2.5"
+                                style={{ filter: "drop-shadow(0 0 12px hsl(var(--primary) / 0.7))" }}
                             />
-                            <motion.circle cx="60" cy="29" r="9" fill="#000"
+                            <motion.circle cx="60" cy="29" r="9" fill="hsl(var(--background))"
                                 style={{ x: pupilRX, y: pupilRY }}
                             />
-                            <circle cx="64" cy="26" r="2.5" fill="white" opacity={0.8} />
+                            <circle cx="64" cy="26" r="2.5" fill="hsl(var(--foreground))" opacity={0.8} />
                         </svg>
                     </motion.div>
                 )}
@@ -104,9 +104,9 @@ function EyePair({ id }: EyePairProps) {
 
             {/* Always-visible subtle glow hint — tiny dots to make eyes findable */}
             {!visible && (
-                <div className="flex gap-8 justify-center items-center w-full h-full opacity-10">
-                    <div className="w-2 h-1 rounded-full bg-[#FFE600] blur-[2px]" />
-                    <div className="w-2 h-1 rounded-full bg-[#FFE600] blur-[2px]" />
+                <div className="flex gap-8 justify-center items-center w-full h-full opacity-15">
+                    <div className="w-2 h-1 rounded-full bg-primary blur-[2px]" />
+                    <div className="w-2 h-1 rounded-full bg-primary blur-[2px]" />
                 </div>
             )}
         </div>

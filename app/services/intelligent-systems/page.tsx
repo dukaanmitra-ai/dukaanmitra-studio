@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import IntelligentSystemsClient from "./IntelligentSystemsClient";
 
 export const metadata: Metadata = {
-    title: "Intelligent Systems & AI Automation | DukaanMitra Digital Agency",
+    title: "Intelligent Systems & AI Automation | DukaanMitra Studio",
     description: "Empower your web applications with next-generation AI. Custom AI agents, LLM integrations (Gemini, Claude, GPT), automated workflows, intelligent chatbots, and predictive data pipelines.",
     keywords: [
         "AI automation",
@@ -72,7 +72,7 @@ const jsonLdService = {
     "serviceType": "Intelligent Systems & AI Automation",
     "provider": {
         "@type": "Organization",
-        "name": "DukaanMitra Digital Agency"
+        "name": "DukaanMitra Studio"
     },
     "areaServed": {
         "@type": "Place",

@@ -155,6 +155,9 @@ const HeroSection = () => {
             id="home"
             className="relative w-full h-[100dvh] z-10 overflow-hidden flex flex-col items-center justify-center border-none py-6 px-4 md:px-8 select-none"
         >
+            <h1 className="sr-only">
+                DukaanMitra Studio — WhatsApp Retail OS, Frontier Munim Jewellery ERP &amp; Dukan Doctor Starter Kits by AEMY Intelligence Labs (Kanpur)
+            </h1>
             {/* Main Content Container - Flex layout sized to prevent scrollbars */}
             {/* max-h-[72dvh] reserves vertical space for the buttons at the bottom on mobile */}
             {/* z-30 and mix-blend-difference allows expanded hover circles to invert the text to black */}

@@ -333,10 +333,10 @@ const translations: Record<Language, Translations> = {
             success: { title: "REQUEST SENT!", description: "Thank you for sharing your vision with us. Our team will analyze your requirements and reach out within 24 hours.", checkEmail: "Check your email", button: "Back to Home" }
         },
         Explore: {
-            hero: { title: "DESIGN", subtitle: "LAYOUTS", description: "Browse our premium website designs built for performance and growth." },
-            stats: { systems: "Templates Available" },
-            filters: { all: "All Templates", filterBtn: "Filters", reset: "Reset", show: "Show", budget: "Budget Range", complexity: "Complexity", tech: "Tech Stack", aesthetics: "Aesthetics", noSignals: "NO MATCHES FOUND", broaden: "Try broadening your search parameters.", resetParams: "Reset Parameters" },
-            card: { viewProject: "View Details", pages: "Pages" }
+            hero: { title: "SYSTEMS", subtitle: "BUILT", description: "Live MitraOS storefronts, Frontier Munim ERP, Dukan Doctor starter kits & Royal D2C blueprints with Mimik guided demos." },
+            stats: { systems: "Live Systems" },
+            filters: { all: "All Systems", filterBtn: "Filters", reset: "Reset", show: "Show", budget: "Budget Range", complexity: "Complexity", tech: "Tech Stack", aesthetics: "Aesthetics", noSignals: "NO MATCHES FOUND", broaden: "Try broadening your search parameters.", resetParams: "Reset Parameters" },
+            card: { viewProject: "Open System", pages: "Screens" }
         }
     },
     hi: {
@@ -471,7 +471,7 @@ const translations: Record<Language, Translations> = {
             hero: { titleMain: "THE", titleSub: "PURCHASE" },
             tabs: { standard: "STANDARD", premium: "PREMIUM" },
             apex: { title: "Apex Solutions", description: "Our premium tier offers bespoke digital architecture, dedicated 24/7 survival support, and unmatched growth for industry leaders.", button: "Inquire for Apex" },
-            brochure: { title: "OUR BROCHURE", description: "Get a detailed breakdown of our wild strategies and success stories.", button: "Download Brochure" },
+            brochure: { title: "OUR BROCHURE", description: "Get a detailed breakdown of our mercantile strategies and success stories.", button: "Download Brochure" },
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us your goal and we'll generate a personalized strategy for your market habitat.", button: "Download Quotation" }
         },
         Pricing: {
@@ -658,7 +658,7 @@ const translations: Record<Language, Translations> = {
             hero: { titleMain: "THE", titleSub: "PURCHASE" },
             tabs: { standard: "STANDARD", premium: "PREMIUM" },
             apex: { title: "Apex Solutions", description: "Our premium tier offers bespoke digital architecture, dedicated 24/7 survival support, and unmatched growth for industry leaders.", button: "Inquire for Apex" },
-            brochure: { title: "OUR BROCHURE", description: "Get a detailed breakdown of our wild strategies and success stories.", button: "Download Brochure" },
+            brochure: { title: "OUR BROCHURE", description: "Get a detailed breakdown of our mercantile strategies and success stories.", button: "Download Brochure" },
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us your goal and we'll generate a personalized strategy for your market habitat.", button: "Download Quotation" }
         },
         Pricing: {
@@ -845,7 +845,7 @@ const translations: Record<Language, Translations> = {
             hero: { titleMain: "THE", titleSub: "PURCHASE" },
             tabs: { standard: "STANDARD", premium: "PREMIUM" },
             apex: { title: "Apex Solutions", description: "Our premium tier offers bespoke digital architecture, dedicated 24/7 survival support, and unmatched growth for industry leaders.", button: "Inquire for Apex" },
-            brochure: { title: "OUR BROCHURE", description: "Get a detailed breakdown of our wild strategies and success stories.", button: "Download Brochure" },
+            brochure: { title: "OUR BROCHURE", description: "Get a detailed breakdown of our mercantile strategies and success stories.", button: "Download Brochure" },
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us your goal and we'll generate a personalized strategy for your market habitat.", button: "Download Quotation" }
         },
         Pricing: {
@@ -1032,7 +1032,7 @@ const translations: Record<Language, Translations> = {
             hero: { titleMain: "THE", titleSub: "PURCHASE" },
             tabs: { standard: "STANDARD", premium: "PREMIUM" },
             apex: { title: "Apex Solutions", description: "Our premium tier offers bespoke digital architecture, dedicated 24/7 survival support, and unmatched growth for industry leaders.", button: "Inquire for Apex" },
-            brochure: { title: "OUR BROCHURE", description: "Get a detailed breakdown of our wild strategies and success stories.", button: "Download Brochure" },
+            brochure: { title: "OUR BROCHURE", description: "Get a detailed breakdown of our mercantile strategies and success stories.", button: "Download Brochure" },
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us your goal and we'll generate a personalized strategy for your market habitat.", button: "Download Quotation" }
         },
         Pricing: {

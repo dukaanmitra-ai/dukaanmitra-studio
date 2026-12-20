@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import DigitalStrategyClient from "./DigitalStrategyClient";
 
 export const metadata: Metadata = {
-    title: "Global Reach & Digital Strategy | DukaanMitra Digital Agency",
+    title: "Global Reach & Digital Strategy | DukaanMitra Studio",
     description: "Expand your brand globally with international SEO, edge localization, multi-region architecture, conversion rate optimization, and world-class digital strategy.",
     keywords: [
         "digital strategy agency",
@@ -70,7 +70,7 @@ const jsonLdService = {
     "serviceType": "Digital Strategy & Global Growth Consulting",
     "provider": {
         "@type": "Organization",
-        "name": "DukaanMitra Digital Agency"
+        "name": "DukaanMitra Studio"
     },
     "areaServed": {
         "@type": "Place",

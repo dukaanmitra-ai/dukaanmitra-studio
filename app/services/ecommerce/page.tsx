@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import EcommerceServiceClient from "./EcommerceServiceClient";
 
 export const metadata: Metadata = {
-    title: "E-Commerce & Online Store Architecture | DukaanMitra Digital Agency",
+    title: "E-Commerce & Online Store Architecture | DukaanMitra Studio",
     description: "Build high-converting custom online stores and e-commerce platforms. Custom catalogs, secure 1-step checkout, multi-gateway payments (Stripe, Razorpay, UPI), real-time inventory, and live order tracking.",
     keywords: [
         "ecommerce development agency",
@@ -71,7 +71,7 @@ const jsonLdService = {
     "serviceType": "E-Commerce Store Development & Architecture",
     "provider": {
         "@type": "Organization",
-        "name": "DukaanMitra Digital Agency"
+        "name": "DukaanMitra Studio"
     },
     "areaServed": {
         "@type": "Place",

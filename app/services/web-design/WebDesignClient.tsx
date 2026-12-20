@@ -29,8 +29,8 @@ import { cn } from "@/lib/utils";
 const themePresets = [
     {
         id: "emerald",
-        name: "Emerald Jungle",
-        primary: "#10b981",
+        name: "Mercantile Mint",
+        primary: "#25D366",
         glow: "rgba(16, 185, 129, 0.25)",
         gradient: "from-emerald-400 via-teal-300 to-green-500",
         accentText: "text-emerald-400",

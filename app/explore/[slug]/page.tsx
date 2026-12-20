@@ -26,19 +26,19 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
     if (!template) {
         return {
-            title: "Template Not Found | DukaanMitra",
-            description: "The requested website template could not be found.",
+            title: "System Not Found | DukaanMitra Studio",
+            description: "The requested DukaanMitra Studio system or blueprint could not be found.",
         };
     }
 
     return {
-        title: `${template.title} - ${template.type} Website Template | DukaanMitra`,
+        title: `${template.title} — ${template.type} Blueprint | DukaanMitra Studio`,
         description: template.description,
         alternates: {
             canonical: `https://dukaanmitra.in/explore/${slug}/`,
         },
         openGraph: {
-            title: `${template.title} - Premium ${template.type} Template | DukaanMitra`,
+            title: `${template.title} — ${template.type} Interactive Demo | DukaanMitra Studio`,
             description: template.description,
             url: `https://dukaanmitra.in/explore/${slug}/`,
             images: [
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
                     url: template.image,
                     width: 1200,
                     height: 630,
-                    alt: template.title,
+                    alt: `${template.title} — DukaanMitra Studio`,
                 },
             ],
             type: "website",
