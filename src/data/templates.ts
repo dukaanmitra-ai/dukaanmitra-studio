@@ -36,23 +36,23 @@ export const sectors: Sector[] = [
     },
     {
         id: 'retail-erp',
-        label: "Munim & Vertical ERPs",
+        label: "Frontier Munim & ERPs",
         icon: GraduationCap,
-        description: "Jewellery 24K/22K live-rate ERP, 3% GST double-entry ledger, AgencyOS & RestaurantOS",
+        description: "Frontier Jewellery 24K/22K live-rate ERP, 3% GST double-entry ledger, AgencyOS & RestaurantOS",
         color: "bg-amber-500/10 text-amber-400 hover:bg-amber-500/20"
     },
     {
         id: 'client-stores',
-        label: "Client Sites & Commerce",
+        label: "Royal D2C & Client Sites",
         icon: Stethoscope,
-        description: "TapSolar, PetsJanu, Banke Bihari Traders, Kanha Construction & Tulika Salon Studio",
+        description: "Royal D2C Engine, TapSolar, PetsJanu, Banke Bihari Traders, Kanha Interiors & Tulika Salon",
         color: "bg-yellow-500/10 text-yellow-400 hover:bg-yellow-500/20"
     },
     {
         id: 'ai-open-core',
         label: "1nsharma-labs AI Stack",
         icon: Dumbbell,
-        description: "PromptArmor, TokenArmor, DroidArmor, SecretArmor, SlashGraph & OmniMCP",
+        description: "PromptArmor, TokenArmor, DroidArmor, SecretArmor, SlashGraph, OmniMCP & Mimik Demos",
         color: "bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25"
     }
 ]
@@ -95,19 +95,19 @@ export const allTemplates: Record<string, Template[]> = {
     'retail-erp': [
         {
             id: 'munim-erp',
-            title: "DukaanMitra Munim Jewellery ERP",
-            description: "Built for Kanpur/Unnao jewellers: munim-core (Next.js 15 double-entry & girvi ledger), munim-storefront (live 24K/22K/18K gold & 999/925 silver calc), dynamic UPI QR & OpenWA PDF bills.",
+            title: "Frontier · DukaanMitra Munim ERP",
+            description: "Multi-tenant Jewellery ERP built in 1nsharma/frontier: GST billing, double-entry accounting, Girvi loan ledger, 24K/22K/18K gold & 999/925 silver live-rate storefront & dynamic UPI QR.",
             image: '/images/systems/munim-erp.svg',
             gallery: ['/images/systems/munim-erp.svg'],
-            tags: ["Munim ERP","Jewellery 24K/22K","3% GST Ledger","Elegant","Dark"],
+            tags: ["Frontier","Munim ERP","Jewellery 24K/22K","3% GST","Dark"],
             price: "₹4,999",
-            features: ["24K/22K/18K Gold & 999/925 Silver Calc","Making + 3% GST Auto-Split","Girvi & Customer Ledger","Dynamic UPI QR Reconciliation","WhatsApp PDF Invoice Delivery"],
+            features: ["Live 24K/22K/18K Gold & 999 Silver Calc","Double-Entry Accounting & Girvi Ledger","Dynamic UPI QR Reconciliation","WhatsApp PDF Bill Dispatch","Multi-Tenant Showrooms & RBAC"],
             pages: 10,
             structure: 'Multi Page',
             type: 'E-commerce',
             cms: 'Dynamic (CMS)',
             liveUrl: "https://dukaanmitra.in/studio",
-            repoUrl: "https://github.com/dukaanmitra-ai/Dukaanmitra-Platform"
+            repoUrl: "https://github.com/1nsharma/frontier"
         },
         {
             id: 'agency-rest-os',
@@ -127,6 +127,22 @@ export const allTemplates: Record<string, Template[]> = {
         }
     ],
     'client-stores': [
+        {
+            id: 'royal-d2c',
+            title: "Royal D2C Engine (Multi-Brand Storefront)",
+            description: "Built in 1nsharma/royal-d2c-engine: multi-brand D2C commerce engine with brand-separated catalogs, PWA storefront, pluggable storage/logistics connectors & stdio MCP server. First brand: Shubh Jewellers [Sample].",
+            image: '/images/systems/royal-d2c.svg',
+            gallery: ['/images/systems/royal-d2c.svg'],
+            tags: ["Royal D2C","Client Storefront","PWA + MCP","Dark","Dynamic"],
+            price: "₹4,999",
+            features: ["Brand-Separated Catalogs & Assets","Upstash KV / Supabase Connectors","Shiprocket & Delhivery Courier Sync","AI Studio Admin Panel","Stdio MCP Server for Agents"],
+            pages: 8,
+            structure: 'Multi Page',
+            type: 'E-commerce',
+            cms: 'Dynamic (CMS)',
+            liveUrl: "https://dukaanmitra.in/studio",
+            repoUrl: "https://github.com/1nsharma/royal-d2c-engine"
+        },
         {
             id: 'tap-solar',
             title: "TapSolar (Solar Hub & Wallet)",
@@ -156,7 +172,7 @@ export const allTemplates: Record<string, Template[]> = {
             structure: 'Multi Page',
             type: 'E-commerce',
             cms: 'Dynamic (CMS)',
-            liveUrl: "https://dukaanmitra.in/studio",
+            liveUrl: "https://petsjanu-com.vercel.app",
             repoUrl: "https://github.com/1nsharma/Petsjanu.com"
         },
         {
@@ -172,7 +188,7 @@ export const allTemplates: Record<string, Template[]> = {
             structure: 'Multi Page',
             type: 'Full Website',
             cms: 'Dynamic (CMS)',
-            liveUrl: "https://dukaanmitra.in/studio",
+            liveUrl: "https://bankebiharitraders-com-amit-sharmas-projects-51de50d7.vercel.app",
             repoUrl: "https://github.com/1nsharma/bankebiharitraders.com"
         },
         {
@@ -204,7 +220,7 @@ export const allTemplates: Record<string, Template[]> = {
             structure: 'Multi Page',
             type: 'Landing Page',
             cms: 'Static',
-            liveUrl: "https://dukaanmitra.in/studio",
+            liveUrl: "https://tulika-pink.vercel.app",
             repoUrl: "https://github.com/1nsharma/Tulika-Saloon-Studio"
         }
     ],
