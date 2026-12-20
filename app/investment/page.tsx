@@ -509,9 +509,9 @@ function InvestmentContent() {
                 >
                     <div className="flex flex-col md:flex-row justify-between items-start md:items-end border-b-2 border-primary/20 pb-12 gap-12">
                         <div>
-                            <span className="text-[10px] md:text-xs font-bold uppercase tracking-[0.5em] text-primary block mb-6">Financial Strategy</span>
+                            <span className="text-[10px] md:text-xs font-bold uppercase tracking-[0.5em] text-primary block mb-6">AEMY Intelligence Labs · Bharat Pricing</span>
                             <h1 className="text-5xl md:text-[6.5rem] lg:text-[7.5rem] font-display font-black leading-tight uppercase tracking-tighter">
-                                The <br /> <span className="text-primary italic">Economy</span>
+                                Starter Kits <br /> <span className="text-primary italic">&amp; Systems</span>
                             </h1>
                         </div>
 

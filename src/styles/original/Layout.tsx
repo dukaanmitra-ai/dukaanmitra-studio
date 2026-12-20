@@ -58,13 +58,13 @@ const OriginalLayout = ({ children }: PageLayoutProps) => {
             <MobileNav />
 
             <main className="relative z-10 w-full overflow-x-clip min-h-dvh">
-                <AnimatePresence mode="wait">
+                <AnimatePresence initial={false} mode="wait">
                     <motion.div
                         key={pathname}
-                        initial={{ opacity: 0, y: 10 }}
+                        initial={{ opacity: 1, y: 0 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -10 }}
-                        transition={{ duration: 0.4, ease: "easeOut" }}
+                        transition={{ duration: 0.3, ease: "easeOut" }}
                         className="gpu-accelerate"
                     >
                         <Suspense fallback={<div className="w-full h-screen flex items-center justify-center text-primary font-display animate-pulse">Loading Content...</div>}>

@@ -438,8 +438,8 @@ function TemplateCard({ template, viewProjectText, pagesText }: { template: Temp
                     />
                 </Link>
 
-                {/* Overhead Status Bar */}
-                <div className="absolute top-0 left-0 w-full p-3 flex justify-between items-start z-10">
+                {/* Overhead Status Bar - top-right aligned to keep SVG preview headers clear */}
+                <div className="absolute top-0 right-0 p-3 flex justify-end items-center gap-2 z-10">
                     <span className="px-2 py-1 bg-black/60 backdrop-blur-md text-[9px] font-bold uppercase tracking-widest text-white border border-white/10 rounded">
                         {template.structure}
                     </span>

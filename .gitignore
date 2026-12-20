@@ -58,3 +58,5 @@ auth-token*
 
 public/.htaccess
 out/.htaccess
+
+.stitch/

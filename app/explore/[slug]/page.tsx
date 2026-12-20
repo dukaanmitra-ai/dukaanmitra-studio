@@ -107,7 +107,6 @@ export default async function TemplateDetailsPage({
                     {/* Visual Background layer */}
                     <div className="fixed top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/10 via-background to-background pointer-events-none -z-20" />
                     <div className="fixed top-[-20%] right-[-10%] w-[800px] h-[800px] bg-primary/10 rounded-full blur-[120px] pointer-events-none -z-10 mix-blend-screen animate-pulse-glow" />
-                    <div className="fixed inset-0 bg-[url('/noise.svg')] opacity-[0.03] mix-blend-overlay pointer-events-none -z-10" />
 
                     <div className="max-w-[1700px] mx-auto pt-24 md:pt-32 pb-48 px-3 sm:px-4 md:px-8 lg:px-12">
 
@@ -140,18 +139,12 @@ export default async function TemplateDetailsPage({
                                     <p className="text-muted-foreground text-sm mt-1">{template.type} Template</p>
                                 </div>
 
-                                {/* Main Image Container with premium shadow/glow */}
+                                {/* Main Image Container with clean border and zero text collision */}
                                 <div className="relative group rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl border border-white/10">
-                                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent z-10 opacity-60" />
                                     <TemplateGallery
                                         images={[template.image, ...(template.gallery || [])]}
                                         title={template.title}
                                     />
-                                    {/* Overlay Content on Image - Desktop only */}
-                                    <div className="hidden absolute bottom-8 left-8 z-20 md:flex flex-col">
-                                        <h2 className="text-3xl font-display font-bold text-white drop-shadow-lg">{template.title}</h2>
-                                        <p className="text-white/80 text-sm font-light tracking-wide">{template.type} Template</p>
-                                    </div>
                                 </div>
                             </div>
 
@@ -174,7 +167,7 @@ export default async function TemplateDetailsPage({
                                             ))}
                                         </div>
 
-                                        <h1 className="hidden lg:block text-3xl md:text-4xl lg:text-5xl font-display font-bold text-white mb-6 leading-[1.1] tracking-tight">
+                                        <h1 className="hidden lg:block text-2xl xl:text-4xl font-display font-bold text-white mb-6 leading-[1.15] tracking-tight break-words">
                                             {template.title}
                                         </h1>
 
