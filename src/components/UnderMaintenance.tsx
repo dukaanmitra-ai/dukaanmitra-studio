@@ -9,8 +9,8 @@ import CustomCursor from "./CustomCursor";
 import XLogo from "@/components/icons/XLogo";
 
 const CONTACT_EMAIL = "hello@dukaanmitra.in";
-const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
-const PHONE_NUMBER = "";
+const WHATSAPP_NUMBER: string = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
+const PHONE_NUMBER: string = "";
 
 const socialLinks = [
     { icon: Instagram, href: "https://1nsharma-labs.github.io/1nsharma-labs/", label: "Instagram" },
