@@ -225,8 +225,48 @@ export default function InteractivePet() {
   const [isRageMorphing, setIsRageMorphing] = useState(false);
   const currentForm = PET_FORMS[activeFormIndex];
 
-  // End-of-page visibility: Pet is ONLY visible when user scrolls to the bottom of the page!
-  const [isAtBottom, setIsAtBottom] = useState(false);
+  // Always accessible in bottom dock (user can minimize anytime with "-")
+  const [isAtBottom, setIsAtBottom] = useState(true);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isBlinking, setIsBlinking] = useState(false);
+  const [gaze, setGaze] = useState({ x: 0, y: 0, tilt: 0 });
+  const petAvatarRef = useRef<HTMLDivElement>(null);
+
+  // Real-time pointer tracking for eyes, brows, head tilt & body lean
+  useEffect(() => {
+    const onPointerMove = (e: PointerEvent) => {
+      const el = petAvatarRef.current;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const dx = e.clientX - cx;
+      const dy = e.clientY - cy;
+      const dist = Math.hypot(dx, dy) || 1;
+      const nx = Math.max(-1, Math.min(1, dx / Math.max(220, dist)));
+      const ny = Math.max(-1, Math.min(1, dy / Math.max(220, dist)));
+      setGaze({
+        x: Number((nx * 3.4).toFixed(2)),
+        y: Number((ny * 2.6).toFixed(2)),
+        tilt: Number((nx * 9).toFixed(1)),
+      });
+    };
+    window.addEventListener("pointermove", onPointerMove, { passive: true });
+    return () => window.removeEventListener("pointermove", onPointerMove);
+  }, []);
+
+  // Natural periodic eye-blink cycle
+  useEffect(() => {
+    let closeTimer: NodeJS.Timeout;
+    const blinkLoop = setInterval(() => {
+      setIsBlinking(true);
+      closeTimer = setTimeout(() => setIsBlinking(false), 140);
+    }, 3400);
+    return () => {
+      clearInterval(blinkLoop);
+      if (closeTimer) clearTimeout(closeTimer);
+    };
+  }, []);
 
   // Randomize outfit/clothes on every site refresh/reload
   useEffect(() => {
@@ -444,29 +484,12 @@ export default function InteractivePet() {
         setActiveSection("Ready to Launch");
       }
 
-      // STRICT USER REQUIREMENT:
-      // Pet ONLY appears when user reaches the end of the page (within 140px or >= 92% scroll).
-      // As soon as user scrolls up, pet disappears immediately!
-      const reachedEnd = maxScroll <= 60 || (scrollY + windowHeight >= docHeight - 140) || progress >= 92;
+      const reachedEnd = true;
 
       setIsAtBottom((prev) => {
-        if (reachedEnd && !prev) {
-          // Just arrived at bottom of page: celebrate and announce today's outfit
+        const atFooter = maxScroll <= 60 || (scrollY + windowHeight >= docHeight - 160) || progress >= 90;
+        if (atFooter && !prev) {
           setPetState("celebrate");
-          spawnParticles(3, "star", currentForm.outfitBadge);
-          triggerThoughtPopup({
-            id: `end-${currentForm.id}`,
-            badge: `✨ ${currentForm.outfitBadge}`,
-            title: `👋 Welcome to the End!`,
-            thought: `Aap page ke end tak pahunch gaye! Aaj maine pehna hai: ${currentForm.outfitName}. Ready to launch your 5-day fast website?`,
-            actionText: "Chat on WhatsApp",
-            actionHref: whatsappUrl
-          }, 8000);
-        } else if (!reachedEnd && prev) {
-          // Scrolled up: dismiss bubble, hub and smoothly exit
-          setIsBubbleVisible(false);
-          setIsHubOpen(false);
-          setPetState("idle");
         }
         return reachedEnd;
       });
@@ -1027,45 +1050,152 @@ export default function InteractivePet() {
               <button
                 onClick={handlePetClick}
                 onMouseEnter={() => {
+                  setIsHovered(true);
                   if (petState === "idle") setPetState("wave");
                 }}
                 onMouseLeave={() => {
+                  setIsHovered(false);
                   if (petState === "wave") setPetState("idle");
                 }}
                 className={`relative cursor-pointer transition-all duration-200 hover:scale-110 active:scale-90 focus:outline-none block ${
                   isRageMorphing ? "animate-bounce scale-125" : ""
                 }`}
                 aria-label={`Interact with DukaanMitra Pet (${currentForm.name})`}
-                title={`Click me to open Hub! Rapidly tap 3+ times to make me angry and morph roop!`}
+                title="Real-time Interactive Munim Pet — Move cursor to track eyes, click for Hub, triple-tap to Morph!"
               >
-                {/* Redesigned DukaanMitra Munim AI Mercantile Companion Avatar */}
+                {/* Real-Time Expressive Interactive Munim Companion (Face Expressions + Body Motion) */}
+                <style>{`
+                  @keyframes pet-breathe { 0%, 100% { transform: translateY(0px) scaleY(1); } 50% { transform: translateY(-2.5px) scaleY(1.02); } }
+                  @keyframes pet-wave-arm { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-28deg); } }
+                  @keyframes pet-foot-stride { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+                  .pet-breathe { animation: pet-breathe 2.8s ease-in-out infinite; transform-origin: 50% 80%; }
+                  .pet-wave-arm { animation: pet-wave-arm 0.45s ease-in-out infinite; transform-origin: 66px 64px; }
+                  .pet-stride-l { animation: pet-foot-stride 0.35s ease-in-out infinite; }
+                  .pet-stride-r { animation: pet-foot-stride 0.35s ease-in-out infinite 0.17s; }
+                `}</style>
                 <div
-                  className="w-[54px] h-[60px] sm:w-[60px] sm:h-[66px] flex items-center justify-center transition-all duration-300"
+                  ref={petAvatarRef}
+                  className="w-[62px] h-[68px] sm:w-[68px] sm:h-[74px] flex items-center justify-center transition-transform duration-150 ease-out"
                   style={{
                     filter: currentForm.filterStyle,
-                    transform:
-                      petState === "runAlt" && direction === "left"
-                        ? "scaleX(-1)"
-                        : isRageMorphing
-                        ? "scale(1.16) rotate(8deg)"
-                        : "none",
+                    transform: isRageMorphing
+                      ? "scale(1.16) rotate(8deg)"
+                      : petState === "jump" || petState === "celebrate"
+                      ? `translateY(-6px) rotate(${gaze.tilt * 0.5}deg)`
+                      : petState === "walkLeft" || petState === "walkRight" || petState === "runAlt"
+                      ? `skewX(${direction === "left" ? "6deg" : "-6deg"}) rotate(${gaze.tilt * 0.4}deg)`
+                      : `rotate(${gaze.tilt * 0.45}deg)`,
                   }}
                 >
-                  <svg viewBox="0 0 80 88" className="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M24 22 L40 8 L56 22" stroke="hsl(var(--accent))" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
-                    <circle cx="40" cy="7" r="3.5" fill="hsl(var(--primary))" />
-                    <rect x="14" y="22" width="52" height="46" rx="14" fill="hsl(var(--card))" stroke="hsl(var(--accent))" strokeWidth="2.5" />
-                    <rect x="20" y="28" width="40" height="34" rx="9" fill="hsl(var(--background))" stroke="hsl(var(--border))" strokeWidth="1" />
-                    <rect x="27" y="39" width="7" height={petState === "jump" || petState === "celebrate" ? 4 : 8} rx="3" fill="hsl(var(--primary))" />
-                    <rect x="46" y="39" width="7" height={petState === "jump" || petState === "celebrate" ? 4 : 8} rx="3" fill="hsl(var(--primary))" />
+                  <svg viewBox="0 0 88 94" className="w-full h-full pet-breathe" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    {/* Dynamic Antenna tilted toward gaze */}
+                    <g style={{ transform: `rotate(${gaze.tilt * 0.8}deg)`, transformOrigin: "44px 22px", transition: "transform 0.12s ease-out" }}>
+                      <path d="M27 22 L44 8 L61 22" stroke="hsl(var(--accent))" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+                      <circle cx="44" cy="7" r={petState === "thinking" || isHovered ? 4.4 : 3.5} fill={petState === "error" ? "#EF4444" : "hsl(var(--primary))"} />
+                    </g>
+
+                    {/* Left & Right Ears / Side Sensors */}
+                    <rect x="10" y="34" width="5" height="16" rx="2.5" fill="hsl(var(--accent))" />
+                    <rect x="73" y="34" width="5" height="16" rx="2.5" fill="hsl(var(--accent))" />
+
+                    {/* Head Chassis with subtle cursor-follow lean */}
+                    <g style={{ transform: `translate(${(gaze.x * 0.35).toFixed(2)}px, ${(gaze.y * 0.25).toFixed(2)}px)`, transition: "transform 0.1s ease-out" }}>
+                      <rect x="16" y="21" width="56" height="44" rx="15" fill="hsl(var(--card))" stroke="hsl(var(--accent))" strokeWidth="2.6" />
+                      {/* Expressive Face Visor */}
+                      <rect x="22" y="27" width="44" height="32" rx="10" fill="hsl(var(--background))" stroke="hsl(var(--border))" strokeWidth="1.2" />
+
+                      {/* Eyebrows (rage / curious / happy) */}
+                      {petState === "error" ? (
+                        <>
+                          <path d="M27 33 L36 37" stroke="#EF4444" strokeWidth="2.4" strokeLinecap="round" />
+                          <path d="M61 33 L52 37" stroke="#EF4444" strokeWidth="2.4" strokeLinecap="round" />
+                        </>
+                      ) : petState === "thinking" ? (
+                        <>
+                          <path d="M27 34 Q32 31 37 34" stroke="hsl(var(--accent))" strokeWidth="2" strokeLinecap="round" />
+                          <path d="M51 36 Q56 36 61 35" stroke="hsl(var(--accent))" strokeWidth="2" strokeLinecap="round" />
+                        </>
+                      ) : null}
+
+                      {/* Interactive Pupils & Expressions */}
+                      {isBlinking ? (
+                        <>
+                          <path d="M28 42 H37" stroke="hsl(var(--primary))" strokeWidth="2.6" strokeLinecap="round" />
+                          <path d="M51 42 H60" stroke="hsl(var(--primary))" strokeWidth="2.6" strokeLinecap="round" />
+                        </>
+                      ) : petState === "celebrate" ? (
+                        <>
+                          <path d="M28 44 Q32.5 36 37 44" stroke="hsl(var(--primary))" strokeWidth="2.8" strokeLinecap="round" fill="none" />
+                          <path d="M51 44 Q55.5 36 60 44" stroke="hsl(var(--primary))" strokeWidth="2.8" strokeLinecap="round" fill="none" />
+                        </>
+                      ) : (
+                        <g style={{ transform: `translate(${gaze.x}px, ${gaze.y}px)`, transition: "transform 0.08s linear" }}>
+                          <rect x="28" y="37" width="8" height={isHovered ? 10 : 8} rx="3.5" fill={petState === "error" ? "#EF4444" : "hsl(var(--primary))"} />
+                          <rect x="52" y="37" width="8" height={isHovered ? 10 : 8} rx="3.5" fill={petState === "error" ? "#EF4444" : "hsl(var(--primary))"} />
+                          {/* Live Eye Glints */}
+                          <circle cx="30.5" cy="39.5" r="1.5" fill="hsl(var(--background))" />
+                          <circle cx="54.5" cy="39.5" r="1.5" fill="hsl(var(--background))" />
+                        </g>
+                      )}
+
+                      {/* Cheeks Glow when Happy/Wave/Celebrate */}
+                      {(isHovered || petState === "wave" || petState === "celebrate") && (
+                        <>
+                          <circle cx="26" cy="49" r="2.4" fill="hsl(var(--accent) / 0.45)" />
+                          <circle cx="62" cy="49" r="2.4" fill="hsl(var(--accent) / 0.45)" />
+                        </>
+                      )}
+
+                      {/* Expressive Mouth */}
+                      <path
+                        d={
+                          petState === "error"
+                            ? "M34 53 L39 49 L44 53 L49 49 L54 53"
+                            : petState === "thinking"
+                            ? "M38 52 Q44 50 50 52"
+                            : isHovered || petState === "celebrate" || petState === "wave"
+                            ? "M34 50 Q44 59 54 50"
+                            : "M36 52 Q44 55 52 52"
+                        }
+                        stroke={petState === "error" ? "#EF4444" : "hsl(var(--accent))"}
+                        strokeWidth="2.5"
+                        strokeLinecap="round"
+                        fill="none"
+                      />
+                    </g>
+
+                    {/* Animated Left & Right Arms (Right waves on hover/wave!) */}
                     <path
-                      d={petState === "celebrate" || petState === "wave" ? "M31 53 Q40 60 49 53" : "M33 54 H47"}
+                      d="M16 68 Q10 73 14 78"
                       stroke="hsl(var(--accent))"
-                      strokeWidth="2.5"
+                      strokeWidth="3"
                       strokeLinecap="round"
+                      fill="none"
                     />
-                    <rect x="26" y="70" width="28" height="12" rx="6" fill="hsl(var(--card))" stroke="hsl(var(--primary))" strokeWidth="1.8" />
-                    <circle cx="40" cy="76" r="2.5" fill="hsl(var(--accent))" />
+                    <g className={isHovered || petState === "wave" || petState === "celebrate" ? "pet-wave-arm" : ""}>
+                      <path
+                        d={isHovered || petState === "wave" || petState === "celebrate" ? "M71 67 Q80 56 76 48" : "M72 68 Q78 73 74 78"}
+                        stroke="hsl(var(--primary))"
+                        strokeWidth="3.2"
+                        strokeLinecap="round"
+                        fill="none"
+                      />
+                      {(isHovered || petState === "wave" || petState === "celebrate") && (
+                        <circle cx="76" cy="47" r="2.5" fill="hsl(var(--accent))" />
+                      )}
+                    </g>
+
+                    {/* Torso & Interactive Stride Feet */}
+                    <rect x="28" y="66" width="32" height="14" rx="7" fill="hsl(var(--card))" stroke="hsl(var(--primary))" strokeWidth="2" />
+                    <circle cx="44" cy="73" r="3" fill="hsl(var(--accent))" />
+
+                    {/* Animated Feet */}
+                    <g className={petState === "walkLeft" || petState === "walkRight" || petState === "runAlt" ? "pet-stride-l" : ""}>
+                      <rect x="31" y="81" width="9" height="5" rx="2.5" fill="hsl(var(--accent))" />
+                    </g>
+                    <g className={petState === "walkLeft" || petState === "walkRight" || petState === "runAlt" ? "pet-stride-r" : ""}>
+                      <rect x="48" y="81" width="9" height="5" rx="2.5" fill="hsl(var(--accent))" />
+                    </g>
                   </svg>
                 </div>
 

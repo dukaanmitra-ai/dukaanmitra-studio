@@ -8,12 +8,12 @@ import React from "react";
 const JungleBackground = () => {
     return (
         <div className="fixed inset-0 w-full h-dvh -z-[100] overflow-hidden pointer-events-none select-none">
-            {/* Base Surface: Paper White (Light) / Mercantile Ink (Dark) */}
-            <div className="fixed inset-0 w-full h-dvh transition-colors duration-700 bg-[#FAFAFA] dark:bg-[#040507]" />
+            {/* Base Surface: Warm Ivory (Light) / Mercantile Ink (Dark) */}
+            <div className="fixed inset-0 w-full h-dvh transition-colors duration-700 bg-[#FAF8F3] dark:bg-[#040507]" />
 
             {/* Precision Ledger Grid */}
             <div
-                className="fixed inset-0 opacity-[0.045] dark:opacity-[0.08] pointer-events-none"
+                className="fixed inset-0 opacity-[0.12] dark:opacity-[0.08] pointer-events-none"
                 style={{
                     backgroundImage: `linear-gradient(to right, rgba(197, 155, 87, 0.35) 1px, transparent 1px), linear-gradient(to bottom, rgba(197, 155, 87, 0.35) 1px, transparent 1px)`,
                     backgroundSize: "44px 44px",

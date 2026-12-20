@@ -344,13 +344,13 @@ export default function HomeContent() {
                                 key={idx}
                                 direction="up"
                                 delay={idx * 0.1}
-                                className="group/tile relative p-5 md:p-6 rounded-2xl border border-white/5 bg-white/[0.02] backdrop-blur-md transition-all duration-500 hover:translate-y-[-2px] overflow-hidden"
+                                className="group/tile relative p-5 md:p-6 rounded-2xl border border-border bg-card/85 backdrop-blur-md transition-all duration-500 overflow-hidden studio-3d-card"
                             >
-                                <div className="absolute inset-0 bg-gradient-to-br from-white/[0.02] to-transparent opacity-0 group-hover/tile:opacity-100 transition-opacity duration-500" />
+                                <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.04] to-transparent opacity-0 group-hover/tile:opacity-100 transition-opacity duration-500" />
                                 <div className={cn("absolute inset-0 rounded-2xl border border-transparent transition-all duration-500", service.border, service.glow)} />
 
                                 <div className="relative z-10 flex items-center gap-4 mb-4">
-                                    <div className="p-3 rounded-xl bg-white/[0.03] border border-white/5 group-hover/tile:border-white/10 group-hover/tile:bg-white/[0.06] transition-all duration-500">
+                                    <div className="p-3 rounded-xl bg-muted/60 border border-border group-hover/tile:border-primary/30 transition-all duration-500">
                                         {service.icon}
                                     </div>
                                     <h3 className="text-base sm:text-lg font-display font-black tracking-tight text-foreground uppercase">

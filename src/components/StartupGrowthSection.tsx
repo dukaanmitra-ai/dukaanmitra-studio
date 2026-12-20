@@ -134,26 +134,26 @@ const StartupGrowthSection = () => {
                         <motion.div key={index} variants={itemVariants} className="h-full">
                             <Link
                                 href={card.href}
-                                className="group relative block h-full p-6 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm hover:bg-white/10 transition-all duration-500 overflow-hidden"
+                                className="group relative block h-full p-6 rounded-3xl border border-border bg-card/85 backdrop-blur-sm hover:border-primary/40 transition-all duration-500 overflow-hidden studio-3d-card"
                             >
                                 <div
                                     className={`absolute inset-0 bg-gradient-to-br ${card.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}
                                 />
 
                                 <div className="relative z-10 flex flex-col h-full bg-transparent">
-                                    <div className="mb-4 p-3 rounded-2xl bg-white/5 w-fit border border-white/10 group-hover:scale-110 transition-transform duration-500">
+                                    <div className="mb-4 p-3 rounded-2xl bg-muted/60 w-fit border border-border group-hover:scale-110 transition-transform duration-500">
                                         {card.icon}
                                     </div>
 
-                                    <h3 className="text-xl font-display font-bold mb-2 group-hover:text-white transition-colors">
+                                    <h3 className="text-xl font-display font-bold mb-2 text-foreground group-hover:text-primary transition-colors">
                                         {card.title}
                                     </h3>
 
-                                    <p className="text-muted-foreground mb-6 text-sm leading-relaxed group-hover:text-white/80 transition-colors line-clamp-3">
+                                    <p className="text-muted-foreground mb-6 text-sm leading-relaxed group-hover:text-foreground/85 transition-colors line-clamp-3">
                                         {card.description}
                                     </p>
 
-                                    <div className="mt-auto flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-primary group-hover:text-white transition-colors">
+                                    <div className="mt-auto flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-primary group-hover:text-accent transition-colors">
                                         Explore <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
                                     </div>
                                 </div>

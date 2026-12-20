@@ -159,11 +159,11 @@ const FullScreenNav = ({ onOpenChat }: FullScreenNavProps) => {
                     !showStrips && "opacity-0 pointer-events-none !hidden"
                 )}
             >
-                <div className="relative left-0 right-0 w-full h-[22px] md:h-[26px] overflow-hidden bg-[#060C09]/90 backdrop-blur-md border-b border-[#C59B57]/30">
+                <div className="relative left-0 right-0 w-full h-[22px] md:h-[26px] overflow-hidden bg-[#F3EFE4]/95 dark:bg-[#060C09]/92 backdrop-blur-md border-b border-[#9B6C1D]/30 dark:border-[#C59B57]/30">
                     <div className="absolute inset-0 flex items-center pointer-events-none">
                         <div className="min-w-[200%] whitespace-nowrap animate-marquee-hr-continuous flex gap-10">
                             {Array.from({ length: 10 }).map((_, i) => (
-                                <span key={i} className="text-[#C59B57] font-mono font-bold uppercase tracking-[0.18em] text-[10px] md:text-[11px]">
+                                <span key={i} className="text-[#875A12] dark:text-[#C59B57] font-mono font-bold uppercase tracking-[0.18em] text-[10px] md:text-[11px]">
                                     DUKAANMITRA STUDIO · MITRA OS · MUNIM JEWELLERY ERP · AEMY INTELLIGENCE LABS KANPUR
                                 </span>
                             ))}
@@ -178,11 +178,11 @@ const FullScreenNav = ({ onOpenChat }: FullScreenNavProps) => {
                     !showStrips && "opacity-0 pointer-events-none !hidden"
                 )}
             >
-                <div className="relative left-0 right-0 w-full h-[22px] md:h-[26px] overflow-hidden bg-[#060C09]/90 backdrop-blur-md border-t border-[#25D366]/25">
+                <div className="relative left-0 right-0 w-full h-[22px] md:h-[26px] overflow-hidden bg-[#F3EFE4]/95 dark:bg-[#060C09]/92 backdrop-blur-md border-t border-[#0F8043]/25 dark:border-[#25D366]/25">
                     <div className="absolute inset-0 flex items-center pointer-events-none">
                         <div className="min-w-[200%] whitespace-nowrap animate-marquee-hr-continuous-slow flex gap-10">
                             {Array.from({ length: 10 }).map((_, i) => (
-                                <span key={i} className="text-emerald-300/90 font-mono font-bold uppercase tracking-[0.18em] text-[10px] md:text-[11px]">
+                                <span key={i} className="text-[#0F8043] dark:text-emerald-300/90 font-mono font-bold uppercase tracking-[0.18em] text-[10px] md:text-[11px]">
                                     WHATSAPP-FIRST RETAIL OS · DUKAN DOCTOR STARTER KITS · 24K/22K LIVE STOREFRONTS · GCGG MADE IN INDIA
                                 </span>
                             ))}

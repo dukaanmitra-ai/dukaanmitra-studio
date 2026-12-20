@@ -188,7 +188,7 @@ const HeroSection = () => {
         <AnimatePresence mode="wait" initial={false}>
             <motion.span
                 key={state.key}
-                className={`absolute ${alignClass} flex items-center gap-[0.26em] origin-center transform-gpu text-white tracking-tighter text-[6.4vw] lg:text-[6.6vw] ${state.fontClass}`}
+                className={`absolute ${alignClass} flex items-center gap-[0.26em] origin-center transform-gpu text-foreground tracking-tighter text-[6.4vw] lg:text-[6.6vw] ${state.fontClass}`}
                 style={{ lineHeight: "1", whiteSpace: "nowrap", color: accentColor }}
             >
                 {state.text.split(" ").map((word, idx) => (
@@ -234,25 +234,24 @@ const HeroSection = () => {
             </motion.div>
 
             <div
-                className="container mx-auto relative z-30 flex flex-col items-center justify-center h-full max-h-[74dvh] md:max-h-[82dvh] w-full max-w-6xl border-none pointer-events-none mix-blend-difference"
-                style={{ mixBlendMode: "difference" }}
+                className="container mx-auto relative z-30 flex flex-col items-center justify-center h-full max-h-[74dvh] md:max-h-[82dvh] w-full max-w-6xl border-none pointer-events-none"
             >
                 {/* Compact Identity Pill */}
                 <motion.div
                     initial={{ opacity: 0, y: -12 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6 }}
-                    className="hidden md:inline-flex items-center gap-2.5 px-4 py-1.5 mb-4 rounded-full border border-[#C59B57]/35 bg-[#060908]/75 backdrop-blur-md text-[11px] font-mono uppercase tracking-[0.2em] text-[#C59B57]"
+                    className="hidden md:inline-flex items-center gap-2.5 px-4 py-1.5 mb-4 rounded-full border border-accent/40 bg-card/85 backdrop-blur-md text-[11px] font-mono uppercase tracking-[0.2em] text-accent shadow-sm"
                 >
-                    <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
+                    <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
                     <span>DukaanMitra Studio · MitraOS · Munim ERP · Kanpur HQ</span>
                 </motion.div>
 
                 {/* 1. DESKTOP ONLY: 4-Row Kinetic Typography + Live Showcase Tiles */}
-                <div className="hidden md:flex flex-col gap-3 sm:gap-5 md:gap-6 lg:gap-7 select-none my-auto w-full max-w-4xl px-8 text-white">
+                <div className="hidden md:flex flex-col gap-3 sm:gap-5 md:gap-6 lg:gap-7 select-none my-auto w-full max-w-4xl px-8 text-foreground studio-3d-stage">
                     {/* Row 1 */}
                     <div className="flex items-center justify-between w-full pl-[4%] pr-[5%]">
-                        <div className="relative h-[1.35em] flex items-center flex-1 justify-start z-20 mix-blend-difference">
+                        <div className="relative h-[1.35em] flex items-center flex-1 justify-start z-20">
                             {renderKineticRow(lineState1, "left-0")}
                         </div>
 
@@ -312,21 +311,21 @@ const HeroSection = () => {
                             </AnimatePresence>
                         </motion.div>
 
-                        <div className="relative h-[1.35em] flex items-center flex-1 justify-end z-20 mix-blend-difference">
+                        <div className="relative h-[1.35em] flex items-center flex-1 justify-end z-20">
                             {renderKineticRow(lineState2, "right-0")}
                         </div>
                     </div>
 
                     {/* Row 3 */}
                     <div className="flex items-center justify-center w-full">
-                        <div className="relative h-[1.35em] flex items-center justify-center w-full z-20 mix-blend-difference">
+                        <div className="relative h-[1.35em] flex items-center justify-center w-full z-20">
                             {renderKineticRow(lineState3, "left-1/2 -translate-x-1/2")}
                         </div>
                     </div>
 
                     {/* Row 4 */}
                     <div className="flex items-center justify-between w-full pl-[5%] pr-[4%]">
-                        <div className="relative h-[1.35em] flex items-center flex-1 justify-start z-20 mix-blend-difference">
+                        <div className="relative h-[1.35em] flex items-center flex-1 justify-start z-20">
                             {renderKineticRow(lineState4, "left-0")}
                         </div>
 
@@ -372,7 +371,7 @@ const HeroSection = () => {
                 </div>
 
                 {/* 2. MOBILE ONLY: Structured Kinetic Editorial Grid */}
-                <div className="flex md:hidden flex-col gap-4 select-none -mt-[14dvh] mb-[10dvh] w-full text-white px-2">
+                <div className="flex md:hidden flex-col gap-4 select-none -mt-[14dvh] mb-[10dvh] w-full text-foreground px-2">
                     <div className="w-full flex justify-center pointer-events-auto">
                         <div
                             className="relative aspect-[16/10] w-[48vw] rounded-xl border border-[#C59B57]/35 overflow-hidden shadow-[0_10px_24px_rgba(0,0,0,0.35)] bg-[#090D12] transform-gpu z-10"
@@ -399,7 +398,7 @@ const HeroSection = () => {
                         </div>
                     </div>
 
-                    <div className="relative h-[1.25em] flex items-center justify-center z-20 mix-blend-difference text-center">
+                    <div className="relative h-[1.25em] flex items-center justify-center z-20 text-center">
                         <AnimatePresence mode="wait" initial={false}>
                             <motion.span
                                 key={lineState1.key}
@@ -407,7 +406,7 @@ const HeroSection = () => {
                                 animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                                 exit={{ opacity: 0, y: -16, filter: "blur(6px)" }}
                                 transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
-                                className={`absolute flex items-center gap-[0.25em] text-white tracking-tighter text-[8vw] ${lineState1.fontClass}`}
+                                className={`absolute flex items-center gap-[0.25em] text-foreground tracking-tighter text-[8vw] ${lineState1.fontClass}`}
                                 style={{ lineHeight: "1", whiteSpace: "nowrap" }}
                             >
                                 {lineState1.text}
@@ -416,7 +415,7 @@ const HeroSection = () => {
                     </div>
 
                     <div className="flex items-center justify-between gap-2 w-full px-3">
-                        <div className="relative h-[2.2em] flex-1 flex items-center justify-start z-20 mix-blend-difference">
+                        <div className="relative h-[2.2em] flex-1 flex items-center justify-start z-20">
                             <AnimatePresence mode="wait" initial={false}>
                                 <motion.span
                                     key={`m-${lineState2.key}`}
@@ -424,7 +423,7 @@ const HeroSection = () => {
                                     animate={{ opacity: 1, x: 0 }}
                                     exit={{ opacity: 0, x: 12 }}
                                     transition={{ duration: 0.5 }}
-                                    className={`absolute left-0 flex flex-col justify-center items-start text-white tracking-tighter text-[6.2vw] leading-tight ${lineState2.fontClass}`}
+                                    className={`absolute left-0 flex flex-col justify-center items-start text-foreground tracking-tighter text-[6.2vw] leading-tight ${lineState2.fontClass}`}
                                 >
                                     <span>{lineState2.text}</span>
                                     <span className={lineState3.fontClass}>{lineState3.text}</span>
@@ -484,7 +483,7 @@ const HeroSection = () => {
                                 </AnimatePresence>
                             </div>
                         </div>
-                        <div className="relative h-[2.2em] flex-1 flex items-center justify-end z-20 mix-blend-difference pr-2">
+                        <div className="relative h-[2.2em] flex-1 flex items-center justify-end z-20 pr-2">
                             <AnimatePresence mode="wait" initial={false}>
                                 <motion.span
                                     key={lineState4.key}
@@ -492,7 +491,7 @@ const HeroSection = () => {
                                     animate={{ opacity: 1, y: 0 }}
                                     exit={{ opacity: 0, y: -14 }}
                                     transition={{ duration: 0.5 }}
-                                    className={`absolute right-0 flex items-center gap-2 text-right text-white tracking-tighter text-[6.4vw] ${lineState4.fontClass}`}
+                                    className={`absolute right-0 flex items-center gap-2 text-right text-foreground tracking-tighter text-[6.4vw] ${lineState4.fontClass}`}
                                     style={{ lineHeight: "1" }}
                                 >
                                     <span>{lineState4.text}</span>
@@ -513,11 +512,11 @@ const HeroSection = () => {
                         href="/ai-analyze"
                         className="group relative flex flex-col items-center justify-center text-center w-28 h-28 md:w-36 md:h-36 rounded-full transition-all duration-500 hover:scale-110"
                     >
-                        <div className="absolute inset-0 rounded-full bg-background/10 backdrop-blur-3xl border border-[#C59B57]/35 transition-all duration-700 ease-[cubic-bezier(0.25,1,0.3,1)] group-hover:scale-[10] group-hover:bg-white z-10" />
-                        <span className="relative z-20 flex flex-col items-center justify-center gap-0.5 text-[10px] md:text-xs font-bold uppercase tracking-[0.15em] leading-tight text-white transition-colors duration-500 group-hover:text-black">
+                        <div className="absolute inset-0 rounded-full bg-card/90 dark:bg-background/15 backdrop-blur-3xl border border-accent/45 transition-all duration-700 ease-[cubic-bezier(0.25,1,0.3,1)] group-hover:scale-[10] group-hover:bg-primary z-10 shadow-md" />
+                        <span className="relative z-20 flex flex-col items-center justify-center gap-0.5 text-[10px] md:text-xs font-bold uppercase tracking-[0.15em] leading-tight text-foreground transition-colors duration-500 group-hover:text-primary-foreground">
                             <span>AI</span>
                             <span>ANALYZE</span>
-                            <ScanLine className="w-3.5 h-3.5 md:w-4 md:h-4 mt-0.5 transition-all duration-500 group-hover:rotate-180 group-hover:text-black" />
+                            <ScanLine className="w-3.5 h-3.5 md:w-4 md:h-4 mt-0.5 transition-all duration-500 group-hover:rotate-180 group-hover:text-primary-foreground" />
                         </span>
                     </Link>
                 </Magnetic>
