@@ -129,13 +129,13 @@ export default function AiAnalyzePage() {
     };
 
     const generateWhatsAppUrl = () => {
-        if (!result) return "https://wa.me/916393741171";
+        if (!result) return "/contact";
         const msg = `Hi DukaanMitra team! I just ran a competitor audit on ${result.domain}:
 • Speed Gap: Their score is ${result.performanceComparison.competitorScore} vs DukaanMitra 98/100
 • Matched Template: ${result.matchedTemplate.title} (${result.matchedTemplate.previewUrl})
 
 I want to build an original, 3x faster platform with DukaanMitra. Please share project scope & timeline!`;
-        return `https://wa.me/916393741171?text=${encodeURIComponent(msg)}`;
+        return `/contact`;
     };
 
     return (

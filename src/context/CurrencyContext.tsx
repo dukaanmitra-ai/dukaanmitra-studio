@@ -29,64 +29,64 @@ const symbols: Record<CurrencyType, string> = {
 
 // Clean localized pricing table for DukaanMitra service tiers
 export const TIER_PRICING: Record<string, Record<CurrencyType, { amount: number; formatted: string }>> = {
-    // Basic service (starts at INR 5000 / USD 55)
+    // Counter / Dukan Doctor Starter (starts at INR 1,499)
     basic: {
-        INR: { amount: 5000, formatted: "₹5,000" },
-        USD: { amount: 55, formatted: "$55" },
-        EUR: { amount: 50, formatted: "€50" },
-        GBP: { amount: 45, formatted: "£45" },
+        INR: { amount: 1499, formatted: "₹1,499" },
+        USD: { amount: 19, formatted: "$19" },
+        EUR: { amount: 18, formatted: "€18" },
+        GBP: { amount: 15, formatted: "£15" },
     },
-    // Advanced service
+    // New Shop + WhatsApp MitraOS (starts at INR 2,499)
     advanced: {
-        INR: { amount: 9999, formatted: "₹9,999" },
-        USD: { amount: 110, formatted: "$110" },
-        EUR: { amount: 100, formatted: "€100" },
-        GBP: { amount: 90, formatted: "£90" },
+        INR: { amount: 2499, formatted: "₹2,499" },
+        USD: { amount: 29, formatted: "$29" },
+        EUR: { amount: 27, formatted: "€27" },
+        GBP: { amount: 24, formatted: "£24" },
     },
-    // Store Essential
+    // Storefront + Munim GST & UPI
     store_essential: {
-        INR: { amount: 12999, formatted: "₹12,999" },
-        USD: { amount: 149, formatted: "$149" },
-        EUR: { amount: 139, formatted: "€139" },
-        GBP: { amount: 119, formatted: "£119" },
+        INR: { amount: 4999, formatted: "₹4,999" },
+        USD: { amount: 59, formatted: "$59" },
+        EUR: { amount: 55, formatted: "€55" },
+        GBP: { amount: 49, formatted: "£49" },
     },
-    // Commerce Pro
+    // Jewellery ERP / Full DukaanMitra Munim
     commerce_pro: {
-        INR: { amount: 24999, formatted: "₹24,999" },
-        USD: { amount: 299, formatted: "$299" },
-        EUR: { amount: 279, formatted: "€279" },
-        GBP: { amount: 239, formatted: "£239" },
+        INR: { amount: 14999, formatted: "₹14,999" },
+        USD: { amount: 179, formatted: "$179" },
+        EUR: { amount: 165, formatted: "€165" },
+        GBP: { amount: 139, formatted: "£139" },
     },
     // Apex Architecture tier
     apex: {
         INR: { amount: 49999, formatted: "₹49,999+" },
-        USD: { amount: 599, formatted: "$599+" },
+        USD: { amount: 599, formatted: "₹24,999+" },
         EUR: { amount: 549, formatted: "€549+" },
         GBP: { amount: 479, formatted: "£479+" },
     },
     // Care maintenance monthly plans
     care: {
         INR: { amount: 1299, formatted: "₹1,299/mo" },
-        USD: { amount: 15, formatted: "$15/mo" },
+        USD: { amount: 15, formatted: "₹1,299/mo" },
         EUR: { amount: 14, formatted: "€14/mo" },
         GBP: { amount: 12, formatted: "£12/mo" },
     },
     growth: {
         INR: { amount: 3499, formatted: "₹3,499/mo" },
-        USD: { amount: 39, formatted: "$39/mo" },
+        USD: { amount: 39, formatted: "₹3,499/mo" },
         EUR: { amount: 36, formatted: "€36/mo" },
         GBP: { amount: 32, formatted: "£32/mo" },
     },
     elite: {
         INR: { amount: 6999, formatted: "₹6,999/mo" },
-        USD: { amount: 79, formatted: "$79/mo" },
+        USD: { amount: 79, formatted: "₹6,999/mo" },
         EUR: { amount: 75, formatted: "€75/mo" },
         GBP: { amount: 65, formatted: "£65/mo" },
     },
     // Brand Evolution
     brand_evolution: {
         INR: { amount: 12999, formatted: "FROM ₹12,999" },
-        USD: { amount: 149, formatted: "FROM $149" },
+        USD: { amount: 149, formatted: "FROM ₹4,999" },
         EUR: { amount: 139, formatted: "FROM €139" },
         GBP: { amount: 119, formatted: "FROM £119" },
     },
@@ -101,13 +101,13 @@ const EU_COUNTRIES = new Set([
 const CurrencyContext = createContext<CurrencyContextProps | undefined>(undefined);
 
 export const CurrencyProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-    const [currency, setCurrencyState] = useState<CurrencyType>("USD");
-    const [country, setCountry] = useState<string>("US");
+    const [currency, setCurrencyState] = useState<CurrencyType>("INR");
+    const [country, setCountry] = useState<string>("IN");
 
     // Auto-detect country & currency on mount with user override support
     useEffect(() => {
         // 1. Check user explicit preference
-        const stored = localStorage.getItem("mowglai_currency") as CurrencyType;
+        const stored = localStorage.getItem("dukaanmitra_currency") as CurrencyType;
         if (stored && rates[stored]) {
             setCurrencyState(stored);
             return;
@@ -212,31 +212,31 @@ export const CurrencyProvider: React.FC<{ children: React.ReactNode }> = ({ chil
         // Check for tier match via planKey or string detection
         const normalized = (planKey || cleanStr).toLowerCase().replace(/[\s-_]+/g, "");
 
-        if (normalized.includes("basic") || cleanStr === "$55" || cleanStr === "$499" || cleanStr === "55") {
+        if (normalized.includes("basic") || cleanStr === "₹1,499" || cleanStr === "$499" || cleanStr === "55") {
             return TIER_PRICING.basic[currency].formatted;
         }
-        if (normalized.includes("advanced") || cleanStr === "$110" || cleanStr === "$999" || cleanStr === "110") {
+        if (normalized.includes("advanced") || cleanStr === "₹2,499" || cleanStr === "$999" || cleanStr === "110") {
             return TIER_PRICING.advanced[currency].formatted;
         }
-        if (normalized.includes("storeessential") || cleanStr === "$149" || cleanStr === "149") {
+        if (normalized.includes("storeessential") || cleanStr === "₹4,999" || cleanStr === "149") {
             return TIER_PRICING.store_essential[currency].formatted;
         }
-        if (normalized.includes("commercepro") || cleanStr === "$299" || cleanStr === "$1,999" || cleanStr === "299") {
+        if (normalized.includes("commercepro") || cleanStr === "₹14,999" || cleanStr === "$1,999" || cleanStr === "299") {
             return TIER_PRICING.commerce_pro[currency].formatted;
         }
         if (normalized.includes("apex") || cleanStr.includes("4,999") || cleanStr.includes("599")) {
             return TIER_PRICING.apex[currency].formatted;
         }
-        if (normalized.includes("care") || cleanStr === "$15/mo") {
+        if (normalized.includes("care") || cleanStr === "₹1,299/mo") {
             return TIER_PRICING.care[currency].formatted;
         }
-        if (normalized.includes("growth") || cleanStr === "$39/mo" || cleanStr === "$49/mo") {
+        if (normalized.includes("growth") || cleanStr === "₹3,499/mo" || cleanStr === "$49/mo") {
             return TIER_PRICING.growth[currency].formatted;
         }
-        if (normalized.includes("elite") || cleanStr === "$79/mo" || cleanStr === "$99/mo") {
+        if (normalized.includes("elite") || cleanStr === "₹6,999/mo" || cleanStr === "$99/mo") {
             return TIER_PRICING.elite[currency].formatted;
         }
-        if (normalized.includes("brandevolution") || cleanStr.toUpperCase().includes("FROM $149") || cleanStr.toUpperCase().includes("FROM $1499")) {
+        if (normalized.includes("brandevolution") || cleanStr.toUpperCase().includes("FROM ₹4,999") || cleanStr.toUpperCase().includes("FROM $1499")) {
             return TIER_PRICING.brand_evolution[currency].formatted;
         }
 

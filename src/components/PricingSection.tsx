@@ -21,7 +21,7 @@ const PricingSection = () => {
     {
       id: "basic",
       name: Pricing.plans.basic.name,
-      price: "$55",
+      price: "₹1,499",
       description: Pricing.plans.basic.description,
       features: Pricing.plans.basic.features,
       popular: false,
@@ -31,7 +31,7 @@ const PricingSection = () => {
     {
       id: "advanced",
       name: Pricing.plans.advanced.name,
-      price: "$110",
+      price: "₹2,499",
       description: Pricing.plans.advanced.description,
       features: Pricing.plans.advanced.features,
       popular: true,
@@ -79,10 +79,10 @@ const PricingSection = () => {
                 "relative p-10 md:p-12 glass-card border transition-all duration-400 hover:-translate-y-4 group flex flex-col h-full overflow-hidden",
                 plan.popular
                   ? (isDark
-                    ? "bg-[#253218]/95 border-primary shadow-[0_0_50px_rgba(var(--primary-rgb),0.3)]"
+                    ? "bg-[#0B1713]/95 border-primary shadow-[0_0_50px_rgba(var(--primary-rgb),0.3)]"
                     : "bg-primary/5 border-primary/40 shadow-[0_0_50px_rgba(var(--primary-rgb),0.1)]")
                   : (isDark
-                    ? "bg-[#253218]/95 border-primary/20"
+                    ? "bg-[#0B1713]/95 border-primary/20"
                     : "bg-background/40 border-primary/20")
               )}
             >
@@ -148,7 +148,7 @@ const PricingSection = () => {
                   className="flex justify-center items-center gap-2 py-2 text-xs font-bold tracking-widest uppercase text-primary/60 hover:text-primary transition-colors cursor-pointer"
                   onClick={(e) => {
                     e.preventDefault();
-                    downloadAsHtml(`/${plan.proposalFile}`, `Mowglai_${plan.name}_Proposal.html`);
+                    downloadAsHtml(`/${plan.proposalFile}`, `DukaanMitra Studio_${plan.name}_Proposal.html`);
                   }}
                 >
                   <Download className="w-4 h-4" />

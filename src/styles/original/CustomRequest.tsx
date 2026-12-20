@@ -26,7 +26,7 @@ const plans: PlanItem[] = [
     {
         name: "BASIC",
         aliases: ["basic"],
-        price: "$55",
+        price: "₹1,499",
         features: [
             "Single page website",
             "Mobile responsive design",
@@ -40,7 +40,7 @@ const plans: PlanItem[] = [
     {
         name: "ADVANCED",
         aliases: ["advanced"],
-        price: "$110",
+        price: "₹2,499",
         features: [
             "Multi-page website (up to 5)",
             "Custom animations",
@@ -70,7 +70,7 @@ const plans: PlanItem[] = [
     {
         name: "STORE ESSENTIAL",
         aliases: ["store essential", "store-essential", "build store", "build-store", "store", "ecommerce", "e-commerce"],
-        price: "$149",
+        price: "₹4,999",
         features: [
             "Full Product Catalog & Categories",
             "Product Details, Images, Pricing & Variants",
@@ -90,7 +90,7 @@ const plans: PlanItem[] = [
     {
         name: "COMMERCE PRO",
         aliases: ["commerce pro", "commerce-pro", "scale store", "scale-store"],
-        price: "$299",
+        price: "₹14,999",
         features: [
             "Everything in Store Essential",
             "Unlimited Products & Complex Variant Matrix",
@@ -123,7 +123,7 @@ const plans: PlanItem[] = [
     {
         name: "APEX",
         aliases: ["apex", "dominate"],
-        price: "$599+",
+        price: "₹24,999+",
         features: [
             "Bespoke Digital Architecture",
             "Survival Ready Support",
@@ -165,7 +165,7 @@ const plans: PlanItem[] = [
     {
         name: "BRAND EVOLUTION",
         aliases: ["brand evolution", "brand-evolution", "evolve"],
-        price: "From $149",
+        price: "From ₹4,999",
         features: [
             "Logo Redesign",
             "Brand Guidelines",
@@ -308,7 +308,7 @@ export default function OriginalCustomRequest() {
                                         className="w-full py-4 px-8 flex items-center justify-center gap-2 bg-primary text-primary-foreground font-display font-bold uppercase tracking-widest hover:bg-primary-foreground hover:text-primary transition-colors duration-300 rounded-full shadow-lg cursor-pointer"
                                         onClick={(e) => {
                                              e.preventDefault();
-                                             downloadAsHtml(`/${plan.proposalFile}`, `Mowglai_${plan.name}_Proposal.html`);
+                                             downloadAsHtml(`/${plan.proposalFile}`, `DukaanMitra Studio_${plan.name}_Proposal.html`);
                                         }}
                                     >
                                         <Download className="w-5 h-5" />

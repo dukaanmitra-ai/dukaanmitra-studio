@@ -169,19 +169,19 @@ const translations: Record<Language, Translations> = {
             deliveringElegance: "Your website is your window to the world."
         },
         Home: {
-            weCreate: "WE CREATE",
-            the: "THE",
-            extraordinary: "EXTRAORDINARY",
-            introText: "In a crowded digital world, DukaanMitra helps your business stand out. We don't just build websites; we create beautiful online experiences that bring your brand's vision to life.",
-            exploreDNA: "Learn About Us",
+            weCreate: "WE BUILD",
+            the: "BHARAT'S",
+            extraordinary: "RETAIL OS",
+            introText: "DukaanMitra Studio (by AEMY Intelligence Labs, UDYAM-UP-43-0216729) turns WhatsApp, UPI QR, and GST billing into one zero-friction operating system for dukandars, jewellers, clinics, and high-growth brands.",
+            exploreDNA: "About AEMY Labs",
             purchase: "Explore",
-            templates: "Templates",
-            templateText: "Launch your website faster with our premium, ready-made templates. Built for high performance and designed to attract clients.",
-            viewTemplates: "VIEW TEMPLATES",
-            readyToBegin: "Ready to Start Your Project?",
-            consultFree: "Talk to an Expert",
-            studioStory: "OUR STORY",
-            knowMore: "Want to learn more? Read our story"
+            templates: "Blueprints",
+            templateText: "Launch in 48 hours with 40+ DukaanMitra industry blueprints — from Jewellery Live-Rate Storefronts to Dukan Doctor starter kits (from ₹1,199).",
+            viewTemplates: "VIEW BLUEPRINTS",
+            readyToBegin: "Ready to Launch Your Dukaan or Brand?",
+            consultFree: "Talk to Kanpur HQ",
+            studioStory: "OUR MISSION",
+            knowMore: "Explore MitraOS & AEMY Intelligence Labs"
         },
         SelectedWork: {
             selected: "Selected",
@@ -288,17 +288,17 @@ const translations: Record<Language, Translations> = {
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us about your project and we'll create a custom plan and quote for your business.", button: "Request Quote" }
         },
         Pricing: {
-            subtitle: "Fair and Transparent Pricing",
+            subtitle: "Transparent INR-First Packs & MSME Pricing",
             download: "Download Proposal",
             plans: {
-                basic: { name: "BASIC", description: "Perfect for small businesses getting started online", features: ["Single page website", "Mobile responsive design", "Basic SEO optimization", "Contact form integration", "1 month support"], button: "GET STARTED" },
-                advanced: { name: "ADVANCED", description: "Ideal for growing businesses needing more features", features: ["Multi-page website (up to 5)", "Custom animations", "Advanced SEO & Analytics", "CMS integration", "E-commerce ready", "3 months support"], button: "GET STARTED" },
-                epic: { name: "EPIC", description: "Full-scale solutions for large organizations", features: ["Unlimited pages", "Custom web applications", "API development", "Database integration", "Priority 24/7 support", "Dedicated team"], button: "GET STARTED" }
+                basic: { name: "COUNTER STARTER", description: "Dukan Doctor Counter Kit + Instant WhatsApp Presence", features: ["Single-page mobile storefront", "Direct WhatsApp order & UPI QR", "Google Business (GMB) local SEO", "Counter QR standee & lead form", "1 month AEMY support"], button: "GET STARTED" },
+                advanced: { name: "NEW SHOP + MITRAOS", description: "Full Dukan Doctor Pack + 5-Page Storefront & Catalog", features: ["Up to 5 custom Next.js pages", "Live catalog & WhatsApp billing sync", "AEO & JSON-LD structured SEO", "CMS & bilingual English/Hinglish", "Razorpay / UPI QR ready", "3 months priority support"], button: "GET STARTED" },
+                epic: { name: "MUNIM ERP / APEX", description: "Jewellery Live-Rate Storefront, Double-Entry Ledger & AI", features: ["24K/22K/18K Gold & Silver live rate UI", "3% GST & double-entry Munim ledger", "Dynamic UPI QR reconciliation", "OpenWA / Cloud API WhatsApp bills", "Custom APIs & Sovereign AI tools", "Dedicated Kanpur engineering support"], button: "BOOK MUNIM DEMO" }
             }
         },
         Contact: {
-            hero: { titleMain: "GET IN", titleSub: "TOUCH", subtitle: "Ready to start your project? Let's create something amazing together." },
-            info: { email: "Email", phone: "Phone & WhatsApp", whatsapp: "WhatsApp", hours: "Hours", hoursValue: "Mon - Sat • Global Zones", location: "HQ Location", locationValue: "Noida, India" },
+            hero: { titleMain: "GET IN", titleSub: "TOUCH", subtitle: "Ready to launch your MSME storefront, Munim ERP, or AI platform? Connect with AEMY Intelligence Labs." },
+            info: { email: "Email", phone: "WhatsApp Desk", whatsapp: "WhatsApp", hours: "Hours", hoursValue: "Mon - Sat • IST & Global", location: "HQ Location", locationValue: "Kanpur & NCR, India" },
             form: {
                 namePlaceholder: "Your Name",
                 emailPlaceholder: "Email Address",
@@ -322,7 +322,7 @@ const translations: Record<Language, Translations> = {
         },
         ProjectRequest: {
             hero: { titleSuffix: "START", includedFeatures: "Included Features", beforeCommit: "Before you commit", downloadText: "Download the detailed proposal to see exactly what features we will build for you.", downloadButton: "Download Proposal" },
-            form: { title: "Tell Us More", subtitle: "To get started, tell us about yourself and what you want to build.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Project Details" }, placeholders: { company: "e.g. Acme Corp", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your business goals and what you want your website to do..." }, button: "Send Project Details" },
+            form: { title: "Tell Us More", subtitle: "To get started, tell us about yourself and what you want to build.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Project Details" }, placeholders: { company: "e.g. Shubh Traders (Sample)", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your business goals and what you want your website to do..." }, button: "Send Project Details" },
             success: { title: "Request Sent!", description: "We've received your project details and will be in touch shortly." }
         },
         CustomRequest: {
@@ -357,18 +357,18 @@ const translations: Record<Language, Translations> = {
         },
         Home: {
             weCreate: "हम बनाते हैं",
-            the: "",
-            extraordinary: "असाधारण",
-            introText: "डिजिटल दुनिया में, मोगलाई वाइल्ड विकास का प्रतीक है। हम सिर्फ वेबसाइट नहीं बनाते; हम डिजिटल पारिस्थितिकी तंत्र का निर्माण करते हैं जो आपके ब्रांड में जान डाल देते हैं।",
-            exploreDNA: "हमारा डीएनए देखें",
-            purchase: "खरीदें",
-            templates: "टेम्पलेट्स",
-            templateText: "हमारे प्रीमियम, उद्योग-विशिष्ट वेबसाइट टेम्पलेट्स के साथ अपने लॉन्च में तेजी लाएं। प्रदर्शन के लिए हस्तशिल्प और रूपांतरित करने के लिए डिज़ाइन किया गया।",
-            viewTemplates: "टेम्पलेट्स देखें",
-            readyToBegin: "यात्रा शुरू करने के लिए तैयार?",
-            consultFree: "निःशुल्क परामर्श",
-            studioStory: "स्टूडियो की कहानी",
-            knowMore: "अभी भी अनिश्चित हैं? और जानें"
+            the: "भारत का",
+            extraordinary: "मित्रा ओएस",
+            introText: "दुकानमित्र स्टूडियो (AEMY Intelligence Labs, UDYAM-UP-43-0216729) कानपुर और पूरे भारत के दुकानदारों, ज्वैलर्स और MSMEs के लिए WhatsApp-फर्स्ट स्टोरफ्रंट, मुनीम GST बिलिंग और UPI सिस्टम तैयार करता है।",
+            exploreDNA: "हमारी कहानी जानें",
+            purchase: "देखें",
+            templates: "ब्लूप्रिंट्स",
+            templateText: "ज्वैलरी लाइव-रेट स्टोरफ्रंट, किराना WhatsApp POS और Dukan Doctor स्टार्टर किट (₹1,199 से शुरू) के 40+ रेडीमेड डिज़ाइन देखें।",
+            viewTemplates: "ब्लूप्रिंट्स देखें",
+            readyToBegin: "अपनी दुकान या ब्रांड ऑनलाइन लाएँ?",
+            consultFree: "फ्री डेमो बुक करें",
+            studioStory: "AEMY लैब्स मिशन",
+            knowMore: "MitraOS और DukaanMitra Munim के बारे में जानें"
         },
         SelectedWork: {
             selected: "चुनिंदा",
@@ -475,17 +475,17 @@ const translations: Record<Language, Translations> = {
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us your goal and we'll generate a personalized strategy for your market habitat.", button: "Download Quotation" }
         },
         Pricing: {
-            subtitle: "Value Beyond Measurement",
-            download: "Download Proposal",
+            subtitle: "किफ़ायती और पारदर्शी भारतीय मूल्य (INR)",
+            download: "प्रस्ताव डाउनलोड करें",
             plans: {
-                basic: { name: "BASIC", description: "Perfect for small businesses getting started online", features: ["Single page website", "Mobile responsive design", "Basic SEO optimization", "Contact form integration", "1 month support"], button: "START ASCENT" },
-                advanced: { name: "ADVANCED", description: "Ideal for growing businesses needing more features", features: ["Multi-page website (up to 5)", "Custom animations", "Advanced SEO & Analytics", "CMS integration", "E-commerce ready", "3 months support"], button: "START ASCENT" },
-                epic: { name: "EPIC", description: "Full-scale solutions for large organizations", features: ["Unlimited pages", "Custom web applications", "API development", "Database integration", "Priority 24/7 support", "Dedicated team"], button: "START DIALOGUE" }
+                basic: { name: "काउंटर स्टार्टर", description: "Dukan Doctor स्टार्टर किट + WhatsApp स्टोरफ्रंट", features: ["सिंगल-पेज मोबाइल वेबसाइट", "डायरेक्ट WhatsApp ऑर्डर व UPI QR", "Google मैप्स (GMB) लोकल SEO", "काउंटर QR स्टैंडी व लीड फॉर्म", "1 महीने की तकनीकी सहायता"], button: "शुरू करें" },
+                advanced: { name: "न्यू शॉप + मित्रा ओएस", description: "कम्प्लीट शॉप पैक + 5-पेज स्टोरफ्रंट और कैटलॉग", features: ["5 तक कस्टम Next.js पेज", "लाइव कैटलॉग व WhatsApp बिलिंग", "AEO और Google सर्च ऑप्टिमाइज़ेशन", "हिंदी/अंग्रेज़ी द्विभाषी सपोर्ट", "Razorpay और UPI भुगतान तैयार", "3 महीने की प्रायोरिटी सहायता"], button: "शुरू करें" },
+                epic: { name: "मुनीम ERP / एपेक्स", description: "ज्वैलरी लाइव-रेट स्टोरफ्रंट, डबल-एंट्री लेजर और AI", features: ["24K/22K/18K गोल्ड और सिल्वर लाइव रेट", "3% GST और डबल-एंट्री मुनीम लेजर", "डायनामिक UPI QR मिलान", "WhatsApp पर ऑटो इनवॉइस डिलीवरी", "कस्टम API और सॉवरेन AI टूल्स", "कानपुर टीम से समर्पित सहायता"], button: "मुनीम डेमो लें" }
             }
         },
         Contact: {
-            hero: { titleMain: "GET IN", titleSub: "TOUCH", subtitle: "Ready to start your project? Let's create something amazing together." },
-            info: { email: "Email", phone: "Phone & WhatsApp", whatsapp: "WhatsApp", hours: "Hours", hoursValue: "Mon - Sat • Global Zones", location: "HQ Location", locationValue: "Noida, India" },
+            hero: { titleMain: "संपर्क", titleSub: "करें", subtitle: "अपने व्यवसाय के लिए MitraOS, Munim ERP या आधुनिक वेबसाइट शुरू करने के लिए बात करें।" },
+            info: { email: "ईमेल", phone: "WhatsApp डेस्क", whatsapp: "व्हाट्सएप", hours: "समय", hoursValue: "सोम - शनि • IST", location: "मुख्यालय", locationValue: "कानपुर व NCR, भारत" },
             form: {
                 namePlaceholder: "Your Name",
                 emailPlaceholder: "Email Address",
@@ -509,7 +509,7 @@ const translations: Record<Language, Translations> = {
         },
         ProjectRequest: {
             hero: { titleSuffix: "ASCENT", includedFeatures: "Included Features", beforeCommit: "Before you commit", downloadText: "Download the detailed PDF roadmap for the plan to see exactly what we will build for you.", downloadButton: "Download Proposal" },
-            form: { title: "Tell Us More", subtitle: "To initialize the protocol, we need to know who you are and what you want to achieve.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Vision / Work Plan" }, placeholders: { company: "e.g. Acme Corp", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your goals, requirements, or what you want to achieve..." }, button: "Send Project Details" },
+            form: { title: "Tell Us More", subtitle: "To initialize the protocol, we need to know who you are and what you want to achieve.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Vision / Work Plan" }, placeholders: { company: "e.g. Shubh Traders (Sample)", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your goals, requirements, or what you want to achieve..." }, button: "Send Project Details" },
             success: { title: "Request Sent!", description: "We've received your project details and will be in touch shortly." }
         },
         CustomRequest: {
@@ -546,7 +546,7 @@ const translations: Record<Language, Translations> = {
             weCreate: "CREAMOS",
             the: "LO",
             extraordinary: "EXTRAORDINARIO",
-            introText: "En un paisaje digital lleno de lo mundano, DukaanMitra Wild se erige como un faro de crecimiento. No solo construimos sitios web; arquitectamos ecosistemas digitales que dan vida a la visión de su marca.",
+            introText: "En un paisaje digital lleno de lo mundano, DukaanMitra Studio se erige como un faro de crecimiento. No solo construimos sitios web; arquitectamos ecosistemas digitales que dan vida a la visión de su marca.",
             exploreDNA: "Explora Nuestro ADN",
             purchase: "Comprar",
             templates: "Plantillas",
@@ -662,17 +662,17 @@ const translations: Record<Language, Translations> = {
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us your goal and we'll generate a personalized strategy for your market habitat.", button: "Download Quotation" }
         },
         Pricing: {
-            subtitle: "Value Beyond Measurement",
-            download: "Download Proposal",
+            subtitle: "किफ़ायती और पारदर्शी भारतीय मूल्य (INR)",
+            download: "प्रस्ताव डाउनलोड करें",
             plans: {
-                basic: { name: "BASIC", description: "Perfect for small businesses getting started online", features: ["Single page website", "Mobile responsive design", "Basic SEO optimization", "Contact form integration", "1 month support"], button: "START ASCENT" },
-                advanced: { name: "ADVANCED", description: "Ideal for growing businesses needing more features", features: ["Multi-page website (up to 5)", "Custom animations", "Advanced SEO & Analytics", "CMS integration", "E-commerce ready", "3 months support"], button: "START ASCENT" },
-                epic: { name: "EPIC", description: "Full-scale solutions for large organizations", features: ["Unlimited pages", "Custom web applications", "API development", "Database integration", "Priority 24/7 support", "Dedicated team"], button: "START DIALOGUE" }
+                basic: { name: "काउंटर स्टार्टर", description: "Dukan Doctor स्टार्टर किट + WhatsApp स्टोरफ्रंट", features: ["सिंगल-पेज मोबाइल वेबसाइट", "डायरेक्ट WhatsApp ऑर्डर व UPI QR", "Google मैप्स (GMB) लोकल SEO", "काउंटर QR स्टैंडी व लीड फॉर्म", "1 महीने की तकनीकी सहायता"], button: "शुरू करें" },
+                advanced: { name: "न्यू शॉप + मित्रा ओएस", description: "कम्प्लीट शॉप पैक + 5-पेज स्टोरफ्रंट और कैटलॉग", features: ["5 तक कस्टम Next.js पेज", "लाइव कैटलॉग व WhatsApp बिलिंग", "AEO और Google सर्च ऑप्टिमाइज़ेशन", "हिंदी/अंग्रेज़ी द्विभाषी सपोर्ट", "Razorpay और UPI भुगतान तैयार", "3 महीने की प्रायोरिटी सहायता"], button: "शुरू करें" },
+                epic: { name: "मुनीम ERP / एपेक्स", description: "ज्वैलरी लाइव-रेट स्टोरफ्रंट, डबल-एंट्री लेजर और AI", features: ["24K/22K/18K गोल्ड और सिल्वर लाइव रेट", "3% GST और डबल-एंट्री मुनीम लेजर", "डायनामिक UPI QR मिलान", "WhatsApp पर ऑटो इनवॉइस डिलीवरी", "कस्टम API और सॉवरेन AI टूल्स", "कानपुर टीम से समर्पित सहायता"], button: "मुनीम डेमो लें" }
             }
         },
         Contact: {
-            hero: { titleMain: "GET IN", titleSub: "TOUCH", subtitle: "Ready to start your project? Let's create something amazing together." },
-            info: { email: "Email", phone: "Phone & WhatsApp", whatsapp: "WhatsApp", hours: "Hours", hoursValue: "Mon - Sat • Global Zones", location: "HQ Location", locationValue: "Noida, India" },
+            hero: { titleMain: "संपर्क", titleSub: "करें", subtitle: "अपने व्यवसाय के लिए MitraOS, Munim ERP या आधुनिक वेबसाइट शुरू करने के लिए बात करें।" },
+            info: { email: "ईमेल", phone: "WhatsApp डेस्क", whatsapp: "व्हाट्सएप", hours: "समय", hoursValue: "सोम - शनि • IST", location: "मुख्यालय", locationValue: "कानपुर व NCR, भारत" },
             form: {
                 namePlaceholder: "Your Name",
                 emailPlaceholder: "Email Address",
@@ -696,7 +696,7 @@ const translations: Record<Language, Translations> = {
         },
         ProjectRequest: {
             hero: { titleSuffix: "ASCENT", includedFeatures: "Included Features", beforeCommit: "Before you commit", downloadText: "Download the detailed PDF roadmap for the plan to see exactly what we will build for you.", downloadButton: "Download Proposal" },
-            form: { title: "Tell Us More", subtitle: "To initialize the protocol, we need to know who you are and what you want to achieve.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Vision / Work Plan" }, placeholders: { company: "e.g. Acme Corp", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your goals, requirements, or what you want to achieve..." }, button: "Send Project Details" },
+            form: { title: "Tell Us More", subtitle: "To initialize the protocol, we need to know who you are and what you want to achieve.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Vision / Work Plan" }, placeholders: { company: "e.g. Shubh Traders (Sample)", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your goals, requirements, or what you want to achieve..." }, button: "Send Project Details" },
             success: { title: "Request Sent!", description: "We've received your project details and will be in touch shortly." }
         },
         CustomRequest: {
@@ -733,7 +733,7 @@ const translations: Record<Language, Translations> = {
             weCreate: "NOUS CRÉONS",
             the: "L'",
             extraordinary: "EXTRAORDINAIRE",
-            introText: "Dans un paysage numérique encombré, DukaanMitra Wild se dresse comme un phare. Nous construisons des écosystèmes numériques qui donnent vie à votre marque.",
+            introText: "Dans un paysage numérique encombré, DukaanMitra Studio se dresse comme un phare. Nous construisons des écosystèmes numériques qui donnent vie à votre marque.",
             exploreDNA: "Explorer Notre ADN",
             purchase: "Acheter",
             templates: "Modèles",
@@ -849,17 +849,17 @@ const translations: Record<Language, Translations> = {
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us your goal and we'll generate a personalized strategy for your market habitat.", button: "Download Quotation" }
         },
         Pricing: {
-            subtitle: "Value Beyond Measurement",
-            download: "Download Proposal",
+            subtitle: "किफ़ायती और पारदर्शी भारतीय मूल्य (INR)",
+            download: "प्रस्ताव डाउनलोड करें",
             plans: {
-                basic: { name: "BASIC", description: "Perfect for small businesses getting started online", features: ["Single page website", "Mobile responsive design", "Basic SEO optimization", "Contact form integration", "1 month support"], button: "START ASCENT" },
-                advanced: { name: "ADVANCED", description: "Ideal for growing businesses needing more features", features: ["Multi-page website (up to 5)", "Custom animations", "Advanced SEO & Analytics", "CMS integration", "E-commerce ready", "3 months support"], button: "START ASCENT" },
-                epic: { name: "EPIC", description: "Full-scale solutions for large organizations", features: ["Unlimited pages", "Custom web applications", "API development", "Database integration", "Priority 24/7 support", "Dedicated team"], button: "START DIALOGUE" }
+                basic: { name: "काउंटर स्टार्टर", description: "Dukan Doctor स्टार्टर किट + WhatsApp स्टोरफ्रंट", features: ["सिंगल-पेज मोबाइल वेबसाइट", "डायरेक्ट WhatsApp ऑर्डर व UPI QR", "Google मैप्स (GMB) लोकल SEO", "काउंटर QR स्टैंडी व लीड फॉर्म", "1 महीने की तकनीकी सहायता"], button: "शुरू करें" },
+                advanced: { name: "न्यू शॉप + मित्रा ओएस", description: "कम्प्लीट शॉप पैक + 5-पेज स्टोरफ्रंट और कैटलॉग", features: ["5 तक कस्टम Next.js पेज", "लाइव कैटलॉग व WhatsApp बिलिंग", "AEO और Google सर्च ऑप्टिमाइज़ेशन", "हिंदी/अंग्रेज़ी द्विभाषी सपोर्ट", "Razorpay और UPI भुगतान तैयार", "3 महीने की प्रायोरिटी सहायता"], button: "शुरू करें" },
+                epic: { name: "मुनीम ERP / एपेक्स", description: "ज्वैलरी लाइव-रेट स्टोरफ्रंट, डबल-एंट्री लेजर और AI", features: ["24K/22K/18K गोल्ड और सिल्वर लाइव रेट", "3% GST और डबल-एंट्री मुनीम लेजर", "डायनामिक UPI QR मिलान", "WhatsApp पर ऑटो इनवॉइस डिलीवरी", "कस्टम API और सॉवरेन AI टूल्स", "कानपुर टीम से समर्पित सहायता"], button: "मुनीम डेमो लें" }
             }
         },
         Contact: {
-            hero: { titleMain: "GET IN", titleSub: "TOUCH", subtitle: "Ready to start your project? Let's create something amazing together." },
-            info: { email: "Email", phone: "Phone & WhatsApp", whatsapp: "WhatsApp", hours: "Hours", hoursValue: "Mon - Sat • Global Zones", location: "HQ Location", locationValue: "Noida, India" },
+            hero: { titleMain: "संपर्क", titleSub: "करें", subtitle: "अपने व्यवसाय के लिए MitraOS, Munim ERP या आधुनिक वेबसाइट शुरू करने के लिए बात करें।" },
+            info: { email: "ईमेल", phone: "WhatsApp डेस्क", whatsapp: "व्हाट्सएप", hours: "समय", hoursValue: "सोम - शनि • IST", location: "मुख्यालय", locationValue: "कानपुर व NCR, भारत" },
             form: {
                 namePlaceholder: "Your Name",
                 emailPlaceholder: "Email Address",
@@ -883,7 +883,7 @@ const translations: Record<Language, Translations> = {
         },
         ProjectRequest: {
             hero: { titleSuffix: "ASCENT", includedFeatures: "Included Features", beforeCommit: "Before you commit", downloadText: "Download the detailed PDF roadmap for the plan to see exactly what we will build for you.", downloadButton: "Download Proposal" },
-            form: { title: "Tell Us More", subtitle: "To initialize the protocol, we need to know who you are and what you want to achieve.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Vision / Work Plan" }, placeholders: { company: "e.g. Acme Corp", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your goals, requirements, or what you want to achieve..." }, button: "Send Project Details" },
+            form: { title: "Tell Us More", subtitle: "To initialize the protocol, we need to know who you are and what you want to achieve.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Vision / Work Plan" }, placeholders: { company: "e.g. Shubh Traders (Sample)", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your goals, requirements, or what you want to achieve..." }, button: "Send Project Details" },
             success: { title: "Request Sent!", description: "We've received your project details and will be in touch shortly." }
         },
         CustomRequest: {
@@ -920,7 +920,7 @@ const translations: Record<Language, Translations> = {
             weCreate: "私たちが創る",
             the: "",
             extraordinary: "非日常",
-            introText: "平凡なものが溢れるデジタル環境の中で、DukaanMitra Wild は成長の光として立っています。私たちは単にウェブサイトを構築するのではなく、ブランドのビジョンに命を吹き込むデジタル エコシステムを設計します。",
+            introText: "平凡なものが溢れるデジタル環境の中で、DukaanMitra Studio は成長の光として立っています。私たちは単にウェブサイトを構築するのではなく、ブランドのビジョンに命を吹き込むデジタル エコシステムを設計します。",
             exploreDNA: "私たちのDNAを探る",
             purchase: "購入",
             templates: "テンプレート",
@@ -1036,17 +1036,17 @@ const translations: Record<Language, Translations> = {
             customQuote: { title: "CUSTOM QUOTATION", description: "Tell us your goal and we'll generate a personalized strategy for your market habitat.", button: "Download Quotation" }
         },
         Pricing: {
-            subtitle: "Value Beyond Measurement",
-            download: "Download Proposal",
+            subtitle: "किफ़ायती और पारदर्शी भारतीय मूल्य (INR)",
+            download: "प्रस्ताव डाउनलोड करें",
             plans: {
-                basic: { name: "BASIC", description: "Perfect for small businesses getting started online", features: ["Single page website", "Mobile responsive design", "Basic SEO optimization", "Contact form integration", "1 month support"], button: "START ASCENT" },
-                advanced: { name: "ADVANCED", description: "Ideal for growing businesses needing more features", features: ["Multi-page website (up to 5)", "Custom animations", "Advanced SEO & Analytics", "CMS integration", "E-commerce ready", "3 months support"], button: "START ASCENT" },
-                epic: { name: "EPIC", description: "Full-scale solutions for large organizations", features: ["Unlimited pages", "Custom web applications", "API development", "Database integration", "Priority 24/7 support", "Dedicated team"], button: "START DIALOGUE" }
+                basic: { name: "काउंटर स्टार्टर", description: "Dukan Doctor स्टार्टर किट + WhatsApp स्टोरफ्रंट", features: ["सिंगल-पेज मोबाइल वेबसाइट", "डायरेक्ट WhatsApp ऑर्डर व UPI QR", "Google मैप्स (GMB) लोकल SEO", "काउंटर QR स्टैंडी व लीड फॉर्म", "1 महीने की तकनीकी सहायता"], button: "शुरू करें" },
+                advanced: { name: "न्यू शॉप + मित्रा ओएस", description: "कम्प्लीट शॉप पैक + 5-पेज स्टोरफ्रंट और कैटलॉग", features: ["5 तक कस्टम Next.js पेज", "लाइव कैटलॉग व WhatsApp बिलिंग", "AEO और Google सर्च ऑप्टिमाइज़ेशन", "हिंदी/अंग्रेज़ी द्विभाषी सपोर्ट", "Razorpay और UPI भुगतान तैयार", "3 महीने की प्रायोरिटी सहायता"], button: "शुरू करें" },
+                epic: { name: "मुनीम ERP / एपेक्स", description: "ज्वैलरी लाइव-रेट स्टोरफ्रंट, डबल-एंट्री लेजर और AI", features: ["24K/22K/18K गोल्ड और सिल्वर लाइव रेट", "3% GST और डबल-एंट्री मुनीम लेजर", "डायनामिक UPI QR मिलान", "WhatsApp पर ऑटो इनवॉइस डिलीवरी", "कस्टम API और सॉवरेन AI टूल्स", "कानपुर टीम से समर्पित सहायता"], button: "मुनीम डेमो लें" }
             }
         },
         Contact: {
-            hero: { titleMain: "GET IN", titleSub: "TOUCH", subtitle: "Ready to start your project? Let's create something amazing together." },
-            info: { email: "Email", phone: "Phone & WhatsApp", whatsapp: "WhatsApp", hours: "Hours", hoursValue: "Mon - Sat • Global Zones", location: "HQ Location", locationValue: "Noida, India" },
+            hero: { titleMain: "संपर्क", titleSub: "करें", subtitle: "अपने व्यवसाय के लिए MitraOS, Munim ERP या आधुनिक वेबसाइट शुरू करने के लिए बात करें।" },
+            info: { email: "ईमेल", phone: "WhatsApp डेस्क", whatsapp: "व्हाट्सएप", hours: "समय", hoursValue: "सोम - शनि • IST", location: "मुख्यालय", locationValue: "कानपुर व NCR, भारत" },
             form: {
                 namePlaceholder: "Your Name",
                 emailPlaceholder: "Email Address",
@@ -1070,7 +1070,7 @@ const translations: Record<Language, Translations> = {
         },
         ProjectRequest: {
             hero: { titleSuffix: "ASCENT", includedFeatures: "Included Features", beforeCommit: "Before you commit", downloadText: "Download the detailed PDF roadmap for the plan to see exactly what we will build for you.", downloadButton: "Download Proposal" },
-            form: { title: "Tell Us More", subtitle: "To initialize the protocol, we need to know who you are and what you want to achieve.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Vision / Work Plan" }, placeholders: { company: "e.g. Acme Corp", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your goals, requirements, or what you want to achieve..." }, button: "Send Project Details" },
+            form: { title: "Tell Us More", subtitle: "To initialize the protocol, we need to know who you are and what you want to achieve.", labels: { company: "Company / Entity Name", contactName: "Contact Name", email: "Email Address", startDate: "Target Start Date", vision: "Vision / Work Plan" }, placeholders: { company: "e.g. Shubh Traders (Sample)", contactName: "Your Name", email: "you@company.com", startDate: "e.g. Next Month, ASAP", vision: "Describe your goals, requirements, or what you want to achieve..." }, button: "Send Project Details" },
             success: { title: "Request Sent!", description: "We've received your project details and will be in touch shortly." }
         },
         CustomRequest: {

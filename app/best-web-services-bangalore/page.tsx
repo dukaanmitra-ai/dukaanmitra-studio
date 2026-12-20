@@ -5,7 +5,7 @@ import PageLayout from "@/components/PageLayout";
 
 export const metadata: Metadata = {
     title: "Best Web Services in Bangalore | Top Web Development Agency DukaanMitra",
-    description: "Looking for the best web services in Bangalore (Bengaluru)? DukaanMitra engineers ultra-fast Next.js platforms, SaaS MVPs, 3D web applications, and AI-optimized SEO starting at ₹5,000 INR / $55 USD.",
+    description: "Looking for the best web services in Bangalore (Bengaluru)? DukaanMitra engineers ultra-fast Next.js platforms, SaaS MVPs, 3D web applications, and AI-optimized SEO starting at ₹1,499 INR (Starter Kits & Storefronts).",
     keywords: [
         "best web services in Bangalore",
         "best web services in Bengaluru",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: "Best Web Services in Bangalore | DukaanMitra Digital Agency",
-        description: "Silicon Valley-caliber web development for startups and enterprises across Bengaluru. High-performance Next.js websites starting at ₹5,000 INR ($55 USD).",
+        description: "Silicon Valley-caliber web development for startups and enterprises across Bengaluru. High-performance Next.js websites starting at ₹1,499 INR.",
         url: "https://dukaanmitra.in/best-web-services-bangalore/",
         siteName: "DukaanMitra",
         images: [{
@@ -107,7 +107,7 @@ const jsonLdData = {
                     "name": "Why do Bangalore tech startups choose DukaanMitra for web engineering?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Bangalore founders demand sub-second load times, modern React/Next.js architectures, and AI search visibility. DukaanMitra provides elite web engineering starting at just ₹5,000 INR / $55 USD, enabling startups to launch fast without burning capital."
+                        "text": "Bangalore founders demand sub-second load times, modern React/Next.js architectures, and AI search visibility. DukaanMitra provides elite web engineering starting at just ₹1,499 INR (Starter Kits & Storefronts), enabling startups to launch fast without burning capital."
                     }
                 },
                 {
@@ -145,7 +145,7 @@ export default function BestWebServicesBangalore() {
                 </h1>
 
                 <p className="text-foreground/80 text-lg md:text-2xl font-light max-w-3xl leading-relaxed mb-10">
-                    Engineered for high-growth tech startups, D2C innovators, and enterprises across Koramangala, Indiranagar, and HSR Layout. We build ultra-fast Next.js architectures, 3D web apps, and AI-optimized search platforms starting from <span className="text-primary font-bold">₹5,000 INR ($55 USD)</span>.
+                    Engineered for high-growth tech startups, D2C innovators, and enterprises across Koramangala, Indiranagar, and HSR Layout. We build ultra-fast Next.js architectures, 3D web apps, and AI-optimized search platforms starting from <span className="text-primary font-bold">₹1,499 INR</span>.
                 </p>
 
                 {/* Primary CTAs */}
@@ -161,7 +161,7 @@ export default function BestWebServicesBangalore() {
                         href="/investment"
                         className="inline-flex items-center gap-2 px-8 py-4 border border-primary/30 text-foreground font-bold uppercase tracking-widest text-sm md:text-base rounded-full hover:bg-primary/10 transition-colors"
                     >
-                        Explore Pricing (From ₹5,000 / $55)
+                        Explore Pricing (From ₹1,499)
                     </Link>
                 </div>
 
@@ -173,7 +173,7 @@ export default function BestWebServicesBangalore() {
                         <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                             Sub-second LCP performance, server actions, and cloud scalability tailored for Bangalore startups and founders.
                         </p>
-                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹5,000 / $55</span>
+                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹1,499</span>
                     </div>
 
                     <div className="p-8 rounded-2xl bg-white/[0.02] border border-primary/20 backdrop-blur-md">

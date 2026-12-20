@@ -44,7 +44,7 @@ const faqItems: FaqItem[] = [
     {
         id: 7,
         question: "What are your service pricing rates?",
-        answer: "Our web development packages start at ₹5,000 INR ($55 USD) for essential single-page and starter solutions, ₹9,999 INR ($110 USD) for multi-page business architectures, ₹12,999 INR ($149 USD) for e-commerce storefronts, and tailored pricing for bespoke full-stack applications."
+        answer: "Our web development packages start at ₹1,499 INR for essential single-page and starter solutions, ₹2,499 INR for multi-page business architectures, ₹12,999 INR ($149 USD) for e-commerce storefronts, and tailored pricing for bespoke full-stack applications."
     }
 ];
 

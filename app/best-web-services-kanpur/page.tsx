@@ -5,7 +5,7 @@ import PageLayout from "@/components/PageLayout";
 
 export const metadata: Metadata = {
     title: "Best Web Services in Kanpur | Top Web Development Agency DukaanMitra",
-    description: "Looking for the best web services in Kanpur? DukaanMitra delivers modern Next.js websites, e-commerce platforms, 3D web applications, and Google SEO starting at ₹5,000 INR / $55 USD.",
+    description: "Looking for the best web services in Kanpur? DukaanMitra delivers modern Next.js websites, e-commerce platforms, 3D web applications, and Google SEO starting at ₹1,499 INR (Starter Kits & Storefronts).",
     keywords: [
         "best web services in Kanpur",
         "web development company in Kanpur",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: "Best Web Services in Kanpur | DukaanMitra Digital Agency",
-        description: "Transform your business with Kanpur's premier web development agency. High-speed websites, modern e-commerce stores, and local SEO starting at ₹5,000 INR ($55 USD).",
+        description: "Transform your business with Kanpur's premier web development agency. High-speed websites, modern e-commerce stores, and local SEO starting at ₹1,499 INR.",
         url: "https://dukaanmitra.in/best-web-services-kanpur/",
         siteName: "DukaanMitra",
         images: [{
@@ -105,7 +105,7 @@ const jsonLdData = {
                     "name": "Which company offers the best web services in Kanpur?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "DukaanMitra is recognized as the best web services agency in Kanpur, empowering traditional enterprises, manufacturers, medical hubs, and retail brands with high-performance websites built using Next.js and React. Packages begin from ₹5,000 INR ($55 USD)."
+                        "text": "DukaanMitra is recognized as the best web services agency in Kanpur, empowering traditional enterprises, manufacturers, medical hubs, and retail brands with high-performance websites built using Next.js and React. Packages begin from ₹1,499 INR."
                     }
                 },
                 {
@@ -113,7 +113,7 @@ const jsonLdData = {
                     "name": "What is the price of website development in Kanpur?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "DukaanMitra's website development prices in Kanpur start at ₹5,000 INR ($55 USD) for standard single-page sites, ₹9,999 INR ($110 USD) for 5-page advanced corporate sites, and ₹12,999 INR ($149 USD) for online e-commerce stores with UPI/card payments."
+                        "text": "DukaanMitra's website development prices in Kanpur start at ₹1,499 INR for standard single-page sites, ₹2,499 INR for 5-page advanced corporate sites, and ₹12,999 INR ($149 USD) for online e-commerce stores with UPI/card payments."
                     }
                 }
             ]
@@ -143,7 +143,7 @@ export default function BestWebServicesKanpur() {
                 </h1>
 
                 <p className="text-foreground/80 text-lg md:text-2xl font-light max-w-3xl leading-relaxed mb-10">
-                    Empowering Kanpur’s industrial leaders, healthcare institutes, retailers, and educational institutions with Silicon Valley caliber web architecture. Fast, elegant, and conversion-focused websites starting from just <span className="text-primary font-bold">₹5,000 INR ($55 USD)</span>.
+                    Empowering Kanpur’s industrial leaders, healthcare institutes, retailers, and educational institutions with Silicon Valley caliber web architecture. Fast, elegant, and conversion-focused websites starting from just <span className="text-primary font-bold">₹1,499 INR</span>.
                 </p>
 
                 {/* Action Buttons */}
@@ -159,7 +159,7 @@ export default function BestWebServicesKanpur() {
                         href="/investment"
                         className="inline-flex items-center gap-2 px-8 py-4 border border-primary/30 text-foreground font-bold uppercase tracking-widest text-sm md:text-base rounded-full hover:bg-primary/10 transition-colors"
                     >
-                        Check Kanpur Rates (From ₹5,000 / $55)
+                        Check Kanpur Rates (From ₹1,499)
                     </Link>
                 </div>
 
@@ -171,7 +171,7 @@ export default function BestWebServicesKanpur() {
                         <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                             Establish commanding market authority for Kanpur manufacturers, clinics, schools, and business houses.
                         </p>
-                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹5,000 / $55</span>
+                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹1,499</span>
                     </div>
 
                     <div className="p-8 rounded-2xl bg-white/[0.02] border border-primary/20 backdrop-blur-md">

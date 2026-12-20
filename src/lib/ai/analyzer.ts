@@ -154,19 +154,19 @@ export function analyzeCompetitorUrl(rawUrl: string): CompetitorAnalysisResult {
             matchScore: 98,
             features: matchedT.features
         },
-        suggestedStartingPrice: '₹5,000',
+        suggestedStartingPrice: '₹2,499',
         generatedHtml: generateBespokeWebsiteHtml({
             businessName: `${domainNameCapitalized} Pro`,
             businessSector: sector,
-            city: 'Metro Hub',
-            budget: '₹5,000',
-            primaryGoal: 'WhatsApp & Direct Phone Inquiries'
+            city: 'Kanpur & NCR Hub',
+            budget: '₹2,499',
+            primaryGoal: 'WhatsApp & Direct UPI Inquiries'
         }),
         prefillOnboardQuery: {
             businessName: `${domainNameCapitalized} Inspired Version`,
             businessSector: sector,
-            budget: '₹5,000',
-            primaryGoal: 'WhatsApp & Direct Phone Inquiries'
+            budget: '₹2,499',
+            primaryGoal: 'WhatsApp & Direct UPI Inquiries'
         }
     };
 }

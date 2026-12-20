@@ -29,52 +29,56 @@
 
 @layer base {
   :root {
-    /* Brand Design Tokens (Forest, Lime, Peach) */
-    --background: 164 65% 4%;       /* Deep cosmic obsidian: #040A07 */
-    --foreground: 160 15% 96%;      /* High-contrast off-white: #F4F7F5 */
-    --primary: 78 82% 68%;          /* Lime action accent: #C8F169 */
-    --primary-foreground: 166 51% 8%;/* Deep forest on lime */
-    --secondary: 164 42% 9%;        /* Elevated cosmic surface: #091913 */
-    --secondary-foreground: 28 100% 86%; /* Soft peach: #FFDAB9 */
-    --card: 164 45% 7%;             /* Deep glassmorphism card: #07150F */
-    --card-foreground: 160 15% 96%;
-    --popover: 164 45% 7%;
-    --popover-foreground: 160 15% 96%;
-    --muted: 164 30% 14%;
-    --muted-foreground: 160 10% 70%;
-    --accent: 28 100% 86%;          /* Soft peach secondary accent: #FFDAB9 */
-    --accent-foreground: 166 51% 8%;
+    /* DukaanMitra Studio / AEMY Brand Design Tokens (Obsidian, WhatsApp Emerald, Sovereign Gold) */
+    --background: 162 42% 4%;        /* Deep obsidian emerald: #060E0B */
+    --foreground: 150 20% 96%;       /* Crisp off-white: #F3F8F5 */
+    --primary: 142 70% 49%;          /* WhatsApp emerald action accent: #25D366 */
+    --primary-foreground: 162 55% 6%;/* Deep obsidian ink on emerald */
+    --secondary: 162 34% 8%;         /* Elevated obsidian surface: #0D1C17 */
+    --secondary-foreground: 43 96% 72%; /* Warm sovereign gold */
+    --card: 162 38% 6%;              /* Deep glassmorphism card: #091511 */
+    --card-foreground: 150 20% 96%;
+    --popover: 162 38% 6%;
+    --popover-foreground: 150 20% 96%;
+    --muted: 162 28% 13%;
+    --muted-foreground: 155 12% 70%;
+    --accent: 43 96% 56%;            /* Sovereign gold accent: #FBBF24 */
+    --accent-foreground: 162 55% 6%;
     --destructive: 0 84% 60%;
-    --destructive-foreground: 160 15% 96%;
-    --border: 164 32% 18%;          /* Clean emerald border */
-    --input: 164 32% 18%;
-    --ring: 78 82% 68%;             /* Lime focus ring */
+    --destructive-foreground: 150 20% 96%;
+    --border: 155 32% 18%;           /* Emerald hairline border */
+    --input: 155 32% 18%;
+    --ring: 142 70% 49%;             /* Emerald focus ring */
 
-    --glass-bg: 7 21 15;
-    --glass-border: 200 241 105;
-    --gradient-candy: linear-gradient(135deg, hsl(320 100% 60%), hsl(45 100% 60%), hsl(190 100% 50%));
+    --primary-rgb: 37, 211, 102;
+    --accent-rgb: 251, 191, 36;
+    --glass-bg: 9 21 17;
+    --glass-border: 37 211 102;
+    --gradient-candy: linear-gradient(135deg, hsl(142 70% 49%), hsl(199 89% 48%), hsl(43 96% 56%));
   }
 
   .light {
-    --background: 28 100% 97%;      /* Soft peach-tinted light background */
-    --foreground: 166 51% 8%;       /* Deep forest */
-    --primary: 166 51% 10%;         /* Deep forest */
-    --primary-foreground: 78 82% 68%;/* Lime text on deep forest */
-    --secondary: 28 100% 92%;       /* Soft peach */
-    --secondary-foreground: 166 51% 8%;
+    --background: 150 33% 97%;       /* Clean mint-ivory store daylight background */
+    --foreground: 162 48% 8%;        /* Deep obsidian ink */
+    --primary: 142 72% 29%;          /* High-contrast emerald: #15803D */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 146 38% 92%;        /* Soft mint surface */
+    --secondary-foreground: 162 48% 8%;
     --card: 0 0% 100%;
-    --card-foreground: 166 51% 8%;
+    --card-foreground: 162 48% 8%;
     --popover: 0 0% 100%;
-    --popover-foreground: 166 51% 8%;
-    --muted: 28 30% 90%;
-    --muted-foreground: 166 25% 35%;
-    --accent: 78 82% 40%;
+    --popover-foreground: 162 48% 8%;
+    --muted: 150 20% 90%;
+    --muted-foreground: 162 24% 34%;
+    --accent: 38 92% 44%;            /* Rich gold-amber */
     --accent-foreground: 0 0% 100%;
-    --destructive: 0 84% 60%;
+    --destructive: 0 84% 52%;
     --destructive-foreground: 0 0% 100%;
-    --border: 166 25% 82%;
-    --input: 166 25% 82%;
-    --ring: 166 51% 12%;
+    --border: 155 24% 82%;
+    --input: 155 24% 82%;
+    --ring: 142 72% 29%;
+    --primary-rgb: 21, 128, 61;
+    --accent-rgb: 217, 119, 6;
   }
 
   /* Minimal Style Core */
@@ -472,7 +476,7 @@
 
   @keyframes border-glow {
     0% { border-color: rgba(255,255,255,0.1); }
-    50% { border-color: rgba(230, 185, 61, 0.3); } /* Using gold as primary ref */
+    50% { border-color: rgba(37, 211, 102, 0.35); } /* WhatsApp Emerald glow */
     100% { border-color: rgba(255,255,255,0.1); }
   }
 

@@ -1,12 +1,12 @@
 {
   "mcpVersion": "1.0",
-  "name": "dukaanmitra-assistant",
-  "description": "DukaanMitra Digital Agency Model Context Protocol (MCP) tool integration. Query web packages, estimate project costs, and book consultations directly via AI.",
+  "name": "dukaanmitra-studio-assistant",
+  "description": "DukaanMitra Studio & AEMY Intelligence Labs (UDYAM-UP-43-0216729) MCP integration. Query MitraOS, Dukan Doctor starter kits, Munim Jewellery ERP, and storefront blueprint costs.",
   "endpoint": "https://dukaanmitra.in",
   "tools": [
     {
-      "name": "get_mowglai_packages",
-      "description": "Fetch official DukaanMitra web engineering, GMB, and AI automation package tiers and pricing (starting ₹5,000 INR / $55 USD).",
+      "name": "get_dukaanmitra_packages",
+      "description": "Fetch official DukaanMitra Studio, Dukan Doctor starter kits (from ₹1,199 INR), MitraOS storefronts, and Munim Jewellery ERP tiers.",
       "inputSchema": {
         "type": "object",
         "properties": {}
@@ -14,13 +14,13 @@
     },
     {
       "name": "calculate_quote",
-      "description": "Calculate project turnaround time and estimated pricing for basic web, scale web, e-commerce, GMB setup, or SaaS MVP.",
+      "description": "Calculate setup timeline and INR pricing for Dukan Doctor kits, WhatsApp MitraOS, Munim Jewellery ERP, TapSolar hub, or Sovereign AI automation.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "packageType": {
             "type": "string",
-            "enum": ["starter-web", "gmb-local-seo", "scale-architecture", "ecommerce-pro", "saas-mvp"],
+            "enum": ["starter-kit", "gmb-local-seo", "mitra-os-storefront", "munim-jewellery-erp", "sovereign-ai"],
             "description": "The tier of service requested"
           },
           "currency": {
@@ -33,14 +33,14 @@
       }
     },
     {
-      "name": "book_mowglai_consultation",
-      "description": "Directs user to the one-tap project booking funnel with region and requirements pre-configured.",
+      "name": "book_dukaanmitra_consultation",
+      "description": "Directs user to the one-tap project booking funnel with city/region and blueprint pre-configured.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "region": {
             "type": "string",
-            "description": "City or market e.g. bangalore, chennai, delhi-ncr, pune, lucknow, kanpur, global"
+            "description": "City or market e.g. kanpur, unnao, lucknow, noida, delhi-ncr, bangalore, chennai, pune"
           },
           "packageType": {
             "type": "string",

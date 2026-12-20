@@ -28,39 +28,29 @@ const josefinSans = localFont({
 export const metadata: Metadata = {
     metadataBase: new URL("https://dukaanmitra.in"),
     title: {
-        default: "DukaanMitra - Best Web Services & Web Development in NCR, Delhi, Noida & Kanpur",
-        template: "%s | DukaanMitra - Best Web Services in NCR, Delhi, Noida & Kanpur"
+        default: "DukaanMitra Studio — WhatsApp Retail OS, Jewellery ERP & AI Systems | AEMY Intelligence Labs",
+        template: "%s | DukaanMitra Studio — AEMY Intelligence Labs"
     },
-    description: "Searching for the best web services in NCR, Delhi, Noida, or Kanpur? DukaanMitra is the premier web development agency delivering high-performance websites, Next.js apps, 3D experiences, and AI-optimized SEO starting at ₹5,000 INR / $55 USD.",
+    description: "DukaanMitra Studio by AEMY Intelligence Labs (UDYAM-UP-43-0216729, Kanpur) builds WhatsApp-first Bharat MSME operating systems, Dukan Doctor starter kits (₹1,199–₹2,499), DukaanMitra Munim Jewellery ERP, TapSolar platforms, and 40+ AI-ready storefront templates.",
     keywords: [
-        "best web services in NCR",
-        "best web services in Delhi",
-        "best web services in Noida",
-        "best web services in Kanpur",
-        "web development agency Delhi NCR",
-        "web design company Noida",
-        "web development services Kanpur",
-        "website design Delhi",
-        "top web development agency India",
-        "affordable website development starting 5000 INR",
-        "web development 55 USD",
+        "DukaanMitra Studio",
+        "MitraOS WhatsApp Retail OS",
+        "DukaanMitra Munim Jewellery ERP",
+        "Dukan Doctor Starter Kit India",
+        "AEMY Intelligence Labs Kanpur",
+        "UDYAM-UP-43-0216729",
+        "WhatsApp billing & GST ledger India",
+        "Kanpur Unnao jeweller website storefront",
+        "TapSolar rooftop solar platform",
+        "B2B retail ERP and AEO Kanpur",
         "DukaanMitra",
-        "DukaanMitra web development",
-        "DukaanMitra digital agency",
-        "3D website development",
-        "React developer India",
-        "Next.js development",
-        "SEO services Delhi NCR",
-        "premium website templates",
-        "custom web development",
-        "e-commerce development",
-        "SaaS MVP development",
-        "UI UX design agency Noida",
-        "creative agency India"
+        "Next.js storefront templates India",
+        "live 24K 22K gold rate calculator storefront",
+        "UPI QR reconciliation & WhatsApp invoice"
     ],
-    authors: [{ name: "DukaanMitra" }],
-    creator: "DukaanMitra",
-    publisher: "DukaanMitra",
+    authors: [{ name: "Amit Sharma (AEMY Intelligence Labs)" }],
+    creator: "AEMY Intelligence Labs",
+    publisher: "DukaanMitra Studio · AEMY Intelligence Labs",
     formatDetection: {
         email: false,
         address: false,
@@ -69,21 +59,21 @@ export const metadata: Metadata = {
     openGraph: {
         type: "website",
         url: "https://dukaanmitra.in/",
-        title: "DukaanMitra - Best Web Services in NCR, Delhi, Noida & Kanpur",
-        description: "Premier web development & digital agency for NCR, Delhi, Noida, and Kanpur. High-performance Next.js websites, 3D experiences, and custom web apps starting at ₹5,000 INR / $55 USD.",
-        siteName: "DukaanMitra - Web Development Agency",
+        title: "DukaanMitra Studio — Bharat MSME OS, Jewellery ERP & AI Systems",
+        description: "WhatsApp-first retail systems, Dukan Doctor kits (from ₹1,199), DukaanMitra Munim Jewellery ERP, and 40+ instant-deploy templates engineered by AEMY Intelligence Labs.",
+        siteName: "DukaanMitra Studio",
         images: [{
             url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
             width: 1200,
             height: 1200,
-            alt: "DukaanMitra - Best Web Services in NCR, Delhi, Noida & Kanpur"
+            alt: "DukaanMitra Studio — Bharat MSME OS & AEMY Intelligence Labs"
         }],
-        locale: "en_US",
+        locale: "en_IN",
     },
     twitter: {
         card: "summary_large_image",
-        title: "DukaanMitra - Best Web Services in NCR, Delhi, Noida & Kanpur",
-        description: "Premier web development and digital agency for Delhi NCR, Noida, and Kanpur. High-performance websites starting at ₹5,000 INR / $55 USD.",
+        title: "DukaanMitra Studio — Bharat MSME OS, Jewellery ERP & AI Systems",
+        description: "Built in Kanpur for Bharat MSMEs: WhatsApp Munim, Jewellery Live-Rate Storefronts, Dukan Doctor Kits (₹1,199–₹2,499) & AI Automation.",
         images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
         creator: "@dukaanmitra",
     },
@@ -103,14 +93,14 @@ export const metadata: Metadata = {
         google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "3MLnnPXMmJ1XyDvq4Pg8NU7d539HnXlro5bRLijpH98",
         other: {
             "razorpay-verification": "YOUR_RAZORPAY_VERIFICATION_KEY",
-            "geo.region": "IN-DL;IN-UP",
-            "geo.placename": "Delhi, Noida, Kanpur, National Capital Region (NCR)",
-            "geo.position": "28.5355;77.3910",
-            "ICBM": "28.5355, 77.3910",
+            "geo.region": "IN-UP;IN-DL",
+            "geo.placename": "Kanpur, Unnao, Lucknow, Noida, Delhi NCR, India",
+            "geo.position": "26.4499;80.3319",
+            "ICBM": "26.4499, 80.3319",
         },
     },
     category: "technology",
-    classification: "Digital Agency & Web Development",
+    classification: "MSME Retail OS, Jewellery ERP & AI Engineering Studio",
     robots: {
         index: true,
         follow: true,
@@ -134,8 +124,8 @@ export const viewport: Viewport = {
     // logo, floating CTAs, back-to-top) offsets itself with these insets.
     viewportFit: "cover",
     themeColor: [
-        { media: "(prefers-color-scheme: light)", color: "#FFF8F0" },
-        { media: "(prefers-color-scheme: dark)", color: "#0A1F1A" },
+        { media: "(prefers-color-scheme: light)", color: "#F6FAF8" },
+        { media: "(prefers-color-scheme: dark)", color: "#060E0B" },
     ],
 };
 
@@ -229,7 +219,7 @@ export default function RootLayout({
                                         "@id": "https://dukaanmitra.in/#website",
                                         "url": "https://dukaanmitra.in",
                                         "name": "DukaanMitra - Best Web Services in NCR, Delhi, Noida & Kanpur",
-                                        "description": "Top-tier web development and digital agency providing the best web services across NCR, Delhi, Noida, and Kanpur. High-performance Next.js websites, 3D web applications, and search optimization starting at ₹5,000 INR / $55 USD.",
+                                        "description": "Top-tier web development and digital agency providing the best web services across NCR, Delhi, Noida, and Kanpur. High-performance Next.js websites, 3D web applications, and search optimization starting at ₹1,499 INR (Starter Kits & Storefronts).",
                                         "publisher": {
                                             "@id": "https://dukaanmitra.in/#organization"
                                         },

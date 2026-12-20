@@ -69,7 +69,7 @@ const jsonLdAboutPage = {
     "mainEntity": {
         "@type": "Organization",
         "name": "DukaanMitra Digital Agency",
-        "description": "Premium web development and digital agency based in Noida, India",
+        "description": "Premium web development and digital agency based in Kanpur & NCR, India",
         "url": "https://dukaanmitra.in",
         "foundingDate": "2024",
         "areaServed": "Worldwide"

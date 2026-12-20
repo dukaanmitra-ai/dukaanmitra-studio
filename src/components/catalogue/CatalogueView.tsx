@@ -278,8 +278,8 @@ export default function CatalogueView() {
     const handleDownloadPdf = () => {
         setIsDownloading(true);
         const link = document.createElement("a");
-        link.href = "/Mowglai_Business_Catalogue.pdf";
-        link.download = "Mowglai_Business_Catalogue.pdf";
+        link.href = "/DukaanMitra Studio_Business_Catalogue.pdf";
+        link.download = "DukaanMitra Studio_Business_Catalogue.pdf";
         link.target = "_blank";
         document.body.appendChild(link);
         link.click();
@@ -331,7 +331,7 @@ export default function CatalogueView() {
                         </Link>
 
                         <a
-                            href="/Mowglai_Business_Catalogue.pdf"
+                            href="/DukaanMitra Studio_Business_Catalogue.pdf"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-foreground/60 hover:text-primary transition-colors py-2 px-3"

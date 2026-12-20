@@ -5,7 +5,7 @@ import PageLayout from "@/components/PageLayout";
 
 export const metadata: Metadata = {
     title: "Best Web Services in Pune | Top Web Development Agency DukaanMitra",
-    description: "Searching for the best web services in Pune? DukaanMitra engineers ultra-fast Next.js websites, 3D web applications, SaaS platforms, and AI-optimized SEO starting at ₹5,000 INR / $55 USD.",
+    description: "Searching for the best web services in Pune? DukaanMitra engineers ultra-fast Next.js websites, 3D web applications, SaaS platforms, and AI-optimized SEO starting at ₹1,499 INR (Starter Kits & Storefronts).",
     keywords: [
         "best web services in Pune",
         "web development agency Pune",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: "Best Web Services in Pune | DukaanMitra Digital Agency",
-        description: "Modern web engineering for startups, auto-tech enterprises, and IT leaders across Pune. High-performance Next.js websites starting at ₹5,000 INR ($55 USD).",
+        description: "Modern web engineering for startups, auto-tech enterprises, and IT leaders across Pune. High-performance Next.js websites starting at ₹1,499 INR.",
         url: "https://dukaanmitra.in/best-web-services-pune/",
         siteName: "DukaanMitra",
         images: [{
@@ -106,7 +106,7 @@ const jsonLdData = {
                     "name": "Why do Pune companies choose DukaanMitra for website development?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Pune's fast-moving startup and IT community values speed, modern UI/UX design, and zero technical debt. DukaanMitra builds ultra-fast Next.js web applications starting at ₹5,000 INR ($55 USD) with comprehensive SEO."
+                        "text": "Pune's fast-moving startup and IT community values speed, modern UI/UX design, and zero technical debt. DukaanMitra builds ultra-fast Next.js web applications starting at ₹1,499 INR with comprehensive SEO."
                     }
                 },
                 {
@@ -144,7 +144,7 @@ export default function BestWebServicesPune() {
                 </h1>
 
                 <p className="text-foreground/80 text-lg md:text-2xl font-light max-w-3xl leading-relaxed mb-10">
-                    Crafted for tech startups, auto-manufacturing giants, and modern brands across Hinjewadi, Baner, and Viman Nagar. High-speed Next.js platforms, interactive 3D web apps, and AI-optimized SEO starting from <span className="text-primary font-bold">₹5,000 INR ($55 USD)</span>.
+                    Crafted for tech startups, auto-manufacturing giants, and modern brands across Hinjewadi, Baner, and Viman Nagar. High-speed Next.js platforms, interactive 3D web apps, and AI-optimized SEO starting from <span className="text-primary font-bold">₹1,499 INR</span>.
                 </p>
 
                 {/* Primary CTAs */}
@@ -160,7 +160,7 @@ export default function BestWebServicesPune() {
                         href="/investment"
                         className="inline-flex items-center gap-2 px-8 py-4 border border-primary/30 text-foreground font-bold uppercase tracking-widest text-sm md:text-base rounded-full hover:bg-primary/10 transition-colors"
                     >
-                        Explore Pricing (From ₹5,000 / $55)
+                        Explore Pricing (From ₹1,499)
                     </Link>
                 </div>
 
@@ -172,7 +172,7 @@ export default function BestWebServicesPune() {
                         <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                             Edge-rendered Next.js platforms optimized for instant loading, mobile responsiveness, and clean component architecture.
                         </p>
-                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹5,000 / $55</span>
+                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹1,499</span>
                     </div>
 
                     <div className="p-8 rounded-2xl bg-white/[0.02] border border-primary/20 backdrop-blur-md">
@@ -211,7 +211,7 @@ export default function BestWebServicesPune() {
                             </li>
                             <li className="flex items-start gap-3">
                                 <CheckCircle2 className="w-6 h-6 text-primary shrink-0 mt-0.5" />
-                                <span><strong>Honest Pricing, Zero Surprise Fees:</strong> Clear packages starting at ₹5,000 INR ($55 USD) with milestone escrow and 100% full source code delivery.</span>
+                                <span><strong>Honest Pricing, Zero Surprise Fees:</strong> Clear packages starting at ₹1,499 INR with milestone escrow and 100% full source code delivery.</span>
                             </li>
                         </ul>
                     </div>

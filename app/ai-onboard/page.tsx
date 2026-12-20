@@ -54,14 +54,14 @@ const BUDGET_OPTIONS = [
     {
         tier: "₹5,000",
         label: "Starter Launch",
-        usd: "$55",
+        usd: "₹1,499",
         desc: "Single-page high-converting landing + WhatsApp integration",
         time: "48 Hours"
     },
     {
         tier: "₹9,999",
         label: "Growth Architecture",
-        usd: "$110",
+        usd: "₹2,499",
         desc: "Up to 5 pages + GSAP animations + Local SEO Engine",
         time: "5-7 Days"
     },
@@ -201,7 +201,7 @@ export default function AiOnboardingPage() {
     };
 
     const generateWhatsAppUrl = () => {
-        if (!result) return "https://wa.me/916393741171";
+        if (!result) return "/contact";
         const message = `Hi DukaanMitra team! I just completed the AI Project Planner:
 • Brand Name: ${result.businessProfile.name}
 • Category: ${result.businessProfile.sector}
@@ -210,7 +210,7 @@ export default function AiOnboardingPage() {
 • Budget Tier: ${result.pricingSuggestion.priceInr} (${result.pricingSuggestion.tierName})
 
 I want to lock this architectural specification and launch my project. Please connect!`;
-        return `https://wa.me/916393741171?text=${encodeURIComponent(message)}`;
+        return `/contact`;
     };
 
     return (
@@ -403,7 +403,7 @@ I want to lock this architectural specification and launch my project. Please co
                                 Choose Your Investment Tier
                             </h2>
                             <p className="text-foreground/75 text-sm sm:text-base leading-relaxed">
-                                Transparent milestone pricing starting at ₹5,000 INR ($55 USD) with zero recurring lock-ins.
+                                Transparent milestone pricing starting at ₹1,499 INR with zero recurring lock-ins.
                             </p>
                         </div>
 
@@ -501,7 +501,7 @@ I want to lock this architectural specification and launch my project. Please co
                                 </label>
                                 <input
                                     type="tel"
-                                    placeholder="+91 63937 41171"
+                                    placeholder="hello@dukaanmitra.in"
                                     value={formData.phone}
                                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                                     className="w-full px-4 py-3.5 rounded-xl bg-background/50 border border-primary/20 text-foreground placeholder-foreground/40 focus:outline-none focus:border-primary transition text-sm"

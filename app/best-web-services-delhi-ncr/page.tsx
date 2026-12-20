@@ -5,7 +5,7 @@ import PageLayout from "@/components/PageLayout";
 
 export const metadata: Metadata = {
     title: "Best Web Services in NCR & Delhi | Top Web Development Agency DukaanMitra",
-    description: "Looking for the best web services in NCR and Delhi? DukaanMitra builds ultra-fast Next.js websites, 3D web applications, SaaS MVPs, and AI-optimized SEO starting at ₹5,000 INR / $55 USD.",
+    description: "Looking for the best web services in NCR and Delhi? DukaanMitra builds ultra-fast Next.js websites, 3D web applications, SaaS MVPs, and AI-optimized SEO starting at ₹1,499 INR (Starter Kits & Storefronts).",
     keywords: [
         "best web services in NCR",
         "best web services in Delhi",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: "Best Web Services in NCR & Delhi | DukaanMitra Digital Agency",
-        description: "Award-winning web development & digital services for startups and businesses across Delhi NCR. High-performance Next.js websites starting at ₹5,000 INR ($55 USD).",
+        description: "Award-winning web development & digital services for startups and businesses across Delhi NCR. High-performance Next.js websites starting at ₹1,499 INR.",
         url: "https://dukaanmitra.in/best-web-services-delhi-ncr/",
         siteName: "DukaanMitra",
         images: [{
@@ -106,7 +106,7 @@ const jsonLdData = {
                     "name": "Why is DukaanMitra rated the best web service provider in Delhi NCR?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "DukaanMitra delivers world-class engineering, sub-second load times, 3D interactive graphics, and search dominance for businesses in Delhi NCR. With transparent pricing starting at ₹5,000 INR / $55 USD, businesses receive Silicon Valley caliber code with local collaboration."
+                        "text": "DukaanMitra delivers world-class engineering, sub-second load times, 3D interactive graphics, and search dominance for businesses in Delhi NCR. With transparent pricing starting at ₹1,499 INR (Starter Kits & Storefronts), businesses receive Silicon Valley caliber code with local collaboration."
                     }
                 },
                 {
@@ -114,7 +114,7 @@ const jsonLdData = {
                     "name": "What is the cost of building a business website in Delhi NCR?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "At DukaanMitra, website packages in Delhi NCR start from ₹5,000 INR ($55 USD) for essential single-page platforms, ₹9,999 INR ($110 USD) for multi-page scale architectures, and ₹12,999 INR ($149 USD) for full-scale e-commerce stores."
+                        "text": "At DukaanMitra, website packages in Delhi NCR start from ₹1,499 INR for essential single-page platforms, ₹2,499 INR for multi-page scale architectures, and ₹12,999 INR ($149 USD) for full-scale e-commerce stores."
                     }
                 }
             ]
@@ -144,7 +144,7 @@ export default function BestWebServicesDelhiNCR() {
                 </h1>
 
                 <p className="text-foreground/80 text-lg md:text-2xl font-light max-w-3xl leading-relaxed mb-10">
-                    Engineered for high-growth startups, established brands, and innovators across Delhi, Gurgaon, and the NCR. We craft high-speed Next.js platforms, 3D web applications, and AI-optimized SEO architectures starting from just <span className="text-primary font-bold">₹5,000 INR ($55 USD)</span>.
+                    Engineered for high-growth startups, established brands, and innovators across Delhi, Gurgaon, and the NCR. We craft high-speed Next.js platforms, 3D web applications, and AI-optimized SEO architectures starting from just <span className="text-primary font-bold">₹1,499 INR</span>.
                 </p>
 
                 {/* Primary CTAs */}
@@ -160,7 +160,7 @@ export default function BestWebServicesDelhiNCR() {
                         href="/investment"
                         className="inline-flex items-center gap-2 px-8 py-4 border border-primary/30 text-foreground font-bold uppercase tracking-widest text-sm md:text-base rounded-full hover:bg-primary/10 transition-colors"
                     >
-                        Explore Pricing (From ₹5,000 / $55)
+                        Explore Pricing (From ₹1,499)
                     </Link>
                 </div>
 
@@ -172,7 +172,7 @@ export default function BestWebServicesDelhiNCR() {
                         <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                             Sub-second LCP performance, zero hydration lag, and dynamic edge-rendering designed for Delhi NCR enterprises.
                         </p>
-                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹5,000 / $55</span>
+                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹1,499</span>
                     </div>
 
                     <div className="p-8 rounded-2xl bg-white/[0.02] border border-primary/20 backdrop-blur-md">
@@ -211,7 +211,7 @@ export default function BestWebServicesDelhiNCR() {
                             </li>
                             <li className="flex items-start gap-3">
                                 <CheckCircle2 className="w-6 h-6 text-primary shrink-0 mt-0.5" />
-                                <span><strong>Crystal Clear Pricing:</strong> No surprise fees or hidden billings. Starting at ₹5,000 INR ($55 USD) with milestone escrow and 100% source code ownership.</span>
+                                <span><strong>Crystal Clear Pricing:</strong> No surprise fees or hidden billings. Starting at ₹1,499 INR with milestone escrow and 100% source code ownership.</span>
                             </li>
                         </ul>
                     </div>

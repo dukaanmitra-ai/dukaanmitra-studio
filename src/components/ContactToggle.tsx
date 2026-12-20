@@ -20,12 +20,12 @@ const ContactToggle = () => {
     const [isPopoverOpen, setIsPopoverOpen] = useState(false);
     const isMenuOpen = useMenuOpen();
 
-    const phoneNumber = "916393741171";
-    const email = "tech@dukaanmitra.in";
-    const message = "Hi, I'm interested in DukaanMitra's web & digital experience services. I'd like a quote and next steps.";
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-    const telUrl = `tel:+${phoneNumber}`;
-    const mailtoUrl = `mailto:${email}?subject=${encodeURIComponent("Inquiry regarding DukaanMitra Services")}`;
+    const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
+    const email = "hello@dukaanmitra.in";
+    const message = "Hi, I'm interested in DukaanMitra Studio / MitraOS. I'd like a demo and next steps.";
+    const whatsappUrl = phoneNumber ? `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}` : "/contact";
+    const telUrl = phoneNumber ? `tel:+${phoneNumber}` : "/contact";
+    const mailtoUrl = `mailto:${email}?subject=${encodeURIComponent("Inquiry regarding DukaanMitra Studio & MitraOS")}`;
 
     useEffect(() => {
         setMounted(true);
@@ -123,7 +123,7 @@ const ContactToggle = () => {
                         </div>
                         <div className="text-left">
                             <div className="font-medium text-sm">Call Direct</div>
-                            <div className="text-xs text-muted-foreground">+91 63937 41171</div>
+                            <div className="text-xs text-muted-foreground">hello@dukaanmitra.in</div>
                         </div>
                     </motion.a>
 

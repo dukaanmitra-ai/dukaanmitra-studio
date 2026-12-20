@@ -12,7 +12,7 @@ export function generateBespokeWebsiteHtml(
     const businessName = (input.businessName || profile?.name || 'Premier Business').trim();
     const city = (input.city || profile?.city || 'NCR, India').trim();
     const sector = (input.businessSector || profile?.sector || 'portfolio').toLowerCase();
-    const phone = (input.phone || '916393741171').replace(/[^0-9]/g, '');
+    const phone = (input.phone || '').replace(/[^0-9]/g, '');
     const email = input.email || 'tech@dukaanmitra.in';
     const primaryGoal = input.primaryGoal || 'WhatsApp Leads';
 

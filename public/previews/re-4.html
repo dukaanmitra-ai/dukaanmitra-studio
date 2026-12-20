@@ -1,303 +1,115 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DukaanMitra Arch | Structural Design</title>
-    <meta name="description" content="DukaanMitra Arch - Minimalist architecture and structural design.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Oswald:wght@200;300;400;500;700&display=swap"
-        rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'arch-black': '#121212',
-                        'arch-gray': '#e5e5e5',
-                        'blueprint': '#0055ff',
-                    },
-                    fontFamily: {
-                        sans: ['Open Sans', 'sans-serif'],
-                        display: ['Oswald', 'sans-serif'],
-                    },
-                    backgroundImage: {
-                        'grid': "linear-gradient(to right, #e5e5e5 1px, transparent 1px), linear-gradient(to bottom, #e5e5e5 1px, transparent 1px)",
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .blueprint-grid {
-            background-size: 40px 40px;
-        }
-
-        .text-vertical {
-            writing-mode: vertical-rl;
-            text-orientation: mixed;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vastu Single-Project Launch — DukaanMitra Studio Blueprint</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #060E0B; color: #F3F8F5; }
+  </style>
 </head>
-
-<body x-data="{ mobileMenuOpen: false }"
-    class="bg-white text-arch-black font-sans antialiased selection:bg-arch-black selection:text-white">
-
-    <!-- Grid Layout Lines (fixed) -->
-    <div
-        class="fixed inset-0 pointer-events-none z-0 flex justify-between px-6 md:px-12 max-w-[1600px] mx-auto opacity-20">
-        <div class="w-px h-full bg-black"></div>
-        <div class="w-px h-full bg-black"></div>
-        <div class="w-px h-full bg-black"></div>
-        <div class="w-px h-full bg-black"></div>
+<body class="min-h-screen selection:bg-emerald-500 selection:text-black">
+  <header class="sticky top-0 z-30 border-b border-white/10 bg-[#060E0B]/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#25D366] animate-pulse"></span>
+        <span class="font-bold tracking-tight text-white">DukaanMitra Studio</span>
+        <span class="text-xs px-2.5 py-0.5 rounded-full bg-white/10 text-amber-300">TapSolar & Property</span>
+      </div>
+      <div class="flex items-center gap-3 text-xs">
+        <span class="text-slate-300">Starts at <strong class="text-[#25D366] text-sm">₹1,499</strong></span>
+        <a href="/start-project?plan=Vastu%20Single-Project%20Launch" target="_top" class="px-4 py-2 rounded-full bg-[#25D366] text-[#04140B] font-bold hover:brightness-110 transition">
+          Launch This Blueprint →
+        </a>
+      </div>
     </div>
+  </header>
 
-    <!-- Navigation -->
-    <nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-sm border-b border-black">
-        <div class="h-20 flex justify-between items-center px-6 md:px-12 max-w-[1600px] mx-auto">
-            <a href="#" class="text-2xl font-display font-medium tracking-tighter uppercase flex items-center gap-2">
-                <div class="w-4 h-4 bg-arch-black"></div>
-                DukaanMitra Arch
-            </a>
-
-            <div class="hidden md:flex gap-12 font-display text-sm tracking-widest uppercase font-medium">
-                <a href="#projects" class="hover:underline decoration-2 underline-offset-4">Projects</a>
-                <a href="#studio" class="hover:underline decoration-2 underline-offset-4">Studio</a>
-                <a href="#process" class="hover:underline decoration-2 underline-offset-4">Process</a>
-            </div>
-
-            <div class="flex items-center gap-6">
-                <a href="#contact"
-                    class="hidden md:block border border-black px-6 py-2 font-display text-sm uppercase tracking-widest hover:bg-black hover:text-white transition-colors">
-                    Inquire
-                </a>
-                <button @click="mobileMenuOpen = !mobileMenuOpen" class="md:hidden">
-                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <path d="M4 8h16M4 16h16" />
-                    </svg>
-                </button>
-            </div>
+  <main class="max-w-6xl mx-auto px-5 py-12 space-y-10">
+    <section class="grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#25D366]/15 border border-[#25D366]/30 text-[#25D366] text-xs font-bold uppercase tracking-wider">
+          MitraOS · AEMY Intelligence Labs (UDYAM-UP-43-0216729)
         </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div x-show="mobileMenuOpen"
-        class="fixed inset-0 z-40 bg-white flex flex-col items-center justify-center space-y-8 font-display text-4xl uppercase tracking-tighter"
-        x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0"
-        x-transition:enter-end="opacity-100">
-        <button @click="mobileMenuOpen = false"
-            class="absolute top-6 right-6 text-sm font-sans tracking-widest">CLOSE</button>
-        <a href="#projects" @click="mobileMenuOpen = false">Projects</a>
-        <a href="#studio" @click="mobileMenuOpen = false">Studio</a>
-        <a href="#process" @click="mobileMenuOpen = false">Process</a>
-        <a href="#contact" @click="mobileMenuOpen = false">Contact</a>
-    </div>
-
-    <!-- Hero -->
-    <header class="pt-20 px-6 md:px-12 max-w-[1600px] mx-auto min-h-screen flex flex-col justify-end pb-24 relative">
-        <div class="absolute top-0 right-0 w-1/3 h-full bg-arch-gray/20 -z-10 hidden md:block"></div>
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end">
-            <div class="md:col-span-8">
-                <h1 class="text-6xl md:text-9xl font-display font-bold uppercase leading-[0.85] tracking-tighter mb-8">
-                    Form Follows <br> <span class="text-transparent stroke-black"
-                        style="-webkit-text-stroke: 2px black;">Function.</span>
-                </h1>
-            </div>
-            <div class="md:col-span-4 flex flex-col justify-end">
-                <p class="text-sm md:text-base font-light leading-relaxed mb-8 max-w-xs ml-auto">
-                    We design spaces that breathe. Merging structural integrity with minimalist aesthetics to create
-                    timeless environments.
-                </p>
-                <div class="flex justify-end gap-2">
-                    <button
-                        class="w-12 h-12 border border-black flex items-center justify-center hover:bg-black hover:text-white transition-colors">↓</button>
-                </div>
-            </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">Vastu Single-Project Launch</h1>
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed">High-impact single-page launch site for a new housing township or commercial plaza with pre-launch token CTA.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Township Launch</span><span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Pre-Book</span><span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Brochure PDF</span><span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Bold</span><span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Dark</span>
         </div>
-
-        <!-- Hero Image Overlay -->
-        <div
-            class="mt-12 w-full h-[50vh] md:h-[60vh] overflow-hidden relative grayscale hover:grayscale-0 transition-all duration-1000">
-            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=2670&auto=format&fit=crop"
-                class="w-full h-full object-cover">
-
-            <!-- Technical Drawing Overlay -->
-            <div
-                class="absolute bottom-6 left-6 bg-white/90 p-4 border border-black font-mono text-[10px] uppercase tracking-widest">
-                <div>Project: brutal_01</div>
-                <div>Loc: Tokyo, JP</div>
-                <div>Status: Completed</div>
-            </div>
+        <div class="pt-2 flex flex-wrap gap-4 text-xs text-slate-400">
+          <span>Layout: <strong class="text-white">Single Page (1 Pages)</strong></span>
+          <span>·</span>
+          <span>System Type: <strong class="text-white">Landing Page</strong></span>
+          <span>·</span>
+          <span>Data Layer: <strong class="text-emerald-400">Static</strong></span>
         </div>
-    </header>
-
-    <!-- Projects Grid -->
-    <section id="projects" class="py-24 px-6 md:px-12 max-w-[1600px] mx-auto border-t border-black">
-        <div class="flex justify-between items-end mb-16">
-            <h2 class="text-xs font-bold uppercase tracking-widest bg-black text-white px-2 py-1">Selected Works</h2>
-            <div class="text-4xl font-display font-light">2023 / 24</div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl overflow-hidden border border-white/15 bg-[#0D1C17] shadow-2xl">
+          <img src="/images/templates/real-estate/re4-1.png" alt="Vastu Single-Project Launch" class="w-full h-64 object-cover object-top" />
+          <div class="p-4 flex items-center justify-between text-xs border-t border-white/10">
+            <span class="text-slate-300">Sub-second Edge Deploy</span>
+            <span class="text-[#FBBF24] font-bold">3-Second Magic Ready</span>
+          </div>
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24">
-            <!-- Project 1 -->
-            <div class="group cursor-pointer">
-                <div class="relative overflow-hidden mb-4">
-                    <img src="https://images.unsplash.com/photo-1700932140171-897ca515fa46?q=80&w=2670&auto=format&fit=crop"
-                        class="w-full aspect-[4/3] object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
-                    <div
-                        class="absolute inset-0 border border-transparent group-hover:border-white/50 transition-colors p-4 flex justify-between items-start opacity-0 group-hover:opacity-100">
-                        <span class="bg-black text-white px-2 py-1 text-xs font-mono uppercase">Residential</span>
-                    </div>
-                </div>
-                <h3
-                    class="text-2xl font-display uppercase font-bold mb-1 group-hover:underline decoration-1 underline-offset-4">
-                    Concrete House</h3>
-                <p class="text-sm font-light text-gray-500">Berlin, Germany</p>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="group cursor-pointer md:mt-24">
-                <div class="relative overflow-hidden mb-4">
-                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2301&auto=format&fit=crop"
-                        class="w-full aspect-[4/3] object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
-                    <div
-                        class="absolute inset-0 border border-transparent group-hover:border-white/50 transition-colors p-4 flex justify-between items-start opacity-0 group-hover:opacity-100">
-                        <span class="bg-black text-white px-2 py-1 text-xs font-mono uppercase">Corporate</span>
-                    </div>
-                </div>
-                <h3
-                    class="text-2xl font-display uppercase font-bold mb-1 group-hover:underline decoration-1 underline-offset-4">
-                    Vertex Tower</h3>
-                <p class="text-sm font-light text-gray-500">Seattle, USA</p>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="group cursor-pointer">
-                <div class="relative overflow-hidden mb-4">
-                    <img src="https://images.unsplash.com/photo-1506146332389-18140dc7b2fb?q=80&w=2564&auto=format&fit=crop"
-                        class="w-full aspect-[4/3] object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
-                    <div
-                        class="absolute inset-0 border border-transparent group-hover:border-white/50 transition-colors p-4 flex justify-between items-start opacity-0 group-hover:opacity-100">
-                        <span class="bg-black text-white px-2 py-1 text-xs font-mono uppercase">Public</span>
-                    </div>
-                </div>
-                <h3
-                    class="text-2xl font-display uppercase font-bold mb-1 group-hover:underline decoration-1 underline-offset-4">
-                    City Library</h3>
-                <p class="text-sm font-light text-gray-500">Oslo, Norway</p>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="group cursor-pointer md:mt-24">
-                <div class="relative overflow-hidden mb-4">
-                    <img src="https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?q=80&w=2670&auto=format&fit=crop"
-                        class="w-full aspect-[4/3] object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
-                    <div
-                        class="absolute inset-0 border border-transparent group-hover:border-white/50 transition-colors p-4 flex justify-between items-start opacity-0 group-hover:opacity-100">
-                        <span class="bg-black text-white px-2 py-1 text-xs font-mono uppercase">Interior</span>
-                    </div>
-                </div>
-                <h3
-                    class="text-2xl font-display uppercase font-bold mb-1 group-hover:underline decoration-1 underline-offset-4">
-                    Loft 94</h3>
-                <p class="text-sm font-light text-gray-500">New York, USA</p>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- Studio / Process -->
-    <section id="process" class="py-24 bg-arch-black text-white">
-        <div class="max-w-[1600px] mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-12">
-            <div class="md:col-span-4">
-                <h2 class="text-xs font-bold uppercase tracking-widest border border-white inline-block px-2 py-1 mb-8">
-                    The Process</h2>
-                <h3 class="text-4xl md:text-5xl font-display uppercase leading-tight mb-8">
-                    From Concept <br> to Concrete.
-                </h3>
-                <p class="text-gray-400 font-light leading-relaxed max-w-sm">
-                    Our approach is collaborative and rigorous. We believe that constraints drive creativity, and that
-                    every line drawn must have a purpose.
-                </p>
-            </div>
-
-            <div
-                class="md:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-white/20 pt-12 md:pt-0 md:border-t-0">
-                <!-- Step 1 -->
-                <div class="border-l border-white/20 pl-6 relative">
-                    <div class="absolute -left-[5px] top-0 w-2.5 h-2.5 bg-white rounded-full"></div>
-                    <div class="text-6xl font-display font-bold text-white/10 mb-4">01</div>
-                    <h4 class="text-xl font-display uppercase mb-2">Discovery</h4>
-                    <p class="text-sm text-gray-400">Site analysis, zoning research, and client vision workshops.</p>
-                </div>
-
-                <!-- Step 2 -->
-                <div class="border-l border-white/20 pl-6 relative">
-                    <div class="absolute -left-[5px] top-0 w-2.5 h-2.5 bg-white rounded-full"></div>
-                    <div class="text-6xl font-display font-bold text-white/10 mb-4">02</div>
-                    <h4 class="text-xl font-display uppercase mb-2">Schematic</h4>
-                    <p class="text-sm text-gray-400">Iterative sketching, 3D modeling, and material selection.</p>
-                </div>
-
-                <!-- Step 3 -->
-                <div class="border-l border-white/20 pl-6 relative">
-                    <div class="absolute -left-[5px] top-0 w-2.5 h-2.5 bg-white rounded-full"></div>
-                    <div class="text-6xl font-display font-bold text-white/10 mb-4">03</div>
-                    <h4 class="text-xl font-display uppercase mb-2">Build</h4>
-                    <p class="text-sm text-gray-400">Construction documentation and on-site administration.</p>
-                </div>
-            </div>
+    
+      <div class="rounded-2xl border border-amber-400/30 bg-[#0D1C17] p-6">
+        <div class="flex items-center justify-between mb-4">
+          <span class="text-xs uppercase tracking-widest text-amber-300 font-bold">PM Surya Ghar Rooftop Estimator</span>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300">Net-Meter Ready</span>
         </div>
+        <label class="text-xs text-slate-300 block mb-2">Select System Capacity (kW): <strong id="kwLabel" class="text-amber-300">3 kW</strong></label>
+        <input id="kwRange" type="range" min="1" max="10" value="3" class="w-full accent-emerald-400 mb-4" />
+        <div id="solarOut" class="grid sm:grid-cols-3 gap-3 text-sm"></div>
+        <script>
+          function calcS(){
+            const kw=+document.getElementById('kwRange').value;
+            document.getElementById('kwLabel').textContent=kw+' kW';
+            const subsidy=kw===1?30000:kw===2?60000:78000;
+            const save=kw*1150;
+            document.getElementById('solarOut').innerHTML=
+              '<div class="p-3 rounded-xl bg-[#060E0B] border border-white/10"><div class="text-xs text-slate-400">Central Subsidy</div><div class="text-lg font-bold text-emerald-400">₹'+subsidy.toLocaleString('en-IN')+'</div></div>'+
+              '<div class="p-3 rounded-xl bg-[#060E0B] border border-white/10"><div class="text-xs text-slate-400">Monthly Saving</div><div class="text-lg font-bold text-amber-300">₹'+save.toLocaleString('en-IN')+'/mo</div></div>'+
+              '<div class="p-3 rounded-xl bg-[#060E0B] border border-white/10"><div class="text-xs text-slate-400">Roof Area</div><div class="text-lg font-bold text-white">'+(kw*95)+' sq.ft</div></div>';
+          }
+          document.getElementById('kwRange').addEventListener('input',calcS); calcS();
+        </script>
+      </div>
+
+    <section class="space-y-4">
+      <h2 class="text-xl font-bold text-white">Engineered Modules & Deliverables</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">Amenities Spotlight</div>
+      </div>
+<div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">Downloadable Floorplan</div>
+      </div>
+<div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">WhatsApp Site Cab CTA</div>
+      </div>
+<div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">Pricing Tier Grid</div>
+      </div>
+<div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">Fast Mobile Render</div>
+      </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Awards / Clients -->
-    <section class="py-24 px-6 md:px-12 max-w-[1600px] mx-auto border-b border-black">
-        <div
-            class="flex flex-col md:flex-row gap-12 items-center justify-between opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
-            <div class="font-display text-2xl font-bold uppercase">ArchDaily</div>
-            <div class="font-display text-2xl font-bold uppercase">Dezeen</div>
-            <div class="font-display text-2xl font-bold uppercase">Wallpaper*</div>
-            <div class="font-display text-2xl font-bold uppercase">Dwell</div>
-            <div class="font-display text-2xl font-bold uppercase">Frame</div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="contact" class="py-24 px-6 md:px-12 max-w-[1600px] mx-auto">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <div>
-                <h2 class="text-7xl font-display font-bold uppercase leading-none mb-8 tracking-tighter">
-                    Let's Build <br> Something.
-                </h2>
-                <a href="mailto:studio@dukaanmitra.in"
-                    class="text-xl hover:underline decoration-1 underline-offset-4">studio@dukaanmitra.in</a>
-            </div>
-
-            <div class="grid grid-cols-2 gap-8 text-sm md:text-right font-display tracking-widest uppercase items-end">
-                <div>
-                    <p class="mb-2 text-gray-500">Address</p>
-                    <p>101 Grid Street<br>Unit 4B<br>London, UK</p>
-                </div>
-                <div>
-                    <p class="mb-2 text-gray-500">Social</p>
-                    <a href="#" class="block hover:underline">Instagram</a>
-                    <a href="#" class="block hover:underline">LinkedIn</a>
-                    <a href="#" class="block hover:underline">Pinterest</a>
-                </div>
-            </div>
-        </div>
-        <div
-            class="mt-24 pt-8 border-t border-black flex justify-between text-xs uppercase tracking-widest text-gray-500">
-            <p>© 2025 DukaanMitra Arch.</p>
-            <p>Structure &void.</p>
-        </div>
-    </footer>
-
+  <footer class="border-t border-white/10 py-6 text-center text-xs text-slate-400">
+    DukaanMitra Studio by AEMY Intelligence Labs (UDYAM-UP-43-0216729) · Built in Kanpur for Bharat MSMEs · <a href="/contact" target="_top" class="text-[#25D366] underline">hello@dukaanmitra.in</a>
+  </footer>
 </body>
-
 </html>

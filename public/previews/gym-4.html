@@ -1,340 +1,109 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DukaanMitra Training | Transform Your Life</title>
-    <meta name="description" content="DukaanMitra Training - Elite personal coaching and transformation experts.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Teko:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'brand-yellow': '#facc15',
-                        'brand-black': '#0a0a0a',
-                        'brand-gray': '#1f1f1f',
-                    },
-                    fontFamily: {
-                        sans: ['Lato', 'sans-serif'],
-                        display: ['Teko', 'sans-serif'],
-                    },
-                    skew: {
-                        '15': '15deg',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .clip-polygon {
-            clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);
-        }
-
-        .text-outline {
-            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
-            color: transparent;
-        }
-
-        .text-outline-yellow {
-            -webkit-text-stroke: 1px #facc15;
-            color: transparent;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shakti Women's Fitness — DukaanMitra Studio Blueprint</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #060E0B; color: #F3F8F5; }
+  </style>
 </head>
-
-<body x-data="{ mobileMenuOpen: false }"
-    class="bg-brand-black text-white font-sans antialiased selection:bg-brand-yellow selection:text-black">
-
-    <!-- Navigation -->
-    <nav class="fixed top-0 w-full z-50 bg-brand-black/95 border-b border-white/5">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
-            <a href="#" class="text-3xl font-display font-bold uppercase italic tracking-wide text-white">
-                DukaanMitra <span class="text-brand-yellow">Coach</span>
-            </a>
-
-            <div class="hidden md:flex gap-8 items-center font-bold uppercase text-sm tracking-wider">
-                <a href="#about" class="hover:text-brand-yellow transition-colors">About</a>
-                <a href="#programs" class="hover:text-brand-yellow transition-colors">Programs</a>
-                <a href="#results" class="hover:text-brand-yellow transition-colors">Results</a>
-                <a href="#start"
-                    class="bg-brand-yellow text-black px-6 py-2 skew-x-[-15deg] hover:bg-white transition-colors font-display text-xl tracking-wide">
-                    <span class="inline-block skew-x-[15deg]">Start Now</span>
-                </a>
-            </div>
-
-            <button @click="mobileMenuOpen = !mobileMenuOpen" class="md:hidden text-white">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M3 12h18M3 6h18M3 18h18" />
-                </svg>
-            </button>
-        </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div x-show="mobileMenuOpen"
-        class="fixed inset-0 z-40 bg-brand-black flex flex-col items-center justify-center space-y-8 font-display text-4xl uppercase font-bold italic"
-        x-transition:enter="transition ease-out duration-200" x-transition:enter-start="opacity-0 translate-x-full"
-        x-transition:enter-end="opacity-100 translate-x-0">
-        <button @click="mobileMenuOpen = false"
-            class="absolute top-6 right-6 text-brand-yellow text-xl font-sans not-italic">CLOSE</button>
-        <a href="#about" @click="mobileMenuOpen = false" class="hover:text-brand-yellow">About</a>
-        <a href="#programs" @click="mobileMenuOpen = false" class="hover:text-brand-yellow">Programs</a>
-        <a href="#results" @click="mobileMenuOpen = false" class="hover:text-brand-yellow">Results</a>
-        <a href="#start" @click="mobileMenuOpen = false" class="text-brand-yellow">Start Now</a>
+<body class="min-h-screen selection:bg-emerald-500 selection:text-black">
+  <header class="sticky top-0 z-30 border-b border-white/10 bg-[#060E0B]/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#25D366] animate-pulse"></span>
+        <span class="font-bold tracking-tight text-white">DukaanMitra Studio</span>
+        <span class="text-xs px-2.5 py-0.5 rounded-full bg-white/10 text-amber-300">Gyms & Sports Turf</span>
+      </div>
+      <div class="flex items-center gap-3 text-xs">
+        <span class="text-slate-300">Starts at <strong class="text-[#25D366] text-sm">₹1,199</strong></span>
+        <a href="/start-project?plan=Shakti%20Women's%20Fitness" target="_top" class="px-4 py-2 rounded-full bg-[#25D366] text-[#04140B] font-bold hover:brightness-110 transition">
+          Launch This Blueprint →
+        </a>
+      </div>
     </div>
+  </header>
 
-    <!-- Hero -->
-    <header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
-        <!-- Background Image with Overlay -->
-        <div class="absolute inset-0 z-0">
-            <div
-                class="absolute inset-0 bg-gradient-to-r from-brand-black via-brand-black/80 to-transparent z-10 md:w-3/4">
-            </div>
-            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=2669&auto=format&fit=crop"
-                class="w-full h-full object-cover object-center transform scale-110">
+  <main class="max-w-6xl mx-auto px-5 py-12 space-y-10">
+    <section class="grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#25D366]/15 border border-[#25D366]/30 text-[#25D366] text-xs font-bold uppercase tracking-wider">
+          MitraOS · AEMY Intelligence Labs (UDYAM-UP-43-0216729)
         </div>
-
-        <div class="max-w-7xl mx-auto px-6 w-full relative z-20 grid grid-cols-1 md:grid-cols-2">
-            <div>
-                <div
-                    class="inline-block border border-brand-yellow text-brand-yellow px-4 py-1 font-bold uppercase text-xs tracking-widest mb-6">
-                    Accepting New Clients
-                </div>
-                <h1 class="text-7xl md:text-9xl font-display font-bold uppercase italic leading-[0.85] mb-8">
-                    Build <br> <span class="text-brand-yellow">Muscle.</span> <br> <span class="text-outline">Burn
-                        Fat.</span>
-                </h1>
-                <p class="text-gray-400 text-lg md:text-xl max-w-md mb-10 border-l-4 border-brand-yellow pl-6">
-                    Stop guessing. Start training with a science-based approach designed for your body type.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="#start"
-                        class="bg-brand-yellow text-black px-10 py-5 font-display text-3xl font-bold uppercase italic skew-x-[-15deg] hover:bg-white transition-colors text-center shadow-[5px_5px_0px_0px_rgba(255,255,255,0.2)] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px]">
-                        <span class="inline-block skew-x-[15deg]">Apply for Coaching</span>
-                    </a>
-                </div>
-            </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">Shakti Women's Fitness</h1>
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed">Clean single-page studio site built for aerobics, Zumba & women-only fitness hubs with trial booking.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Zumba Studio</span><span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Trial Pass</span><span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Mobile First</span><span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Minimalist</span><span class="px-3 py-1 rounded-full text-xs bg-[#0D1C17] border border-white/10 text-slate-200">Clean</span>
         </div>
-
-        <!-- Flying stats -->
-        <div class="absolute bottom-12 right-6 md:right-12 z-20 flex gap-8 md:gap-16">
-            <div>
-                <div class="text-5xl font-display font-bold text-white">500+</div>
-                <div class="text-xs text-brand-yellow uppercase tracking-widest font-bold">Lives Changed</div>
-            </div>
-            <div>
-                <div class="text-5xl font-display font-bold text-white">100%</div>
-                <div class="text-xs text-brand-yellow uppercase tracking-widest font-bold">Results Guaranteed</div>
-            </div>
+        <div class="pt-2 flex flex-wrap gap-4 text-xs text-slate-400">
+          <span>Layout: <strong class="text-white">Single Page (1 Pages)</strong></span>
+          <span>·</span>
+          <span>System Type: <strong class="text-white">Landing Page</strong></span>
+          <span>·</span>
+          <span>Data Layer: <strong class="text-emerald-400">Static</strong></span>
         </div>
-    </header>
-
-    <!-- Problems / Solutions -->
-    <section id="about" class="py-24 px-6 bg-brand-gray relative clip-polygon">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-            <div class="relative">
-                <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-brand-yellow"></div>
-                <img src="https://images.unsplash.com/photo-1621787279751-2baabc22d976?q=80&w=2671&auto=format&fit=crop"
-                    class="w-full grayscale contrast-125">
-                <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-brand-yellow"></div>
-            </div>
-            <div>
-                <h2 class="text-5xl md:text-7xl font-display font-bold uppercase italic leading-none mb-8">
-                    You Don't Need <br> <span class="text-brand-yellow">Motivation.</span>
-                </h2>
-                <h3 class="text-2xl font-bold mb-6">You Need a System.</h3>
-                <p class="text-gray-400 leading-relaxed mb-8">
-                    Most people fail because they rely on willpower. My coaching builds discipline into your daily
-                    routine. We focus on sustainable habits, precision nutrition, and progressive overload.
-                </p>
-                <ul class="space-y-4 font-display text-xl uppercase tracking-wide">
-                    <li class="flex items-center gap-3">
-                        <span class="text-brand-yellow text-2xl">✓</span> Customized Training Blocks
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <span class="text-brand-yellow text-2xl">✓</span> Macro-Based Nutrition
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <span class="text-brand-yellow text-2xl">✓</span> 24/7 Form Support
-                    </li>
-                </ul>
-            </div>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl overflow-hidden border border-white/15 bg-[#0D1C17] shadow-2xl">
+          <img src="/images/templates/gym/gym4-1.png" alt="Shakti Women's Fitness" class="w-full h-64 object-cover object-top" />
+          <div class="p-4 flex items-center justify-between text-xs border-t border-white/10">
+            <span class="text-slate-300">Sub-second Edge Deploy</span>
+            <span class="text-[#FBBF24] font-bold">3-Second Magic Ready</span>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Services / Programs -->
-    <section id="programs" class="py-32 px-6 bg-brand-black">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-brand-yellow font-bold uppercase tracking-widest mb-2">How We Work</h2>
-                <h3 class="text-5xl md:text-7xl font-display font-bold uppercase italic text-white">Choose Your Path
-                </h3>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Program 1 -->
-                <div
-                    class="border border-white/10 bg-brand-gray p-8 hover:border-brand-yellow transition-colors group relative overflow-hidden">
-                    <div
-                        class="absolute top-0 right-0 p-4 opacity-10 font-display font-bold text-9xl leading-none text-white group-hover:text-brand-yellow transition-colors">
-                        01</div>
-                    <div class="relative z-10">
-                        <h4 class="text-4xl font-display font-bold uppercase italic mb-4 text-white">1-on-1<br>Online
-                        </h4>
-                        <p class="text-gray-400 mb-8 h-20">Full individualized programming. Weekly check-ins. Daily
-                            accountability.</p>
-                        <div class="text-brand-yellow font-display text-3xl font-bold mb-6">$250<span
-                                class="text-sm text-gray-500 font-sans font-normal ml-1">/mo</span></div>
-                        <a href="#"
-                            class="inline-block border-b-2 border-brand-yellow text-white hover:text-brand-yellow uppercase font-bold tracking-widest text-xs pb-1">Apply
-                            Now</a>
-                    </div>
-                </div>
-
-                <!-- Program 2 -->
-                <div
-                    class="border-2 border-brand-yellow bg-brand-gray p-8 transform md:-translate-y-8 shadow-[0_0_30px_rgba(250,204,21,0.1)] relative overflow-hidden">
-                    <div
-                        class="absolute top-0 left-1/2 transform -translate-x-1/2 bg-brand-yellow text-black font-bold uppercase text-[10px] px-3 py-1">
-                        Best Value</div>
-                    <div
-                        class="absolute top-0 right-0 p-4 opacity-10 font-display font-bold text-9xl leading-none text-brand-yellow">
-                        02</div>
-                    <div class="relative z-10">
-                        <h4 class="text-4xl font-display font-bold uppercase italic mb-4 text-brand-yellow">
-                            Hybrid<br>Coaching</h4>
-                        <p class="text-gray-400 mb-8 h-20">The perfect mix. Custom app programming + 1 monthly in-person
-                            session.</p>
-                        <div class="text-brand-yellow font-display text-3xl font-bold mb-6">$400<span
-                                class="text-sm text-gray-500 font-sans font-normal ml-1">/mo</span></div>
-                        <a href="#"
-                            class="inline-block bg-brand-yellow text-black px-6 py-3 font-bold uppercase tracking-widest text-xs hover:bg-white transition-colors">Apply
-                            Now</a>
-                    </div>
-                </div>
-
-                <!-- Program 3 -->
-                <div
-                    class="border border-white/10 bg-brand-gray p-8 hover:border-brand-yellow transition-colors group relative overflow-hidden">
-                    <div
-                        class="absolute top-0 right-0 p-4 opacity-10 font-display font-bold text-9xl leading-none text-white group-hover:text-brand-yellow transition-colors">
-                        03</div>
-                    <div class="relative z-10">
-                        <h4 class="text-4xl font-display font-bold uppercase italic mb-4 text-white">Contest<br>Prep
-                        </h4>
-                        <p class="text-gray-400 mb-8 h-20">Extreme detail. Peaking protocols. Posing practice. Win the
-                            show.</p>
-                        <div class="text-brand-yellow font-display text-3xl font-bold mb-6">$600<span
-                                class="text-sm text-gray-500 font-sans font-normal ml-1">/mo</span></div>
-                        <a href="#"
-                            class="inline-block border-b-2 border-brand-yellow text-white hover:text-brand-yellow uppercase font-bold tracking-widest text-xs pb-1">Apply
-                            Now</a>
-                    </div>
-                </div>
-            </div>
+    
+      <div class="rounded-2xl border border-emerald-400/30 bg-[#0D1C17] p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="text-xs uppercase tracking-widest text-emerald-400 font-bold">Live WhatsApp & UPI Workflow Preview</span>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-amber-400/15 text-amber-300">MitraOS · Hindi + Hinglish Ready</span>
         </div>
+        <div class="grid sm:grid-cols-2 gap-4 text-sm">
+          <div class="rounded-xl bg-[#060E0B] border border-white/10 p-4">
+            <div class="text-xs text-slate-400 mb-1">1. Customer sends voice/text on WhatsApp</div>
+            <div class="text-white font-medium">"Bhaiya aaj ka rate / booking slot bhejo"</div>
+          </div>
+          <div class="rounded-xl bg-[#060E0B] border border-emerald-500/30 p-4">
+            <div class="text-xs text-emerald-400 mb-1">2. Instant MitraOS Response + Dynamic UPI QR</div>
+            <div class="text-white font-medium">Auto-receipt generated · GST Ledger synced · Ready in &lt; 3s</div>
+          </div>
+        </div>
+      </div>
+
+    <section class="space-y-4">
+      <h2 class="text-xl font-bold text-white">Engineered Modules & Deliverables</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">Ladies Batch Timings</div>
+      </div>
+<div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">WhatsApp Trial Pass</div>
+      </div>
+<div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">Safe Facility Highlights</div>
+      </div>
+<div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">GMB Reviews</div>
+      </div>
+<div class="p-4 rounded-xl bg-[#0D1C17] border border-white/10 hover:border-emerald-400/40 transition">
+        <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1">Included Module</div>
+        <div class="text-white font-semibold text-sm">Instant Load</div>
+      </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Results / Transformations -->
-    <section id="results" class="py-24 px-6 bg-brand-black border-t border-white/5">
-        <div class="max-w-7xl mx-auto">
-            <h2 class="text-5xl md:text-8xl font-display font-bold uppercase italic text-center mb-16">
-                Real <span class="text-outline-yellow">Results</span>
-            </h2>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Result 1 -->
-                <div class="group relative overflow-hidden">
-                    <div class="grid grid-cols-2 gap-1">
-                        <div class="relative">
-                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2670&auto=format&fit=crop"
-                                class="w-full grayscale">
-                            <div
-                                class="absolute bottom-2 left-2 bg-black/50 text-white text-xs font-bold px-2 py-1 uppercase">
-                                Before</div>
-                        </div>
-                        <div class="relative">
-                            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=2670&auto=format&fit=crop"
-                                class="w-full grayscale group-hover:grayscale-0 transition-all duration-500">
-                            <div
-                                class="absolute bottom-2 left-2 bg-brand-yellow text-black text-xs font-bold px-2 py-1 uppercase">
-                                After</div>
-                        </div>
-                    </div>
-                    <div class="mt-4">
-                        <h3 class="font-display text-3xl font-bold uppercase italic">David S.</h3>
-                        <p class="text-brand-yellow font-bold text-sm mb-2">-30lbs Fat / +10lbs Muscle</p>
-                        <p class="text-gray-400 text-sm">"The system works. I never thought I could see my abs at 40."
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Result 2 -->
-                <div class="group relative overflow-hidden mt-8 md:mt-0">
-                    <div class="grid grid-cols-2 gap-1">
-                        <div class="relative">
-                            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2670&auto=format&fit=crop"
-                                class="w-full grayscale">
-                            <div
-                                class="absolute bottom-2 left-2 bg-black/50 text-white text-xs font-bold px-2 py-1 uppercase">
-                                Before</div>
-                        </div>
-                        <div class="relative">
-                            <img src="https://images.unsplash.com/photo-1579047172169-515291e29467?q=80&w=2601&auto=format&fit=crop"
-                                class="w-full grayscale group-hover:grayscale-0 transition-all duration-500">
-                            <div
-                                class="absolute bottom-2 left-2 bg-brand-yellow text-black text-xs font-bold px-2 py-1 uppercase">
-                                After</div>
-                        </div>
-                    </div>
-                    <div class="mt-4">
-                        <h3 class="font-display text-3xl font-bold uppercase italic">Sarah J.</h3>
-                        <p class="text-brand-yellow font-bold text-sm mb-2">First Powerlifting Meet</p>
-                        <p class="text-gray-400 text-sm">"I added 100lbs to my total in 12 weeks. The programming was
-                            precise."</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="start" class="py-24 px-6 bg-brand-gray border-t border-brand-yellow">
-        <div
-            class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12 text-center md:text-left">
-            <div>
-                <a href="#"
-                    class="text-4xl font-display font-bold uppercase italic tracking-wide text-white block mb-4">
-                    DukaanMitra <span class="text-brand-yellow">Coach</span>
-                </a>
-                <p class="text-gray-500 text-sm max-w-md">
-                    Elite coaching for those who refuse to settle for average. <br>
-                    Application only. Limited spots available.
-                </p>
-            </div>
-
-            <div class="flex gap-6">
-                <a href="#"
-                    class="w-12 h-12 bg-black flex items-center justify-center text-gray-500 hover:bg-brand-yellow hover:text-black transition-colors font-display text-xl font-bold">IG</a>
-                <a href="#"
-                    class="w-12 h-12 bg-black flex items-center justify-center text-gray-500 hover:bg-brand-yellow hover:text-black transition-colors font-display text-xl font-bold">YT</a>
-                <a href="#"
-                    class="w-12 h-12 bg-black flex items-center justify-center text-gray-500 hover:bg-brand-yellow hover:text-black transition-colors font-display text-xl font-bold">TT</a>
-            </div>
-        </div>
-        <div class="text-center mt-16 text-gray-600 text-xs font-bold uppercase tracking-widest">
-            &copy; 2025 DukaanMitra Personal Training.
-        </div>
-    </footer>
-
+  <footer class="border-t border-white/10 py-6 text-center text-xs text-slate-400">
+    DukaanMitra Studio by AEMY Intelligence Labs (UDYAM-UP-43-0216729) · Built in Kanpur for Bharat MSMEs · <a href="/contact" target="_top" class="text-[#25D366] underline">hello@dukaanmitra.in</a>
+  </footer>
 </body>
-
 </html>

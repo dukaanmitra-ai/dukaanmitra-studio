@@ -19,14 +19,14 @@ export default {
       },
       colors: {
         forest: {
-          DEFAULT: "#0A1F1A",
-          light: "#102A24",
+          DEFAULT: "#060E0B",
+          light: "#0D1C17",
         },
         lime: {
-          DEFAULT: "#C8F169",
+          DEFAULT: "#25D366",
         },
         peach: {
-          DEFAULT: "#FFDAB9",
+          DEFAULT: "#FBBF24",
         },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

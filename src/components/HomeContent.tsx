@@ -56,7 +56,7 @@ function MouseGlow() {
             style={{
                 width: 300,
                 height: 300,
-                background: "radial-gradient(circle, rgba(200, 241, 105, 0.08) 0%, transparent 70%)",
+                background: "radial-gradient(circle, rgba(37, 211, 102, 0.10) 0%, transparent 70%)",
                 borderRadius: "50%",
             }}
         />
@@ -301,7 +301,7 @@ export default function HomeContent() {
                                 Our <span className="text-primary italic">Services</span>
                             </h2>
                             <p className="text-foreground/75 text-sm md:text-base font-normal max-w-md leading-relaxed">
-                                Hyper-optimized digital solutions engineered for startups & enterprises across Delhi NCR, Noida, Kanpur, and global markets. Starting at ₹5,000 INR / $55 USD.
+                                Hyper-optimized digital solutions engineered for startups & enterprises across Delhi NCR, Noida, Kanpur, and global markets. Starting at ₹1,499 INR (Starter Kits & Storefronts).
                             </p>
                         </ScrollReveal>
                         <ScrollReveal direction="right" delay={0.2} className="shrink-0 -my-4 scale-75 md:scale-90">
@@ -313,7 +313,7 @@ export default function HomeContent() {
                         {[
                             {
                                 title: "Website Development",
-                                desc: "Bespoke high-performance web systems engineered with React, Next.js, and modern UI. Starting at ₹5,000 INR / $55 USD.",
+                                desc: "Bespoke high-performance web systems engineered with React, Next.js, and modern UI. Starting at ₹1,499 INR (Starter Kits & Storefronts).",
                                 icon: <Code2 className="w-6 h-6 text-primary" />,
                                 glow: "group-hover/tile:shadow-[0_0_30px_rgba(200,241,105,0.15)]",
                                 border: "group-hover/tile:border-primary/30",

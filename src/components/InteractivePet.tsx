@@ -188,7 +188,7 @@ const CONSUMER_VALUE_STREAM: ValueThought[] = [
     title: "Fast, High-Converting Websites",
     thought: "Unlike traditional agencies that take months, DukaanMitra builds premium, high-speed websites tailored for your business and launches in just 5 days.",
     actionText: "Chat on WhatsApp",
-    actionHref: "https://wa.me/916393741171?text=Hi%20Mowglai,%20I'm%20interested%20in%20building%20a%20website%20for%20my%20business."
+    actionHref: "/contact'm%20interested%20in%20building%20a%20website%20for%20my%20business."
   },
   {
     id: "no-lockins",
@@ -204,13 +204,13 @@ const CONSUMER_VALUE_STREAM: ValueThought[] = [
     title: "48-Hour Google Maps 3-Pack",
     thought: "Dominate local searches! We optimize your Google Business Profile so local customers nearby find you and call you directly within 48 hours.",
     actionText: "Claim 48h GMB",
-    actionHref: "https://wa.me/916393741171?text=Hi%20Mowglai,%20tell%20me%20about%20the%2048-Hour%20Google%20Maps%20setup."
+    actionHref: "/contact"
   },
   {
     id: "pricing",
     badge: "💎 Unbeatable Pricing",
-    title: "Starter Plans from ₹5,000 ($55)",
-    thought: "Get a modern, mobile-responsive business website with SEO and contact setup starting at just ₹5,000 INR / $55 USD flat. No monthly maintenance bill.",
+    title: "Starter Plans from ₹1,499",
+    thought: "Get a modern, mobile-responsive business website with SEO and contact setup starting at just ₹1,499 INR (Starter Kits & Storefronts) flat. No monthly maintenance bill.",
     actionText: "View Packages",
     actionHref: "/investment"
   },
@@ -228,7 +228,7 @@ const CONSUMER_VALUE_STREAM: ValueThought[] = [
     title: "Real Humans, No Runaround",
     thought: "Skip confusing ticket queues. You work directly with our engineering team on WhatsApp and phone for quick updates and dedicated guidance.",
     actionText: "Talk to Us",
-    actionHref: "https://wa.me/916393741171"
+    actionHref: "/contact"
   }
 ];
 
@@ -242,13 +242,13 @@ interface QuickQnA {
 const CONSUMER_FAQS: QuickQnA[] = [
   {
     q: "Why DukaanMitra over an agency?",
-    a: "Agencies charge heavy monthly retainers and drag projects for months. DukaanMitra gives you transparent flat rates starting at ₹5,000 ($55), 5-day delivery, and 100% code ownership.",
+    a: "Agencies charge heavy monthly retainers and drag projects for months. DukaanMitra gives you transparent flat rates starting at ₹1,499, 5-day delivery, and 100% code ownership.",
     actionText: "See Pricing",
     actionHref: "/investment"
   },
   {
     q: "What are your starter plans?",
-    a: "Starter Web: ₹5,000 INR ($55 USD) • Scale Multi-page: ₹9,999 INR ($110 USD) • Full E-Commerce: ₹12,999 INR ($149 USD). Transparent, fixed rates.",
+    a: "Starter Web: ₹1,499 INR • Scale Multi-page: ₹2,499 INR • Full E-Commerce: ₹12,999 INR ($149 USD). Transparent, fixed rates.",
     actionText: "Compare Packages",
     actionHref: "/investment"
   },
@@ -256,13 +256,13 @@ const CONSUMER_FAQS: QuickQnA[] = [
     q: "How fast is delivery?",
     a: "Starter websites are live in 5 business days with full mobile responsiveness, contact forms, domain & SSL configuration.",
     actionText: "WhatsApp Lead",
-    actionHref: "https://wa.me/916393741171?text=Hi%20Mowglai,%20I%20want%20to%20know%20about%20delivery%20timeline."
+    actionHref: "/contact"
   },
   {
     q: "Google Maps 48h setup?",
     a: "We verify and optimize your Google Business Profile to rank in the Local 3-Pack so nearby customers find you and call you directly.",
     actionText: "Book GMB Setup",
-    actionHref: "https://wa.me/916393741171?text=Hi%20Mowglai,%20I%20want%20to%20rank%20on%20Google%20Maps%20in%2048%20hours."
+    actionHref: "/contact"
   }
 ];
 
@@ -331,7 +331,7 @@ export default function InteractivePet() {
   const autoHideTimer = useRef<NodeJS.Timeout | null>(null);
   const progressInterval = useRef<NodeJS.Timeout | null>(null);
 
-  const phoneNumber = "916393741171";
+  const phoneNumber = "";
   const email = "tech@dukaanmitra.in";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent("Hi DukaanMitra, I'm interested in your web services. I'd like a quote and next steps.")}`;
   const telUrl = `tel:+${phoneNumber}`;
@@ -655,7 +655,7 @@ export default function InteractivePet() {
         id: "route-invest",
         badge: "💎 Transparent Plans",
         title: "Fixed Investment, High Returns",
-        thought: "Starter at ₹5,000 ($55), Scale at ₹9,999 ($110). 5-day delivery with zero hidden retainers.",
+        thought: "Starter at ₹1,499, Scale at ₹2,499. 5-day delivery with zero hidden retainers.",
         actionText: "Message on WhatsApp",
         actionHref: whatsappUrl
       };
@@ -1112,7 +1112,7 @@ export default function InteractivePet() {
                     </div>
                     <div className="text-left flex-1 min-w-0">
                       <div className="font-bold text-[11.5px] text-foreground">Call Direct</div>
-                      <div className="text-[10px] text-muted-foreground truncate">+91 63937 41171</div>
+                      <div className="text-[10px] text-muted-foreground truncate">hello@dukaanmitra.in</div>
                     </div>
                   </a>
 

@@ -255,7 +255,7 @@ const AuditReport: React.FC<AuditReportProps> = ({ result }) => {
                 y += 4;
             });
 
-            pdf.save(`Mowglai_Audit_${new Date().toISOString().split('T')[0]}.pdf`);
+            pdf.save(`DukaanMitra_Audit_${new Date().toISOString().split('T')[0]}.pdf`);
         } catch (error) {
             console.error("PDF Generation failed", error);
         }

@@ -78,7 +78,7 @@ function ThankYouContent() {
     }, [formName, name]);
 
     const whatsappMessage = `Hi DukaanMitra Team, I've just submitted my details via ${formName}${name ? ` (Name: ${name})` : ""}. Reference ID: ${referenceId || "MWG-2026"}. I'd like to discuss the next steps!`;
-    const whatsappUrl = `https://wa.me/916393741171?text=${encodeURIComponent(whatsappMessage)}`;
+    const whatsappUrl = `/contact`;
 
     return (
         <div className="relative min-h-screen text-foreground font-sans pt-28 md:pt-36 pb-20 px-4 md:px-8 flex flex-col items-center">

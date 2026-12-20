@@ -5,7 +5,7 @@ import PageLayout from "@/components/PageLayout";
 
 export const metadata: Metadata = {
     title: "Best Web Services in Chennai | Top Web Development Agency DukaanMitra",
-    description: "Looking for the best web services in Chennai? DukaanMitra builds ultra-fast Next.js websites, e-commerce platforms, SaaS portals, and AI-driven SEO starting at ₹5,000 INR / $55 USD.",
+    description: "Looking for the best web services in Chennai? DukaanMitra builds ultra-fast Next.js websites, e-commerce platforms, SaaS portals, and AI-driven SEO starting at ₹1,499 INR (Starter Kits & Storefronts).",
     keywords: [
         "best web services in Chennai",
         "web development agency Chennai",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: "Best Web Services in Chennai | DukaanMitra Digital Agency",
-        description: "Premier web engineering for SaaS enterprises, manufacturers, and startups across Chennai. High-performance Next.js websites starting at ₹5,000 INR ($55 USD).",
+        description: "Premier web engineering for SaaS enterprises, manufacturers, and startups across Chennai. High-performance Next.js websites starting at ₹1,499 INR.",
         url: "https://dukaanmitra.in/best-web-services-chennai/",
         siteName: "DukaanMitra",
         images: [{
@@ -107,7 +107,7 @@ const jsonLdData = {
                     "name": "Why do Chennai businesses choose DukaanMitra for web development?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Chennai's thriving SaaS and industrial ecosystem demands robust performance, clean code architecture, and high Google search visibility. DukaanMitra delivers modern Next.js solutions starting at ₹5,000 INR / $55 USD."
+                        "text": "Chennai's thriving SaaS and industrial ecosystem demands robust performance, clean code architecture, and high Google search visibility. DukaanMitra delivers modern Next.js solutions starting at ₹1,499 INR (Starter Kits & Storefronts)."
                     }
                 },
                 {
@@ -145,7 +145,7 @@ export default function BestWebServicesChennai() {
                 </h1>
 
                 <p className="text-foreground/80 text-lg md:text-2xl font-light max-w-3xl leading-relaxed mb-10">
-                    Built for SaaS leaders, manufacturing exporters, healthcare systems, and retail brands across OMR, Guindy, and T. Nagar. High-speed Next.js web applications, e-commerce architectures, and AI search visibility starting at <span className="text-primary font-bold">₹5,000 INR ($55 USD)</span>.
+                    Built for SaaS leaders, manufacturing exporters, healthcare systems, and retail brands across OMR, Guindy, and T. Nagar. High-speed Next.js web applications, e-commerce architectures, and AI search visibility starting at <span className="text-primary font-bold">₹1,499 INR</span>.
                 </p>
 
                 {/* Primary CTAs */}
@@ -161,7 +161,7 @@ export default function BestWebServicesChennai() {
                         href="/investment"
                         className="inline-flex items-center gap-2 px-8 py-4 border border-primary/30 text-foreground font-bold uppercase tracking-widest text-sm md:text-base rounded-full hover:bg-primary/10 transition-colors"
                     >
-                        Explore Pricing (From ₹5,000 / $55)
+                        Explore Pricing (From ₹1,499)
                     </Link>
                 </div>
 
@@ -173,7 +173,7 @@ export default function BestWebServicesChennai() {
                         <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                             High-concurrency cloud architecture, sub-second LCP, and responsive design for Chennai corporations and SaaS brands.
                         </p>
-                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹5,000 / $55</span>
+                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹1,499</span>
                     </div>
 
                     <div className="p-8 rounded-2xl bg-white/[0.02] border border-primary/20 backdrop-blur-md">
@@ -212,7 +212,7 @@ export default function BestWebServicesChennai() {
                             </li>
                             <li className="flex items-start gap-3">
                                 <CheckCircle2 className="w-6 h-6 text-primary shrink-0 mt-0.5" />
-                                <span><strong>Predictable Pricing &amp; Milestone Billing:</strong> Transparent packages starting at ₹5,000 INR ($55 USD) with no hidden licensing or recurring lock-ins.</span>
+                                <span><strong>Predictable Pricing &amp; Milestone Billing:</strong> Transparent packages starting at ₹1,499 INR with no hidden licensing or recurring lock-ins.</span>
                             </li>
                         </ul>
                     </div>

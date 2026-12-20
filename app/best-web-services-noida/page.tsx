@@ -5,7 +5,7 @@ import PageLayout from "@/components/PageLayout";
 
 export const metadata: Metadata = {
     title: "Best Web Services in Noida | Premier Web Development Agency DukaanMitra",
-    description: "Searching for the best web services in Noida? DukaanMitra is Noida's top web development agency building high-speed Next.js websites, 3D animations, and AI-optimized SEO starting at ₹5,000 INR / $55 USD.",
+    description: "Searching for the best web services in Noida? DukaanMitra is Noida's top web development agency building high-speed Next.js websites, 3D animations, and AI-optimized SEO starting at ₹1,499 INR (Starter Kits & Storefronts).",
     keywords: [
         "best web services in Noida",
         "web development agency Noida",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: "Best Web Services in Noida | DukaanMitra Digital Agency",
-        description: "Noida's premier web development agency delivering high-performance Next.js websites, 3D interactive graphics, and search optimization starting at ₹5,000 INR ($55 USD).",
+        description: "Noida's premier web development agency delivering high-performance Next.js websites, 3D interactive graphics, and search optimization starting at ₹1,499 INR.",
         url: "https://dukaanmitra.in/best-web-services-noida/",
         siteName: "DukaanMitra",
         images: [{
@@ -105,7 +105,7 @@ const jsonLdData = {
                     "name": "Who provides the best web development services in Noida?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "DukaanMitra is Noida's premier web development agency, trusted by startups and enterprise leaders across Sector 62, Sector 18, and the Expressway tech parks. We specialize in Next.js, 3D WebGL, and Core Web Vitals optimization with packages starting at ₹5,000 INR ($55 USD)."
+                        "text": "DukaanMitra is Noida's premier web development agency, trusted by startups and enterprise leaders across Sector 62, Sector 18, and the Expressway tech parks. We specialize in Next.js, 3D WebGL, and Core Web Vitals optimization with packages starting at ₹1,499 INR."
                     }
                 },
                 {
@@ -113,7 +113,7 @@ const jsonLdData = {
                     "name": "What is the cost of website design in Noida?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Website design packages in Noida with DukaanMitra start at ₹5,000 INR ($55 USD) for single-page high-converting sites, ₹9,999 INR ($110 USD) for multi-page scale business architectures, and ₹12,999 INR ($149 USD) for complete e-commerce stores."
+                        "text": "Website design packages in Noida with DukaanMitra start at ₹1,499 INR for single-page high-converting sites, ₹2,499 INR for multi-page scale business architectures, and ₹12,999 INR ($149 USD) for complete e-commerce stores."
                     }
                 }
             ]
@@ -143,7 +143,7 @@ export default function BestWebServicesNoida() {
                 </h1>
 
                 <p className="text-foreground/80 text-lg md:text-2xl font-light max-w-3xl leading-relaxed mb-10">
-                    Powering IT leaders, D2C disruptors, and emerging founders across Noida and Greater Noida. We build state-of-the-art Next.js web applications, custom CMS solutions, and automated SEO systems starting from just <span className="text-primary font-bold">₹5,000 INR ($55 USD)</span>.
+                    Powering IT leaders, D2C disruptors, and emerging founders across Noida and Greater Noida. We build state-of-the-art Next.js web applications, custom CMS solutions, and automated SEO systems starting from just <span className="text-primary font-bold">₹1,499 INR</span>.
                 </p>
 
                 {/* Action Buttons */}
@@ -159,7 +159,7 @@ export default function BestWebServicesNoida() {
                         href="/investment"
                         className="inline-flex items-center gap-2 px-8 py-4 border border-primary/30 text-foreground font-bold uppercase tracking-widest text-sm md:text-base rounded-full hover:bg-primary/10 transition-colors"
                     >
-                        View Noida Pricing (From ₹5,000 / $55)
+                        View Noida Pricing (From ₹1,499)
                     </Link>
                 </div>
 
@@ -171,7 +171,7 @@ export default function BestWebServicesNoida() {
                         <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                             Engineered for Noida's tech corridor. Zero-downtime, instantaneous routing, and dynamic server components.
                         </p>
-                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹5,000 / $55</span>
+                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹1,499</span>
                     </div>
 
                     <div className="p-8 rounded-2xl bg-white/[0.02] border border-primary/20 backdrop-blur-md">
@@ -210,7 +210,7 @@ export default function BestWebServicesNoida() {
                             </li>
                             <li className="flex items-start gap-3">
                                 <CheckCircle2 className="w-6 h-6 text-primary shrink-0 mt-0.5" />
-                                <span><strong>Complete Pricing Clarity:</strong> Basic packages starting at ₹5,000 INR / $55 USD, ensuring exceptional ROI for early startups and established brands alike.</span>
+                                <span><strong>Complete Pricing Clarity:</strong> Basic packages starting at ₹1,499 INR (Starter Kits & Storefronts), ensuring exceptional ROI for early startups and established brands alike.</span>
                             </li>
                         </ul>
                     </div>

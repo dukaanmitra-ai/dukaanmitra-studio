@@ -338,7 +338,7 @@ export default function OriginalInvestment() {
                 {/* Resource Downloads */}
                 <div className="mt-48 grid grid-cols-1 md:grid-cols-2 gap-12 relative z-10">
                     {[
-                        { title: t.Investment.brochure.title, icon: Download, label: t.Investment.brochure.description, btn: t.Investment.brochure.button, file: "mowglai-brochure.html", name: "Mowglai_Brochure.html" },
+                        { title: t.Investment.brochure.title, icon: Download, label: t.Investment.brochure.description, btn: t.Investment.brochure.button, file: "mowglai-brochure.html", name: "DukaanMitra Studio_Brochure.html" },
                         { title: t.Investment.customQuote.title, icon: FileText, label: t.Investment.customQuote.description, btn: t.Investment.customQuote.button, link: "/custom-request" }
                     ].map((item, i) => (
                         <motion.div

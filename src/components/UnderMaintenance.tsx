@@ -8,9 +8,9 @@ import StarryBackground from "./StarryBackground";
 import CustomCursor from "./CustomCursor";
 import XLogo from "@/components/icons/XLogo";
 
-const CONTACT_EMAIL = "tech@dukaanmitra.in";
-const WHATSAPP_NUMBER = "916393741171";
-const PHONE_NUMBER = "+91 63937 41171";
+const CONTACT_EMAIL = "hello@dukaanmitra.in";
+const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
+const PHONE_NUMBER = "";
 
 const socialLinks = [
     { icon: Instagram, href: "https://1nsharma-labs.github.io/1nsharma-labs/", label: "Instagram" },
@@ -122,23 +122,23 @@ const UnderMaintenance = () => {
                         </p>
 
                         <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6">
-                            <a
-                                href={`https://wa.me/${WHATSAPP_NUMBER}`}
-                                target="_blank"
-                                rel="noopener noreferrer"
+                            <Link
+                                href="/contact"
                                 className="group flex items-center gap-2 px-5 py-3 rounded-full bg-[#25D366]/10 border border-[#25D366]/30 text-[#25D366] transition-all duration-300 hover:bg-[#25D366] hover:text-white hover:scale-105"
                             >
                                 <MessageCircle className="w-5 h-5" />
-                                <span className="font-body font-medium">WhatsApp</span>
-                            </a>
+                                <span className="font-body font-medium">Connect Desk</span>
+                            </Link>
 
-                            <a
-                                href={`tel:${PHONE_NUMBER.replace(/\s/g, "")}`}
-                                className="group flex items-center gap-2 px-5 py-3 rounded-full bg-primary/10 border border-primary/30 text-primary transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:scale-105"
-                            >
-                                <Phone className="w-5 h-5" />
-                                <span className="font-body font-medium">{PHONE_NUMBER}</span>
-                            </a>
+                            {PHONE_NUMBER && (
+                                <a
+                                    href={`tel:${PHONE_NUMBER.replace(/\s/g, "")}`}
+                                    className="group flex items-center gap-2 px-5 py-3 rounded-full bg-primary/10 border border-primary/30 text-primary transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:scale-105"
+                                >
+                                    <Phone className="w-5 h-5" />
+                                    <span className="font-body font-medium">{PHONE_NUMBER}</span>
+                                </a>
+                            )}
 
                             <a
                                 href={`mailto:${CONTACT_EMAIL}`}

@@ -69,14 +69,14 @@ const plans: {
     standard: [
         {
             name: "BASIC",
-            price: "$55",
+            price: "₹1,499",
             description: "Essential Digital Prescence",
             features: ["Single page website", "Mobile responsive design", "Basic SEO optimization", "Contact form integration", "1 month support"],
             cta: "Initiate"
         },
         {
             name: "ADVANCED",
-            price: "$110",
+            price: "₹2,499",
             description: "Scale & Growth Architecture",
             features: ["Multi-page website (up to 5)", "Custom animations", "Advanced SEO & Analytics", "CMS integration", "3 months support"],
             cta: "Accelerate"
@@ -92,7 +92,7 @@ const plans: {
     care: [ // Merging our new care plans here
         {
             name: "DukaanMitra Care",
-            price: "$15/mo",
+            price: "₹1,299/mo",
             description: "Essential maintenance to keep your site secure.",
             features: ["Premium Managed Hosting", "24/7 Uptime Monitoring", "Monthly Security Scans", "Technical Support (Bugs)", "1 Hour Minor Updates/mo"],
             cta: "Subscribe",
@@ -101,7 +101,7 @@ const plans: {
         },
         {
             name: "DukaanMitra Growth",
-            price: "$39/mo",
+            price: "₹3,499/mo",
             description: "Proactive improvements and analytics.",
             features: ["Everything in Care", "Priority Support Response", "Social Media Handling (2 posts/week)", "Monthly Analytics Report", "Basic SEO Health Check", "3 Hours Content Updates/mo"],
             cta: "Subscribe",
@@ -110,7 +110,7 @@ const plans: {
         },
         {
             name: "DukaanMitra Elite",
-            price: "$79/mo",
+            price: "₹6,999/mo",
             description: "Complete peace of mind for business critical sites.",
             features: ["Everything in Growth", "1 Hour Custom Dev/mo", "Weekly Backups & Tests", "Phone Support Access", "Performance Optimization"],
             cta: "Subscribe",
@@ -163,7 +163,7 @@ const plans: {
         },
         {
             name: "BRAND EVOLUTION",
-            price: "FROM $149",
+            price: "FROM ₹4,999",
             description: "Total visual and identity transformation.",
             features: ["Logo Redesign", "Brand Guidelines", "Social Media Kit", "Typography System", "Marketing Assets"],
             cta: "Evolve",
@@ -173,7 +173,7 @@ const plans: {
     premium: [
         {
             name: "APEX",
-            price: "$599+",
+            price: "₹24,999+",
             description: "Industry-Leading Digital Soul",
             features: ["Bespoke Digital Architecture", "Survival Ready Support", "Strategic Market Hegemony", "Liquid Motion Graphics", "Neural AI Integration"],
             cta: "Dominate"
@@ -182,7 +182,7 @@ const plans: {
     store: [
         {
             name: "STORE ESSENTIAL",
-            price: "$149",
+            price: "₹4,999",
             description: "High-Converting Online Storefront",
             features: [
                 "Full Product Catalog & Categories",
@@ -195,7 +195,7 @@ const plans: {
         },
         {
             name: "COMMERCE PRO",
-            price: "$299",
+            price: "₹14,999",
             description: "Scale & Growth Marketplace Platform",
             features: [
                 "Unlimited Products & Complex Variant Matrix",
@@ -674,7 +674,7 @@ function InvestmentContent() {
 
                                         <div className="mb-20 relative z-10">
                                             <div className="text-5xl md:text-7xl font-display font-black text-foreground mb-4">
-                                                {formatPrice("$599+")}
+                                                {formatPrice("₹24,999+")}
                                             </div>
                                             <span className="text-xs font-bold uppercase tracking-[0.3em] text-primary/40">Architecture Level</span>
                                         </div>
@@ -719,7 +719,7 @@ function InvestmentContent() {
                 {/* Resource Downloads */}
                 <div className="mt-48 grid grid-cols-1 md:grid-cols-2 gap-12 relative z-10">
                     {[
-                        { title: t.Investment.brochure.title, icon: Download, label: t.Investment.brochure.description, btn: t.Investment.brochure.button, file: "mowglai-brochure.html", name: "Mowglai_Brochure.html" },
+                        { title: t.Investment.brochure.title, icon: Download, label: t.Investment.brochure.description, btn: t.Investment.brochure.button, file: "mowglai-brochure.html", name: "DukaanMitra Studio_Brochure.html" },
                         { title: t.Investment.customQuote.title, icon: FileText, label: t.Investment.customQuote.description, btn: t.Investment.customQuote.button, link: "/custom-request" }
                     ].map((item, i) => (
                         <motion.div

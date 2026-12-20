@@ -5,7 +5,7 @@ import PageLayout from "@/components/PageLayout";
 
 export const metadata: Metadata = {
     title: "Best Web Services in Lucknow | Top Web Development Agency DukaanMitra",
-    description: "Looking for the best web services in Lucknow? DukaanMitra builds ultra-fast business websites, e-commerce stores, GMB setups in 48h, and AI-optimized SEO starting at ₹5,000 INR / $55 USD.",
+    description: "Looking for the best web services in Lucknow? DukaanMitra builds ultra-fast business websites, e-commerce stores, GMB setups in 48h, and AI-optimized SEO starting at ₹1,499 INR (Starter Kits & Storefronts).",
     keywords: [
         "best web services in Lucknow",
         "web development agency Lucknow",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: "Best Web Services in Lucknow | DukaanMitra Digital Agency",
-        description: "Premier digital agency delivering modern websites and 48-hour GMB setups across Lucknow. High-performance websites starting at ₹5,000 INR ($55 USD).",
+        description: "Premier digital agency delivering modern websites and 48-hour GMB setups across Lucknow. High-performance websites starting at ₹1,499 INR.",
         url: "https://dukaanmitra.in/best-web-services-lucknow/",
         siteName: "DukaanMitra",
         images: [{
@@ -106,7 +106,7 @@ const jsonLdData = {
                     "name": "What is the starting price for a website in Lucknow with DukaanMitra?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Our essential business website package starts at just ₹5,000 INR ($55 USD), complete with responsive mobile design, fast loading speeds, contact form, and Google SEO integration."
+                        "text": "Our essential business website package starts at just ₹1,499 INR, complete with responsive mobile design, fast loading speeds, contact form, and Google SEO integration."
                     }
                 },
                 {
@@ -144,7 +144,7 @@ export default function BestWebServicesLucknow() {
                 </h1>
 
                 <p className="text-foreground/80 text-lg md:text-2xl font-light max-w-3xl leading-relaxed mb-10">
-                    Engineered for doctors, clinics, retail showrooms, real estate developers, and startups across Gomti Nagar, Hazratganj, and Aliganj. High-speed websites and complete Google Maps setup starting from <span className="text-primary font-bold">₹5,000 INR ($55 USD)</span>.
+                    Engineered for doctors, clinics, retail showrooms, real estate developers, and startups across Gomti Nagar, Hazratganj, and Aliganj. High-speed websites and complete Google Maps setup starting from <span className="text-primary font-bold">₹1,499 INR</span>.
                 </p>
 
                 {/* Primary CTAs */}
@@ -160,7 +160,7 @@ export default function BestWebServicesLucknow() {
                         href="/investment"
                         className="inline-flex items-center gap-2 px-8 py-4 border border-primary/30 text-foreground font-bold uppercase tracking-widest text-sm md:text-base rounded-full hover:bg-primary/10 transition-colors"
                     >
-                        Explore Pricing (From ₹5,000 / $55)
+                        Explore Pricing (From ₹1,499)
                     </Link>
                 </div>
 
@@ -172,7 +172,7 @@ export default function BestWebServicesLucknow() {
                         <p className="text-foreground/70 text-sm leading-relaxed mb-4">
                             High-speed, beautiful mobile-first websites designed to turn local visitors into paying customers.
                         </p>
-                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹5,000 / $55</span>
+                        <span className="text-xs font-bold text-primary uppercase tracking-wider">Starts at ₹1,499</span>
                     </div>
 
                     <div className="p-8 rounded-2xl bg-white/[0.02] border border-primary/20 backdrop-blur-md">
@@ -211,7 +211,7 @@ export default function BestWebServicesLucknow() {
                             </li>
                             <li className="flex items-start gap-3">
                                 <CheckCircle2 className="w-6 h-6 text-primary shrink-0 mt-0.5" />
-                                <span><strong>Affordable &amp; Honest:</strong> Starting at just ₹5,000 INR ($55 USD) with zero hidden annual charges and 100% full source ownership.</span>
+                                <span><strong>Affordable &amp; Honest:</strong> Starting at just ₹1,499 INR with zero hidden annual charges and 100% full source ownership.</span>
                             </li>
                         </ul>
                     </div>

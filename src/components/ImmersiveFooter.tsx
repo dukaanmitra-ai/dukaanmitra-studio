@@ -64,7 +64,7 @@ export default function ImmersiveFooter() {
 
         // Colors
         const isDark = resolvedTheme === "dark";
-        const pixelColor = isDark ? "rgba(230, 185, 61, 0.22)" : "rgba(71, 98, 42, 0.35)";
+        const pixelColor = isDark ? "rgba(37, 211, 102, 0.24)" : "rgba(21, 128, 61, 0.30)";
 
         // Generation vectors
         const cols = Math.ceil(W / BLOCK);
@@ -410,7 +410,7 @@ export default function ImmersiveFooter() {
                 {/* Trust & Social Proof Badge */}
                 <div className="mt-3 flex items-center justify-center gap-2 text-xs font-mono tracking-widest text-foreground/60 uppercase">
                     <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                    <span>Rated 4.9/5 on Trustpilot &amp; Google Reviews</span>
+                    <span>AEMY Intelligence Labs · UDYAM-UP-43-0216729 Verified</span>
                 </div>
 
                 {/* Divider Line */}
@@ -418,14 +418,14 @@ export default function ImmersiveFooter() {
 
                 {/* Metadata Row */}
                 <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-1 text-xs md:text-sm tracking-[0.2em] font-mono font-bold text-foreground/60 uppercase">
-                    <span>&copy; {new Date().getFullYear()} DUKAANMITRA</span>
+                    <span>&copy; {new Date().getFullYear()} DUKAANMITRA STUDIO</span>
                     <span>·</span>
                     <a href="https://dukaanmitra.in" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors duration-150">
                         DUKAANMITRA.IN
                     </a>
                     <span>·</span>
-                    <a href="mailto:tech@dukaanmitra.in" className="hover:text-primary transition-colors duration-150">
-                        TECH@DUKAANMITRA.IN
+                    <a href="mailto:hello@dukaanmitra.in" className="hover:text-primary transition-colors duration-150">
+                        HELLO@DUKAANMITRA.IN
                     </a>
                 </div>
 

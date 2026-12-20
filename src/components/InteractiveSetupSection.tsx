@@ -670,7 +670,7 @@ export default function InteractiveSetupSection() {
                 />
                 <div className="h-6 flex items-center justify-center mt-2 mb-4">
                     <span className="text-[10px] sm:text-xs md:text-sm font-display tracking-[0.2em] text-[#F5D061] font-black uppercase text-center select-none pointer-events-none whitespace-nowrap">
-                        TRANSPARENT PRICING FROM ₹5,000 INR ($55 USD)
+                        TRANSPARENT PRICING FROM ₹1,499 INR
                     </span>
                 </div>
             </div>

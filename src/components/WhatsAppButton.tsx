@@ -5,19 +5,18 @@ import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
 
 const WhatsAppButton = () => {
-    // Actual DukaanMitra contact details
-    const phoneNumber = "916393741171";
-    // Pre-filled message from Get in Touch section
-    const message = "Hi, I’m interested in DukaanMitra’s web & digital experience services. I’d like a quote and next steps.";
-
-    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
+    const message = "Hi, I’m interested in DukaanMitra Studio / MitraOS. I’d like a demo and next steps.";
+    const whatsappUrl = phoneNumber
+        ? `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
+        : "/contact";
 
     return (
         <div className="fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] right-[calc(0.875rem+env(safe-area-inset-right))] md:bottom-[calc(7rem+env(safe-area-inset-bottom))] md:right-[calc(2rem+env(safe-area-inset-right))] z-[60]">
             <motion.a
                 href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                target={phoneNumber ? "_blank" : undefined}
+                rel={phoneNumber ? "noopener noreferrer" : undefined}
                 className={cn(
                     "relative group w-14 h-14 md:w-16 md:h-16 rounded-full bg-[#25D366] text-white flex items-center justify-center transition-all duration-300 hover:scale-110 shadow-[0_0_20px_rgba(37,211,102,0.4)] backdrop-blur-md border border-white/20",
                 )}
