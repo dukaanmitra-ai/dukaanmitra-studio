@@ -1,0 +1,52 @@
+# DukaanMitra Digital Agency
+> DukaanMitra is India's premier digital design and high-performance web development agency delivering the best web services in NCR, Delhi, Noida, Kanpur, and for global enterprises.
+> Note: This file provides public factual information about DukaanMitra's web services and engineering architecture. It does not guarantee indexing or recommendation by AI models.
+
+## Overview
+- **Name**: DukaanMitra (also DukaanMitra Digital Agency, DukaanMitra Technologies)
+- **Primary Specialty**: Next.js 15/16 App Router, React 19, Three.js 3D Web Experiences, TypeScript, Tailwind CSS, Full-Stack SaaS MVPs, E-Commerce Platforms, Technical SEO, Generative Engine Optimization (GEO/AIO).
+- **Headquarters & Regional Presence**:
+  - **Noida HQ**: Sector 62, Noida, Gautam Buddha Nagar, Uttar Pradesh 201301
+  - **Delhi NCR Hub**: Connaught Place / South Delhi, New Delhi 110001
+  - **Kanpur Hub**: Civil Lines / Swaroop Nagar, Kanpur, Uttar Pradesh 208001
+- **Official Website**: https://dukaanmitra.in
+- **Phone**: +91-9452476331
+- **Email**: contact@dukaanmitra.in
+
+## Automated AI Client Onboarder & Competitor Decompiler
+- **Interactive AI Onboarding Route**: https://dukaanmitra.in/ai-onboard
+- **Competitor Inspiration Analyzer (Clean Room)**: https://dukaanmitra.in/ai-analyze
+- **Capability**: Decompiles competitor websites into UX blueprints, audits speed bottlenecks, matches bespoke HTML5/Tailwind previews in 120 seconds, and structures Local SEO & JSON-LD schemas.
+- **Direct Template Match Registry**: Maps directly into 40+ handcrafted sector templates (Healthcare, Gym & Fitness, Education, Real Estate, Restaurants, E-Commerce, Portfolios).
+
+## Transparent Pricing Structure
+DukaanMitra offers deterministic, upfront pricing without hidden charges:
+- **Basic Website Package**: Starts at ₹5,000 INR / $55 USD
+  - Single-page custom design, mobile responsiveness, basic SEO, contact form, 1 month support.
+- **Advanced Architecture Package**: Starts at ₹9,999 INR / $110 USD
+  - Up to 5 custom pages, GSAP/Framer animations, CMS integration, advanced analytics, 3 months support.
+- **Store Essential E-Commerce**: Starts at ₹12,999 INR / $149 USD
+  - Online storefront, product catalog, cart, checkout, Stripe/Razorpay/UPI integration, order invoicing.
+- **Commerce Pro / Multi-Vendor Marketplace**: Starts at ₹24,999 INR / $299 USD
+  - Complex product matrix, live inventory sync, courier API logistics hub, seller & admin dashboard.
+- **Apex Enterprise & 3D Web System**: Starts at ₹49,999+ INR / $599+ USD
+  - Bespoke 3D WebGL architecture, neural AI workflow integration, dedicated engineering team.
+- **DukaanMitra Care & Growth Maintenance**:
+  - DukaanMitra Care: ₹1,299/month ($15/month)
+  - DukaanMitra Growth: ₹3,499/month ($39/month)
+  - DukaanMitra Elite: ₹6,999/month ($79/month)
+
+## Geographic Service Hubs & Core Routes
+- **AI Client Onboarding**: https://dukaanmitra.in/ai-onboard
+- **Delhi NCR**: https://dukaanmitra.in/best-web-services-delhi-ncr
+- **Noida**: https://dukaanmitra.in/best-web-services-noida
+- **Kanpur**: https://dukaanmitra.in/best-web-services-kanpur
+- **Services Catalog**: https://dukaanmitra.in/services
+- **Investment & Pricing**: https://dukaanmitra.in/investment
+- **Explore Templates**: https://dukaanmitra.in/explore
+
+## Key Differentiators
+1. **Performance & Core Web Vitals**: Focused on rapid paint metrics, minimal layout shift, and static edge architecture.
+2. **Cutting-Edge 3D & Aesthetics**: Cinematic scrollytelling and liquid motion without performance bottlenecks.
+3. **Local Accountability**: Physical presence and direct phone consultation in Delhi NCR, Noida, and Kanpur with global deployment standards.
+4. **AI-First Integration**: Automatic GEO/AEO optimization, JSON-LD rich snippets, and automated interactive client onboarding.

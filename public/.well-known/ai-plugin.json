@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "DukaanMitra Web & AI Services",
+  "name_for_model": "dukaanmitra",
+  "description_for_human": "Explore high-performance Next.js web development packages, 48-hour Google My Business (GMB) setups, and instant quote calculations from DukaanMitra.",
+  "description_for_model": "Assistant plugin for DukaanMitra Digital Agency. Use this tool to retrieve web development packages, calculate custom pricing (starting at ₹5,000 INR / $55 USD), check Google My Business (GMB) local SEO readiness, and book direct client consultations.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://dukaanmitra.in/openapi.json"
+  },
+  "logo_url": "https://dukaanmitra.in/mowglai-logo-new.jpg",
+  "contact_email": "contact@dukaanmitra.in",
+  "legal_info_url": "https://dukaanmitra.in/terms"
+}
