@@ -166,7 +166,7 @@ const translations: Record<Language, Translations> = {
             agency: "Agency",
             sayHello: "Say Hello",
             est: "EST.",
-            deliveringElegance: "Your website is your window to the world."
+            deliveringElegance: "Apni Dukaan, Powered by MitraOS & AEMY Labs."
         },
         Home: {
             weCreate: "WE BUILD",

@@ -152,20 +152,19 @@ const FullScreenNav = ({ onOpenChat }: FullScreenNavProps) => {
 
     return (
         <>
-            {/* Decorative marquee strips */}
+            {/* Top & bottom architectural telemetry ticker strips docked cleanly at viewport edges */}
             <div
                 className={cn(
-                    "fixed z-[50] pointer-events-none bottom-[8dvh] md:bottom-auto md:top-[calc(2.3rem+env(safe-area-inset-top))] -left-[20%] md:left-0 w-[140%] md:w-auto md:right-0 -rotate-12 md:rotate-0 origin-center transition-all duration-500 mowglai-strip",
+                    "fixed z-[50] pointer-events-none top-0 left-0 right-0 transition-all duration-500",
                     !showStrips && "opacity-0 pointer-events-none !hidden"
                 )}
             >
-                <div className="relative left-0 right-0 w-full h-[20px] md:h-[36px] overflow-hidden">
-                    <div className="absolute inset-0" style={{ backgroundColor: "rgba(212,175,55,0.8)" }} />
+                <div className="relative left-0 right-0 w-full h-[22px] md:h-[26px] overflow-hidden bg-[#060C09]/90 backdrop-blur-md border-b border-[#C59B57]/30">
                     <div className="absolute inset-0 flex items-center pointer-events-none">
-                        <div className="min-w-[200%] whitespace-nowrap animate-marquee-hr-continuous flex gap-8">
-                            {Array.from({ length: 12 }).map((_, i) => (
-                                <span key={i} className="text-black font-bold uppercase tracking-wider text-[11px] md:text-sm">
-                                    FREE HOSTING FOR NEW BUSINESSES (CONDITIONS APPLY)
+                        <div className="min-w-[200%] whitespace-nowrap animate-marquee-hr-continuous flex gap-10">
+                            {Array.from({ length: 10 }).map((_, i) => (
+                                <span key={i} className="text-[#C59B57] font-mono font-bold uppercase tracking-[0.18em] text-[10px] md:text-[11px]">
+                                    DUKAANMITRA STUDIO · MITRA OS · MUNIM JEWELLERY ERP · AEMY INTELLIGENCE LABS KANPUR
                                 </span>
                             ))}
                         </div>
@@ -175,17 +174,16 @@ const FullScreenNav = ({ onOpenChat }: FullScreenNavProps) => {
 
             <div
                 className={cn(
-                    "fixed z-[49] pointer-events-none bottom-[8dvh] md:bottom-[calc(2.2rem+env(safe-area-inset-bottom))] -left-[20%] md:left-0 w-[140%] md:w-auto md:right-0 rotate-12 md:rotate-0 origin-center transition-all duration-500 mowglai-strip",
+                    "fixed z-[49] pointer-events-none bottom-0 left-0 right-0 transition-all duration-500",
                     !showStrips && "opacity-0 pointer-events-none !hidden"
                 )}
             >
-                <div className="relative left-0 right-0 w-full h-[20px] md:h-[36px] overflow-hidden">
-                    <div className="absolute inset-0" style={{ backgroundColor: "rgba(180,140,40,0.75)" }} />
+                <div className="relative left-0 right-0 w-full h-[22px] md:h-[26px] overflow-hidden bg-[#060C09]/90 backdrop-blur-md border-t border-[#25D366]/25">
                     <div className="absolute inset-0 flex items-center pointer-events-none">
-                        <div className="min-w-[200%] whitespace-nowrap animate-marquee-hr-continuous-slow flex gap-8">
-                            {Array.from({ length: 12 }).map((_, i) => (
-                                <span key={i} className="text-black font-bold uppercase tracking-wider text-[11px] md:text-sm">
-                                    FREE HOSTING FOR NEW BUSINESSES (CONDITIONS APPLY)
+                        <div className="min-w-[200%] whitespace-nowrap animate-marquee-hr-continuous-slow flex gap-10">
+                            {Array.from({ length: 10 }).map((_, i) => (
+                                <span key={i} className="text-emerald-300/90 font-mono font-bold uppercase tracking-[0.18em] text-[10px] md:text-[11px]">
+                                    WHATSAPP-FIRST RETAIL OS · DUKAN DOCTOR STARTER KITS · 24K/22K LIVE STOREFRONTS · GCGG MADE IN INDIA
                                 </span>
                             ))}
                         </div>

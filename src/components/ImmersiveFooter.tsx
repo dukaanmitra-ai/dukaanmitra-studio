@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
 import { Instagram, Linkedin } from "lucide-react";
-import MowglaiLogo from "@/components/MowglaiLogo";
 import XLogo from "@/components/icons/XLogo";
 
 const navLinks = [
@@ -18,15 +17,10 @@ const navLinks = [
 ];
 
 const socialLinks = [
-    { icon: Instagram, href: "https://1nsharma-labs.github.io/1nsharma-labs/",              label: "Instagram" },
-    { icon: XLogo,     href: "https://github.com/1nsharma-labs",                          label: "X" },
+    { icon: Instagram, href: "https://1nsharma-labs.github.io/1nsharma-labs/",              label: "AEMY Org Portal" },
+    { icon: XLogo,     href: "https://github.com/1nsharma-labs",                          label: "GitHub 1nsharma-labs" },
     { icon: Linkedin,  href: "https://in.linkedin.com/in/amitsharmaakaaemydukaanmitra", label: "LinkedIn" },
 ];
-
-function pseudo(seed: number): number {
-    const x = Math.sin(seed * 127.1 + 311.7) * 43758.5453;
-    return x - Math.floor(x);
-}
 
 export default function ImmersiveFooter() {
     const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -47,265 +41,149 @@ export default function ImmersiveFooter() {
         const ctx = canvas.getContext("2d");
         if (!ctx) return;
 
-        const BLOCK = 4;
         let W = 0;
         let H = 0;
+        let dpr = 1;
+        let frameId = 0;
+        let t = 0;
+
+        const pointer = { x: 0.5, y: 0.45, active: false };
+        const hubs = [
+            { label: "KANPUR HQ", rx: 0.5, ry: 0.36, primary: true },
+            { label: "MITRA OS", rx: 0.24, ry: 0.28 },
+            { label: "MUNIM ERP", rx: 0.74, ry: 0.29 },
+            { label: "DUKAN DOCTOR", rx: 0.16, ry: 0.48 },
+            { label: "ROYAL D2C", rx: 0.82, ry: 0.49 },
+            { label: "SLASHGRAPH", rx: 0.38, ry: 0.22 },
+            { label: "OMNIMCP", rx: 0.62, ry: 0.22 },
+            { label: "TAPSOLAR", rx: 0.32, ry: 0.52 },
+            { label: "PETSJANU", rx: 0.68, ry: 0.53 },
+        ];
 
         const resize = () => {
+            dpr = Math.min(window.devicePixelRatio || 1, 2);
             W = container.offsetWidth || window.innerWidth;
-            H = container.offsetHeight || 700;
-            canvas.width = W;
-            canvas.height = H;
+            H = container.offsetHeight || 680;
+            canvas.width = W * dpr;
+            canvas.height = H * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         };
         resize();
 
-        let tick = 0;
-        let frameId: number;
+        const onMove = (e: PointerEvent) => {
+            const rect = container.getBoundingClientRect();
+            pointer.x = (e.clientX - rect.left) / (rect.width || 1);
+            pointer.y = (e.clientY - rect.top) / (rect.height || 1);
+            pointer.active = true;
+        };
+        const onLeave = () => { pointer.active = false; };
+        container.addEventListener("pointermove", onMove, { passive: true });
+        container.addEventListener("pointerleave", onLeave);
 
-        // Colors
-        const isDark = resolvedTheme === "dark";
-        const pixelColor = isDark ? "rgba(197, 155, 87, 0.22)" : "rgba(197, 155, 87, 0.28)";
-
-        // Generation vectors
-        const cols = Math.ceil(W / BLOCK);
-        const rows = Math.ceil(H / BLOCK);
-
-        // Precompute Mountains and Stars for a large grid to handle resize safely
-        const maxCols = 2000;
-        const maxRows = 500;
-
-        const farMtn: number[] = [];
-        const midMtn: number[] = [];
-        const nearHill: number[] = [];
-
-        // Far peaks
-        let farY = Math.round(rows * 0.40);
-        for (let c = 0; c < maxCols; c++) {
-            farY += Math.sin(c * 0.05) * 0.5 + (pseudo(c * 2.3) - 0.5) * 0.4;
-            farMtn.push(Math.round(farY));
-        }
-
-        // Mid peaks
-        let midY = Math.round(rows * 0.52);
-        for (let c = 0; c < maxCols; c++) {
-            midY += Math.sin(c * 0.08 + 2.0) * 0.6 + (pseudo(c * 4.7) - 0.5) * 0.6;
-            midMtn.push(Math.round(midY));
-        }
-
-        // Near hills
-        let nearY = Math.round(rows * 0.65);
-        for (let c = 0; c < maxCols; c++) {
-            nearY += Math.cos(c * 0.06 + 4.0) * 0.4 + (pseudo(c * 1.9) - 0.5) * 0.2;
-            nearHill.push(Math.round(nearY));
-        }
-
-        // Sky Stars
-        const starCount = 60;
-        const starPositions: { c: number; r: number }[] = [];
-        for (let i = 0; i < starCount; i++) {
-            starPositions.push({
-                c: Math.floor(pseudo(i * 3.7) * maxCols),
-                r: Math.floor(pseudo(i * 7.1) * Math.floor(maxRows * 0.55)),
-            });
-        }
-
-        const drawScene = () => {
-            tick++;
+        const drawArchitecturalHorizon = () => {
+            t += 0.012;
             ctx.clearRect(0, 0, W, H);
 
-            const cols = Math.ceil(W / BLOCK);
-            const rows = Math.ceil(H / BLOCK);
+            const isDark = resolvedTheme !== "light";
+            const horizonY = H * 0.56;
+            const vanishX = W * 0.5 + (pointer.active ? (pointer.x - 0.5) * 70 : Math.sin(t * 0.4) * 24);
 
-            // ── Twinkling Stars (Dark Mode Only) ──────────────────────────────
-            if (isDark) {
-                ctx.fillStyle = pixelColor;
-                starPositions.forEach((star) => {
-                    if (star.c < cols && star.r < rows) {
-                        const starTick = tick + star.c * 7 + star.r * 13;
-                        if (Math.sin(starTick * 0.05) > 0.3) {
-                            ctx.fillRect(star.c * BLOCK, star.r * BLOCK, BLOCK, BLOCK);
-                        }
-                    }
-                });
+            // Soft Horizon Radial Glow
+            const glow = ctx.createRadialGradient(vanishX, horizonY, 10, vanishX, horizonY, W * 0.55);
+            glow.addColorStop(0, isDark ? "rgba(37, 211, 102, 0.14)" : "rgba(37, 211, 102, 0.12)");
+            glow.addColorStop(0.45, isDark ? "rgba(197, 155, 87, 0.08)" : "rgba(197, 155, 87, 0.09)");
+            glow.addColorStop(1, "rgba(0, 0, 0, 0)");
+            ctx.fillStyle = glow;
+            ctx.fillRect(0, 0, W, H);
+
+            // Architectural Horizon Baseline
+            ctx.strokeStyle = isDark ? "rgba(197, 155, 87, 0.28)" : "rgba(155, 118, 56, 0.25)";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(0, horizonY);
+            ctx.lineTo(W, horizonY);
+            ctx.stroke();
+
+            // Perspective Ground Rays converging to vanish point
+            const rays = 18;
+            for (let i = -rays; i <= rays; i++) {
+                const spread = i / rays;
+                const bottomX = vanishX + spread * W * 1.45;
+                ctx.strokeStyle = isDark ? "rgba(197, 155, 87, 0.12)" : "rgba(155, 118, 56, 0.14)";
+                ctx.beginPath();
+                ctx.moveTo(vanishX, horizonY);
+                ctx.lineTo(bottomX, H);
+                ctx.stroke();
             }
 
-            // ── Sliced Sun/Moon (Upper Right Side) ───────────────────────────
-            const sunC = Math.round(cols * 0.82);
-            const sunR = Math.round(rows * 0.32);
-            const sunRad = 11;
-
-            ctx.fillStyle = pixelColor;
-            for (let r = sunR - sunRad; r <= sunR + sunRad; r++) {
-                for (let c = sunC - sunRad; c <= sunC + sunRad; c++) {
-                    if (c >= 0 && c < cols && r >= 0 && r < rows) {
-                        const dc = c - sunC;
-                        const dr = r - sunR;
-                        const dist = Math.sqrt(dc * dc + dr * dr);
-                        if (dist <= sunRad) {
-                            // Slice the lower half of the sun
-                            if (r > sunR) {
-                                if ((r - sunR) % 2 === 0) {
-                                    ctx.fillRect(c * BLOCK, r * BLOCK, BLOCK, BLOCK);
-                                }
-                            } else {
-                                ctx.fillRect(c * BLOCK, r * BLOCK, BLOCK, BLOCK);
-                            }
-                        }
-                    }
-                }
+            // Moving Perspective Depth Rings (scrolling smoothly toward viewer)
+            const stripes = 11;
+            for (let s = 0; s < stripes; s++) {
+                const progress = ((s / stripes) + (t * 0.08) % (1 / stripes));
+                const easeP = progress * progress;
+                const y = horizonY + easeP * (H - horizonY);
+                ctx.strokeStyle = isDark
+                    ? `rgba(37, 211, 102, ${(0.05 + easeP * 0.14).toFixed(3)})`
+                    : `rgba(22, 163, 74, ${(0.06 + easeP * 0.14).toFixed(3)})`;
+                ctx.beginPath();
+                ctx.moveTo(0, y);
+                ctx.lineTo(W, y);
+                ctx.stroke();
             }
 
-            // ── Animated Pixel Clouds ─────────────────────────────────────────
-            const drawCloud = (cx: number, cy: number, offsets: { dx: number; dy: number }[]) => {
-                ctx.fillStyle = pixelColor;
-                offsets.forEach((offset) => {
-                    const px = cx + offset.dx;
-                    const py = cy + offset.dy;
-                    if (px >= 0 && px < cols && py >= 0 && py < rows) {
-                        ctx.fillRect(px * BLOCK, py * BLOCK, BLOCK, BLOCK);
-                    }
-                });
-            };
+            // Upper Architectural Signal Constellation
+            const coords = hubs.map((h, i) => ({
+                ...h,
+                x: h.rx * W + Math.sin(t + i * 1.1) * 10,
+                y: h.ry * H + Math.cos(t * 0.8 + i * 0.9) * 8,
+            }));
 
-            // Cloud 1: Slow, large
-            const cloud1X = Math.floor((tick * 0.04) % (cols + 50)) - 25;
-            const cloud1Y = Math.floor(rows * 0.28);
-            const cloud1Offsets = [
-                // row -5
-                { dx: 4, dy: -5 }, { dx: 5, dy: -5 }, { dx: 6, dy: -5 }, { dx: 7, dy: -5 }, { dx: 8, dy: -5 }, { dx: 9, dy: -5 }, { dx: 10, dy: -5 },
-                // row -4
-                { dx: 3, dy: -4 }, { dx: 4, dy: -4 }, { dx: 5, dy: -4 }, { dx: 6, dy: -4 }, { dx: 7, dy: -4 }, { dx: 8, dy: -4 }, { dx: 9, dy: -4 }, { dx: 10, dy: -4 }, { dx: 11, dy: -4 }, { dx: 12, dy: -4 },
-                // row -3
-                { dx: 2, dy: -3 }, { dx: 3, dy: -3 }, { dx: 4, dy: -3 }, { dx: 5, dy: -3 }, { dx: 6, dy: -3 }, { dx: 7, dy: -3 }, { dx: 8, dy: -3 }, { dx: 9, dy: -3 }, { dx: 10, dy: -3 }, { dx: 11, dy: -3 }, { dx: 12, dy: -3 }, { dx: 13, dy: -3 }, { dx: 14, dy: -3 },
-                // row -2
-                { dx: 1, dy: -2 }, { dx: 2, dy: -2 }, { dx: 3, dy: -2 }, { dx: 4, dy: -2 }, { dx: 5, dy: -2 }, { dx: 6, dy: -2 }, { dx: 7, dy: -2 }, { dx: 8, dy: -2 }, { dx: 9, dy: -2 }, { dx: 10, dy: -2 }, { dx: 11, dy: -2 }, { dx: 12, dy: -2 }, { dx: 13, dy: -2 }, { dx: 14, dy: -2 }, { dx: 15, dy: -2 },
-                // row -1
-                { dx: 0, dy: -1 }, { dx: 1, dy: -1 }, { dx: 2, dy: -1 }, { dx: 3, dy: -1 }, { dx: 4, dy: -1 }, { dx: 5, dy: -1 }, { dx: 6, dy: -1 }, { dx: 7, dy: -1 }, { dx: 8, dy: -1 }, { dx: 9, dy: -1 }, { dx: 10, dy: -1 }, { dx: 11, dy: -1 }, { dx: 12, dy: -1 }, { dx: 13, dy: -1 }, { dx: 14, dy: -1 }, { dx: 15, dy: -1 }, { dx: 16, dy: -1 },
-                // row 0
-                { dx: -3, dy: 0 }, { dx: -2, dy: 0 }, { dx: -1, dy: 0 }, { dx: 0, dy: 0 }, { dx: 1, dy: 0 }, { dx: 2, dy: 0 }, { dx: 3, dy: 0 }, { dx: 4, dy: 0 }, { dx: 5, dy: 0 }, { dx: 6, dy: 0 }, { dx: 7, dy: 0 }, { dx: 8, dy: 0 }, { dx: 9, dy: 0 }, { dx: 10, dy: 0 }, { dx: 11, dy: 0 }, { dx: 12, dy: 0 }, { dx: 13, dy: 0 }, { dx: 14, dy: 0 }, { dx: 15, dy: 0 }, { dx: 16, dy: 0 }, { dx: 17, dy: 0 }
-            ];
-            drawCloud(cloud1X, cloud1Y, cloud1Offsets);
+            // Connect every hub to HQ + nearest neighbors
+            const hq = coords[0];
+            for (let i = 1; i < coords.length; i++) {
+                const c = coords[i];
+                const pulse = 0.25 + 0.2 * Math.sin(t * 2 + i);
+                ctx.strokeStyle = isDark
+                    ? `rgba(37, 211, 102, ${pulse.toFixed(3)})`
+                    : `rgba(15, 118, 110, ${pulse.toFixed(3)})`;
+                ctx.lineWidth = 1.15;
+                ctx.beginPath();
+                ctx.moveTo(hq.x, hq.y);
+                ctx.quadraticCurveTo((hq.x + c.x) * 0.5, Math.min(hq.y, c.y) - 34, c.x, c.y);
+                ctx.stroke();
 
-            // Cloud 2: Medium, higher up
-            const cloud2X = Math.floor(((tick * 0.025) + cols * 0.45) % (cols + 40)) - 20;
-            const cloud2Y = Math.floor(rows * 0.15);
-            const cloud2Offsets = [
-                // row -4
-                { dx: 3, dy: -4 }, { dx: 4, dy: -4 }, { dx: 5, dy: -4 }, { dx: 6, dy: -4 }, { dx: 7, dy: -4 }, { dx: 8, dy: -4 }, { dx: 9, dy: -4 },
-                // row -3
-                { dx: 2, dy: -3 }, { dx: 3, dy: -3 }, { dx: 4, dy: -3 }, { dx: 5, dy: -3 }, { dx: 6, dy: -3 }, { dx: 7, dy: -3 }, { dx: 8, dy: -3 }, { dx: 9, dy: -3 }, { dx: 10, dy: -3 }, { dx: 11, dy: -3 },
-                // row -2
-                { dx: 1, dy: -2 }, { dx: 2, dy: -2 }, { dx: 3, dy: -2 }, { dx: 4, dy: -2 }, { dx: 5, dy: -2 }, { dx: 6, dy: -2 }, { dx: 7, dy: -2 }, { dx: 8, dy: -2 }, { dx: 9, dy: -2 }, { dx: 10, dy: -2 }, { dx: 11, dy: -2 }, { dx: 12, dy: -2 },
-                // row -1
-                { dx: 0, dy: -1 }, { dx: 1, dy: -1 }, { dx: 2, dy: -1 }, { dx: 3, dy: -1 }, { dx: 4, dy: -1 }, { dx: 5, dy: -1 }, { dx: 6, dy: -1 }, { dx: 7, dy: -1 }, { dx: 8, dy: -1 }, { dx: 9, dy: -1 }, { dx: 10, dy: -1 }, { dx: 11, dy: -1 }, { dx: 12, dy: -1 }, { dx: 13, dy: -1 },
-                // row 0
-                { dx: -1, dy: 0 }, { dx: 0, dy: 0 }, { dx: 1, dy: 0 }, { dx: 2, dy: 0 }, { dx: 3, dy: 0 }, { dx: 4, dy: 0 }, { dx: 5, dy: 0 }, { dx: 6, dy: 0 }, { dx: 7, dy: 0 }, { dx: 8, dy: 0 }, { dx: 9, dy: 0 }, { dx: 10, dy: 0 }, { dx: 11, dy: 0 }, { dx: 12, dy: 0 }, { dx: 13, dy: 0 }, { dx: 14, dy: 0 }
-            ];
-            drawCloud(cloud2X, cloud2Y, cloud2Offsets);
-
-            // Cloud 3: Small, slightly faster, lower
-            const cloud3X = Math.floor(((tick * 0.06) + cols * 0.75) % (cols + 30)) - 15;
-            const cloud3Y = Math.floor(rows * 0.38);
-            const cloud3Offsets = [
-                // row -3
-                { dx: 2, dy: -3 }, { dx: 3, dy: -3 }, { dx: 4, dy: -3 }, { dx: 5, dy: -3 }, { dx: 6, dy: -3 },
-                // row -2
-                { dx: 1, dy: -2 }, { dx: 2, dy: -2 }, { dx: 3, dy: -2 }, { dx: 4, dy: -2 }, { dx: 5, dy: -2 }, { dx: 6, dy: -2 }, { dx: 7, dy: -2 }, { dx: 8, dy: -2 },
-                // row -1
-                { dx: 0, dy: -1 }, { dx: 1, dy: -1 }, { dx: 2, dy: -1 }, { dx: 3, dy: -1 }, { dx: 4, dy: -1 }, { dx: 5, dy: -1 }, { dx: 6, dy: -1 }, { dx: 7, dy: -1 }, { dx: 8, dy: -1 }, { dx: 9, dy: -1 },
-                // row 0
-                { dx: -1, dy: 0 }, { dx: 0, dy: 0 }, { dx: 1, dy: 0 }, { dx: 2, dy: 0 }, { dx: 3, dy: 0 }, { dx: 4, dy: 0 }, { dx: 5, dy: 0 }, { dx: 6, dy: 0 }, { dx: 7, dy: 0 }, { dx: 8, dy: 0 }, { dx: 9, dy: 0 }, { dx: 10, dy: 0 }
-            ];
-            drawCloud(cloud3X, cloud3Y, cloud3Offsets);
-
-            // ── Animated V-Birds ─────────────────────────────────────────────
-            const bird1X = Math.floor((tick * 0.22) % (cols + 20)) - 10;
-            const bird1Y = Math.floor(rows * 0.23 + Math.sin(tick * 0.05) * 2);
-
-            const bird2X = Math.floor(((tick * 0.18) + cols * 0.35) % (cols + 20)) - 10;
-            const bird2Y = Math.floor(rows * 0.16 + Math.cos(tick * 0.04) * 1.5);
-
-            const drawBird = (bx: number, by: number) => {
-                if (bx < 0 || bx >= cols || by < 0 || by >= rows) return;
-                const wingUp = Math.floor(tick * 0.12) % 2 === 0;
-                ctx.fillStyle = pixelColor;
-                ctx.fillRect(bx * BLOCK, by * BLOCK, BLOCK, BLOCK);
-                if (wingUp) {
-                    ctx.fillRect((bx - 1) * BLOCK, (by - 1) * BLOCK, BLOCK, BLOCK);
-                    ctx.fillRect((bx + 1) * BLOCK, (by - 1) * BLOCK, BLOCK, BLOCK);
-                } else {
-                    ctx.fillRect((bx - 1) * BLOCK, (by + 1) * BLOCK, BLOCK, BLOCK);
-                    ctx.fillRect((bx + 1) * BLOCK, (by + 1) * BLOCK, BLOCK, BLOCK);
-                }
-            };
-
-            drawBird(bird1X, bird1Y);
-            drawBird(bird2X, bird2Y);
-
-            // ── Far Mountains (50% Dither) ───────────────────────────────────
-            const skyR = Math.round(rows * 0.55);
-            for (let c = 0; c < cols && c < farMtn.length; c++) {
-                const top = farMtn[c];
-                for (let r = top; r < skyR; r++) {
-                    if ((c + r) % 2 === 0) {
-                        ctx.fillStyle = pixelColor;
-                        ctx.fillRect(c * BLOCK, r * BLOCK, BLOCK, BLOCK);
-                    }
-                }
+                // Traveling signal dot along arc
+                const pT = ((t * 0.35 + i * 0.17) % 1);
+                const cx = (1 - pT) * (1 - pT) * hq.x + 2 * (1 - pT) * pT * ((hq.x + c.x) * 0.5) + pT * pT * c.x;
+                const cy = (1 - pT) * (1 - pT) * hq.y + 2 * (1 - pT) * pT * (Math.min(hq.y, c.y) - 34) + pT * pT * c.y;
+                ctx.fillStyle = "#C59B57";
+                ctx.beginPath();
+                ctx.arc(cx, cy, 2.2, 0, Math.PI * 2);
+                ctx.fill();
             }
 
-            // ── Mid Mountains (75% Dither & Outline) ─────────────────────────
-            const midBase = Math.round(rows * 0.65);
-            for (let c = 0; c < cols && c < midMtn.length; c++) {
-                const top = midMtn[c];
-                ctx.fillStyle = pixelColor;
-                ctx.fillRect(c * BLOCK, top * BLOCK, BLOCK, BLOCK); // top outline
-                for (let r = top + 1; r < midBase; r++) {
-                    if ((c + r) % 2 === 0 || c % 2 === 0) {
-                        ctx.fillRect(c * BLOCK, r * BLOCK, BLOCK, BLOCK);
-                    }
-                }
-            }
+            // Render hub nodes + subtle telemetry labels
+            ctx.font = "600 10px ui-monospace, monospace";
+            ctx.textAlign = "center";
+            coords.forEach((c) => {
+                ctx.fillStyle = c.primary ? "#C59B57" : "#25D366";
+                ctx.beginPath();
+                ctx.arc(c.x, c.y, c.primary ? 4.5 : 3, 0, Math.PI * 2);
+                ctx.fill();
 
-            // ── Near Hills (Solid Silhouettes) ───────────────────────────────
-            const nearBase = Math.round(rows * 0.75);
-            for (let c = 0; c < cols && c < nearHill.length; c++) {
-                const top = nearHill[c];
-                ctx.fillStyle = pixelColor;
-                for (let r = top; r <= rows; r++) {
-                    ctx.fillRect(c * BLOCK, r * BLOCK, BLOCK, BLOCK);
-                }
-            }
+                ctx.fillStyle = isDark ? "rgba(250, 250, 250, 0.5)" : "rgba(15, 23, 42, 0.65)";
+                ctx.fillText(c.label, c.x, c.y - 10);
+            });
 
-            // ── Pine Forest (Solid Silhouettes Overlapping Hills) ────────────
-            for (let c = 3; c < cols - 3; c += 5) {
-                const top = nearHill[c];
-                const treeH = 5 + (c % 3) * 2;
-                for (let th = 0; th < treeH; th++) {
-                    const w = Math.floor((treeH - th) * 0.5);
-                    for (let dw = -w; dw <= w; dw++) {
-                        const tc = c + dw;
-                        const tr = top - treeH + th;
-                        if (tc >= 0 && tc < cols && tr >= 0 && tr < rows) {
-                            ctx.fillStyle = pixelColor;
-                            ctx.fillRect(tc * BLOCK, tr * BLOCK, BLOCK, BLOCK);
-                        }
-                    }
-                }
-            }
-
-            frameId = requestAnimationFrame(drawScene);
+            frameId = requestAnimationFrame(drawArchitecturalHorizon);
         };
 
-        drawScene();
-
-        const handleResize = () => {
-            resize();
-        };
-
-        window.addEventListener("resize", handleResize);
+        drawArchitecturalHorizon();
+        window.addEventListener("resize", resize);
         return () => {
-            window.removeEventListener("resize", handleResize);
+            window.removeEventListener("resize", resize);
+            container.removeEventListener("pointermove", onMove);
+            container.removeEventListener("pointerleave", onLeave);
             cancelAnimationFrame(frameId);
         };
     }, [mounted, resolvedTheme]);
@@ -314,37 +192,31 @@ export default function ImmersiveFooter() {
         <footer
             ref={containerRef}
             id="footer"
-            className="relative w-full h-screen min-h-[700px] overflow-hidden bg-transparent select-none flex flex-col justify-between text-foreground/80"
+            className="relative w-full h-screen min-h-[680px] overflow-hidden bg-transparent select-none flex flex-col justify-between text-foreground/85"
         >
-            {/* Pixel Art Canvas */}
+            {/* Modern Mercantile Architectural Horizon & Signal Mesh Canvas */}
             <canvas
                 ref={canvasRef}
                 className="absolute inset-0 w-full h-full pointer-events-none z-0"
                 aria-hidden="true"
             />
 
-            {/* CRT Scanline Overlay */}
-            <div
-                className="absolute inset-0 pointer-events-none z-[1]"
-                style={{
-                    backgroundImage:
-                        "repeating-linear-gradient(0deg, rgba(0,0,0,0.02) 0px, rgba(0,0,0,0.02) 1px, transparent 1px, transparent 3px)",
-                    backgroundSize: "100% 3px",
-                }}
-                aria-hidden="true"
-            />
-
-            {/* Upper Side: Logo, Name & Socials */}
+            {/* Upper Header Row */}
             <div className="relative z-10 w-full max-w-6xl mx-auto px-6 pt-12 md:pt-16 flex items-center justify-between">
-                {/* Logo & Brand */}
                 <Link href="/" className="flex items-center gap-3 group">
-                    <div className="w-7 h-7 rounded-full border border-foreground/10 bg-background/5 backdrop-blur-sm flex items-center justify-center overflow-hidden group-hover:border-primary/40 transition-colors duration-150">
-                        <MowglaiLogo size="full" className="border-none bg-transparent scale-90" />
+                    <span className="w-8 h-8 rounded-lg border border-[#C59B57]/40 bg-[#0A0F0D]/90 flex items-center justify-center font-mono text-xs font-bold text-[#C59B57] group-hover:border-[#25D366] group-hover:text-[#25D366] transition-colors">
+                        DM
+                    </span>
+                    <div className="flex flex-col leading-tight">
+                        <span className="font-mono text-xs md:text-sm tracking-[0.22em] text-foreground/90 font-bold uppercase">
+                            DUKAANMITRA STUDIO
+                        </span>
+                        <span className="font-mono text-[10px] tracking-[0.14em] text-[#C59B57] uppercase">
+                            AEMY INTELLIGENCE LABS · KANPUR
+                        </span>
                     </div>
-                    <span className="font-mono text-xs md:text-sm tracking-widest text-foreground/45 uppercase">DUKAANMITRA</span>
                 </Link>
 
-                {/* Socials */}
                 <div className="flex items-center gap-4">
                     {socialLinks.map((s, idx) => (
                         <a
@@ -353,18 +225,17 @@ export default function ImmersiveFooter() {
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label={s.label}
-                            className="text-foreground/35 hover:text-primary transition-colors duration-150"
+                            className="p-2 rounded-full border border-foreground/10 bg-background/10 text-foreground/60 hover:text-primary hover:border-primary/40 transition-colors duration-150"
                         >
-                            <s.icon size={16} />
+                            <s.icon size={15} />
                         </a>
                     ))}
                 </div>
             </div>
 
-            {/* Lower Side: Options & Metadata */}
-            <div className="relative z-10 w-full max-w-6xl mx-auto px-6 mt-auto pb-[calc(3rem+env(safe-area-inset-bottom))] md:pb-16 flex flex-col items-center text-center">
-                {/* Navigation Links Row */}
-                <div className="flex flex-wrap justify-center items-center gap-x-8 gap-y-3 text-sm md:text-base tracking-[0.2em] font-mono font-bold text-foreground uppercase">
+            {/* Lower Navigation & Entity Verification */}
+            <div className="relative z-10 w-full max-w-6xl mx-auto px-6 mt-auto pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-16 flex flex-col items-center text-center">
+                <div className="flex flex-wrap justify-center items-center gap-x-7 gap-y-3 text-xs md:text-sm tracking-[0.2em] font-mono font-bold text-foreground uppercase">
                     {navLinks.map((link, idx) => (
                         <Link key={idx} href={link.href} className="hover:text-primary transition-colors duration-150">
                             {link.label}
@@ -372,52 +243,33 @@ export default function ImmersiveFooter() {
                     ))}
                 </div>
 
-                {/* Regional & Global Service Hubs */}
-                <div className="mt-3 flex flex-wrap justify-center items-center gap-x-3 gap-y-1.5 text-xs tracking-wider font-mono text-foreground/50 uppercase max-w-4xl mx-auto px-4">
-                    <span className="text-foreground/30">Locations:</span>
-                    <Link href="/best-web-services-bangalore" className="hover:text-primary transition-colors duration-150 underline-offset-4 hover:underline">
-                        Bangalore
-                    </Link>
+                <div className="mt-4 flex flex-wrap justify-center items-center gap-x-3 gap-y-1.5 text-[11px] tracking-wider font-mono text-foreground/55 uppercase max-w-4xl mx-auto px-4">
+                    <span className="text-[#C59B57]">Deploy Hubs:</span>
+                    <Link href="/best-web-services-kanpur" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Kanpur</Link>
                     <span>·</span>
-                    <Link href="/best-web-services-chennai" className="hover:text-primary transition-colors duration-150 underline-offset-4 hover:underline">
-                        Chennai
-                    </Link>
+                    <Link href="/best-web-services-lucknow" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Lucknow</Link>
                     <span>·</span>
-                    <Link href="/best-web-services-delhi-ncr" className="hover:text-primary transition-colors duration-150 underline-offset-4 hover:underline">
-                        Delhi NCR
-                    </Link>
+                    <Link href="/best-web-services-delhi-ncr" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Delhi NCR</Link>
                     <span>·</span>
-                    <Link href="/best-web-services-noida" className="hover:text-primary transition-colors duration-150 underline-offset-4 hover:underline">
-                        Noida
-                    </Link>
+                    <Link href="/best-web-services-noida" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Noida</Link>
                     <span>·</span>
-                    <Link href="/best-web-services-pune" className="hover:text-primary transition-colors duration-150 underline-offset-4 hover:underline">
-                        Pune
-                    </Link>
+                    <Link href="/best-web-services-bangalore" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Bangalore</Link>
                     <span>·</span>
-                    <Link href="/best-web-services-lucknow" className="hover:text-primary transition-colors duration-150 underline-offset-4 hover:underline">
-                        Lucknow
-                    </Link>
+                    <Link href="/best-web-services-pune" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Pune</Link>
                     <span>·</span>
-                    <Link href="/best-web-services-kanpur" className="hover:text-primary transition-colors duration-150 underline-offset-4 hover:underline">
-                        Kanpur
-                    </Link>
+                    <Link href="/best-web-services-chennai" className="hover:text-primary transition-colors underline-offset-4 hover:underline">Chennai</Link>
                     <span>·</span>
-                    <Link href="/web-development-agency-india" className="hover:text-primary transition-colors duration-150 underline-offset-4 hover:underline">
-                        Global &amp; India
-                    </Link>
+                    <Link href="/web-development-agency-india" className="hover:text-primary transition-colors underline-offset-4 hover:underline">All India</Link>
                 </div>
-                {/* Trust & Social Proof Badge */}
-                <div className="mt-3 flex items-center justify-center gap-2 text-xs font-mono tracking-widest text-foreground/60 uppercase">
-                    <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+
+                <div className="mt-4 inline-flex items-center justify-center gap-2 px-3.5 py-1.5 rounded-full border border-[#25D366]/25 bg-[#08100C]/80 text-[11px] font-mono tracking-widest text-emerald-300 uppercase">
+                    <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                     <span>AEMY Intelligence Labs · UDYAM-UP-43-0216729 Verified</span>
                 </div>
 
-                {/* Divider Line */}
-                <div className="w-20 h-[1px] bg-foreground/15 my-4" />
+                <div className="w-24 h-[1px] bg-[#C59B57]/25 my-4" />
 
-                {/* Metadata Row */}
-                <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-1 text-xs md:text-sm tracking-[0.2em] font-mono font-bold text-foreground/60 uppercase">
+                <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-1 text-xs tracking-[0.18em] font-mono font-bold text-foreground/65 uppercase">
                     <span>&copy; {new Date().getFullYear()} DUKAANMITRA STUDIO</span>
                     <span>·</span>
                     <a href="https://dukaanmitra.in" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors duration-150">
@@ -429,8 +281,7 @@ export default function ImmersiveFooter() {
                     </a>
                 </div>
 
-                {/* Legal Links */}
-                <div className="mt-2.5 flex items-center gap-5 text-xs md:text-sm font-mono font-bold text-foreground/50 uppercase tracking-widest">
+                <div className="mt-2.5 flex items-center gap-5 text-[11px] font-mono font-bold text-foreground/50 uppercase tracking-widest">
                     <Link href="/privacy" className="hover:text-primary transition-colors duration-150">Privacy</Link>
                     <span>|</span>
                     <Link href="/terms" className="hover:text-primary transition-colors duration-150">Terms</Link>

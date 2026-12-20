@@ -5,7 +5,6 @@ import "../src/index.css";
 import { Providers } from "@/components/Providers";
 import { AOSInit } from "@/components/AOSInit";
 import { LanguageProvider } from "@/context/LanguageContext";
-import ReferralBanner from "@/components/ReferralBanner";
 import { ThemeProvider } from "@/components/theme-provider";
 
 // Preload critical fonts for better performance
@@ -204,7 +203,6 @@ export default function RootLayout({
                     <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
                         <Providers>
                             <AOSInit />
-                            <ReferralBanner />
                             {children}
                         </Providers>
                     </ThemeProvider>
