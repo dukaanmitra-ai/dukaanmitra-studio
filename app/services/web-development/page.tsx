@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         url: "https://dukaanmitra.in/services/web-development/",
         images: [
             {
-                url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+                url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
                 alt: "DukaanMitra Web Development Services"
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Robust Engineering & Web Development | DukaanMitra",
         description: "Scale your digital footprint with high-velocity full-stack engineering, clean MVC architecture, and 100/100 Core Web Vitals.",
-        images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+        images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };
 

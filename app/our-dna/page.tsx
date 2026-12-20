@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         url: "https://dukaanmitra.in/our-dna/",
         images: [
             {
-                url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+                url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
                 alt: "DukaanMitra DNA and Process"
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Our DNA & Process | How DukaanMitra Creates Digital Excellence",
         description: "Discover DukaanMitra's unique approach to web development and digital design.",
-        images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+        images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };
 

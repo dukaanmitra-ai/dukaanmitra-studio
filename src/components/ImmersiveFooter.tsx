@@ -64,7 +64,7 @@ export default function ImmersiveFooter() {
 
         // Colors
         const isDark = resolvedTheme === "dark";
-        const pixelColor = isDark ? "rgba(37, 211, 102, 0.24)" : "rgba(21, 128, 61, 0.30)";
+        const pixelColor = isDark ? "rgba(197, 155, 87, 0.22)" : "rgba(197, 155, 87, 0.28)";
 
         // Generation vectors
         const cols = Math.ceil(W / BLOCK);

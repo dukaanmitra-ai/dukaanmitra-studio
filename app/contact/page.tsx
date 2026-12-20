@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         url: "https://dukaanmitra.in/contact/",
         images: [
             {
-                url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+                url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
                 alt: "Contact DukaanMitra Digital Agency"
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Contact DukaanMitra | Web Development Agency India",
         description: "Get in touch with India's leading web development agency for custom website design and development.",
-        images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+        images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };
 

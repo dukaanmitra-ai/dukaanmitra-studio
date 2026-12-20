@@ -8,25 +8,25 @@
     "theme_color": "#22c55e",
     "icons": [
         {
-            "src": "/mowglai-logo-new.jpg",
+            "src": "/brand-logo.svg",
             "sizes": "192x192",
             "type": "image/jpeg",
             "purpose": "any"
         },
         {
-            "src": "/mowglai-logo-new.jpg",
+            "src": "/brand-logo.svg",
             "sizes": "512x512",
             "type": "image/jpeg",
             "purpose": "any"
         },
         {
-            "src": "/mowglai-logo-new.jpg",
+            "src": "/brand-logo.svg",
             "sizes": "192x192",
             "type": "image/jpeg",
             "purpose": "maskable"
         },
         {
-            "src": "/mowglai-logo-new.jpg",
+            "src": "/brand-logo.svg",
             "sizes": "512x512",
             "type": "image/jpeg",
             "purpose": "maskable"

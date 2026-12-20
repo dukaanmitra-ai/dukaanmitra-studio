@@ -24,7 +24,7 @@ export const metadata: Metadata = {
         url: "https://dukaanmitra.in/services/database-solutions/",
         images: [
             {
-                url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+                url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
                 alt: "DukaanMitra Database Solutions"
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Data Intelligence & Database Solutions | DukaanMitra",
         description: "Enterprise database modeling, high-concurrency replication, and indestructible data security.",
-        images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+        images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };
 

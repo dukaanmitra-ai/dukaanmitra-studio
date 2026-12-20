@@ -29,56 +29,56 @@
 
 @layer base {
   :root {
-    /* DukaanMitra Studio / AEMY Brand Design Tokens (Obsidian, WhatsApp Emerald, Sovereign Gold) */
-    --background: 162 42% 4%;        /* Deep obsidian emerald: #060E0B */
-    --foreground: 150 20% 96%;       /* Crisp off-white: #F3F8F5 */
-    --primary: 142 70% 49%;          /* WhatsApp emerald action accent: #25D366 */
-    --primary-foreground: 162 55% 6%;/* Deep obsidian ink on emerald */
-    --secondary: 162 34% 8%;         /* Elevated obsidian surface: #0D1C17 */
-    --secondary-foreground: 43 96% 72%; /* Warm sovereign gold */
-    --card: 162 38% 6%;              /* Deep glassmorphism card: #091511 */
-    --card-foreground: 150 20% 96%;
-    --popover: 162 38% 6%;
-    --popover-foreground: 150 20% 96%;
-    --muted: 162 28% 13%;
-    --muted-foreground: 155 12% 70%;
-    --accent: 43 96% 56%;            /* Sovereign gold accent: #FBBF24 */
-    --accent-foreground: 162 55% 6%;
+    /* DukaanMitra Studio Modern Mercantile Tokens (Obsidian Ink, Mercantile Gold, WhatsApp Mint) */
+    --background: 220 20% 2%;        /* Mercantile Ink: #040507 */
+    --foreground: 0 0% 98%;          /* Crisp Paper White: #FAFAFA */
+    --primary: 142 70% 49%;          /* WhatsApp Mint: #25D366 */
+    --primary-foreground: 220 20% 3%;/* Obsidian Ink on mint */
+    --secondary: 220 22% 6%;         /* Elevated dark ledger card */
+    --secondary-foreground: 40 48% 56%; /* Mercantile Gold: #C59B57 */
+    --card: 220 20% 4%;              /* Deep obsidian ledger surface */
+    --card-foreground: 0 0% 98%;
+    --popover: 220 20% 4%;
+    --popover-foreground: 0 0% 98%;
+    --muted: 220 12% 13%;
+    --muted-foreground: 220 8% 68%;
+    --accent: 40 48% 56%;            /* Mercantile Gold accent: #C59B57 */
+    --accent-foreground: 220 20% 3%;
     --destructive: 0 84% 60%;
-    --destructive-foreground: 150 20% 96%;
-    --border: 155 32% 18%;           /* Emerald hairline border */
-    --input: 155 32% 18%;
-    --ring: 142 70% 49%;             /* Emerald focus ring */
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 14% 16%;           /* Crisp ledger hairline border */
+    --input: 220 14% 16%;
+    --ring: 40 48% 56%;              /* Mercantile Gold focus ring */
 
     --primary-rgb: 37, 211, 102;
-    --accent-rgb: 251, 191, 36;
-    --glass-bg: 9 21 17;
-    --glass-border: 37 211 102;
-    --gradient-candy: linear-gradient(135deg, hsl(142 70% 49%), hsl(199 89% 48%), hsl(43 96% 56%));
+    --accent-rgb: 197, 155, 87;
+    --glass-bg: 9 11 16;
+    --glass-border: 197 155 87;
+    --gradient-candy: linear-gradient(135deg, hsl(40 48% 56%), hsl(142 70% 49%), hsl(40 70% 70%));
   }
 
   .light {
-    --background: 150 33% 97%;       /* Clean mint-ivory store daylight background */
-    --foreground: 162 48% 8%;        /* Deep obsidian ink */
-    --primary: 142 72% 29%;          /* High-contrast emerald: #15803D */
-    --primary-foreground: 0 0% 100%;
-    --secondary: 146 38% 92%;        /* Soft mint surface */
-    --secondary-foreground: 162 48% 8%;
+    --background: 0 0% 98%;          /* Mercantile Paper White: #FAFAFA */
+    --foreground: 220 20% 4%;        /* Mercantile Ink Black */
+    --primary: 142 76% 36%;          /* Crisp WhatsApp Mint: #16A34A */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 40 25% 92%;         /* Soft parchment-gold tint */
+    --secondary-foreground: 220 20% 4%;
     --card: 0 0% 100%;
-    --card-foreground: 162 48% 8%;
+    --card-foreground: 220 20% 4%;
     --popover: 0 0% 100%;
-    --popover-foreground: 162 48% 8%;
-    --muted: 150 20% 90%;
-    --muted-foreground: 162 24% 34%;
-    --accent: 38 92% 44%;            /* Rich gold-amber */
+    --popover-foreground: 220 20% 4%;
+    --muted: 60 5% 90%;
+    --muted-foreground: 220 5% 45%;
+    --accent: 40 48% 48%;            /* Mercantile Gold */
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84% 52%;
     --destructive-foreground: 0 0% 100%;
-    --border: 155 24% 82%;
-    --input: 155 24% 82%;
-    --ring: 142 72% 29%;
-    --primary-rgb: 21, 128, 61;
-    --accent-rgb: 217, 119, 6;
+    --border: 220 8% 85%;
+    --input: 220 8% 85%;
+    --ring: 40 48% 48%;
+    --primary-rgb: 22, 163, 74;
+    --accent-rgb: 197, 155, 87;
   }
 
   /* Minimal Style Core */

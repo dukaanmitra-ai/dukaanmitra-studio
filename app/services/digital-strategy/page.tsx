@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://dukaanmitra.in/services/digital-strategy/",
         images: [
             {
-                url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+                url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
                 alt: "DukaanMitra Digital Strategy Services"
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Global Reach & Digital Strategy | DukaanMitra",
         description: "Engineer your global digital footprint with international SEO, localized edge architectures, and cross-border conversion funnels.",
-        images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+        images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };
 

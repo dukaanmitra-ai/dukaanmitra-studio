@@ -14,32 +14,17 @@ import {
 export function resolveSector(input: OnboardingInput): string {
     const text = `${input.businessSector} ${input.customSectorDescription || ''} ${input.businessName}`.toLowerCase();
 
-    if (text.includes('dental') || text.includes('doctor') || text.includes('clinic') || text.includes('hospital') || text.includes('medic') || text.includes('health')) {
-        return 'healthcare';
+    if (text.includes('jewel') || text.includes('gold') || text.includes('silver') || text.includes('munim') || text.includes('erp') || text.includes('restaurant') || text.includes('cafe') || text.includes('course') || text.includes('agency') || text.includes('gst')) {
+        return 'retail-erp';
     }
-    if (text.includes('gym') || text.includes('fitness') || text.includes('workout') || text.includes('trainer') || text.includes('crossfit')) {
-        return 'gym';
+    if (text.includes('solar') || text.includes('interior') || text.includes('construction') || text.includes('salon') || text.includes('pet') || text.includes('trader') || text.includes('wholesale') || text.includes('estate') || text.includes('clinic')) {
+        return 'client-stores';
     }
-    if (text.includes('yoga') || text.includes('wellness') || text.includes('spa') || text.includes('meditation') || text.includes('retreat')) {
-        return 'yoga';
-    }
-    if (text.includes('school') || text.includes('college') || text.includes('coaching') || text.includes('academy') || text.includes('tutor') || text.includes('course') || text.includes('education')) {
-        return 'school';
-    }
-    if (text.includes('estate') || text.includes('property') || text.includes('builder') || text.includes('apartment') || text.includes('architect') || text.includes('interior')) {
-        return 'real-estate';
-    }
-    if (text.includes('restaurant') || text.includes('cafe') || text.includes('food') || text.includes('dining') || text.includes('bakery') || text.includes('burger') || text.includes('kitchen')) {
-        return 'restaurant';
-    }
-    if (text.includes('shop') || text.includes('store') || text.includes('product') || text.includes('ecom') || text.includes('fashion') || text.includes('clothing') || text.includes('gadget')) {
-        return 'ecommerce';
-    }
-    if (text.includes('portfolio') || text.includes('agency') || text.includes('freelance') || text.includes('developer') || text.includes('photographer') || text.includes('consultant')) {
-        return 'portfolio';
+    if (text.includes('ai') || text.includes('agent') || text.includes('mcp') || text.includes('security') || text.includes('finops') || text.includes('github') || text.includes('open')) {
+        return 'ai-open-core';
     }
 
-    return input.businessSector !== 'other' && allTemplates[input.businessSector] ? input.businessSector : 'portfolio';
+    return allTemplates[input.businessSector] ? input.businessSector : 'msme-os';
 }
 
 function templateToMatchedInfo(t: Template, sector: string, score: number, reasons: string[]): MatchedTemplateInfo {
@@ -223,13 +208,13 @@ export function generateWebsiteBlueprint(sector: string, businessName: string): 
 
 export function analyzeClientOnboarding(input: OnboardingInput): OnboardingAnalysisResult {
     const sectorKey = resolveSector(input);
-    const sectorTemplates = allTemplates[sectorKey] || allTemplates['portfolio'] || [];
+    const sectorTemplates = allTemplates[sectorKey] || allTemplates['msme-os'] || [];
 
     const primaryT = sectorTemplates[0] || {
-        id: 'port-1',
-        title: 'Creative Agency',
-        description: 'Bold agency site with modern aesthetics.',
-        features: ['Responsive', 'Modern Design', 'Lead Capture'],
+        id: 'mitra-os',
+        title: 'MitraOS & DukaanMitra Core',
+        description: 'WhatsApp-first Retail OS & Ledger for Bharat MSMEs.',
+        features: ['WhatsApp Ingress', 'Double-Entry Ledger', 'UPI QR Ready'],
         structure: 'Multi Page',
         type: 'Full Website'
     } as Template;

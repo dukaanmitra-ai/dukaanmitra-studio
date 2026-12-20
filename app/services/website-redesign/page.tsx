@@ -24,7 +24,7 @@ export const metadata: Metadata = {
         url: "https://dukaanmitra.in/services/website-redesign/",
         images: [
             {
-                url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+                url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
                 alt: "DukaanMitra Website Redesign Services"
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Website Redesign & Digital Evolution | DukaanMitra",
         description: "Upgrade your legacy web presence with modern UI/UX, sub-second speed, and unbreakable security.",
-        images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+        images: ["https://dukaanmitra.in/brand-logo.svg"],
     },
 };
 

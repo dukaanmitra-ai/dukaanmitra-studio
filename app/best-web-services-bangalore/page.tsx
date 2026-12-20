@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         url: "https://dukaanmitra.in/best-web-services-bangalore/",
         siteName: "DukaanMitra",
         images: [{
-            url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+            url: "https://dukaanmitra.in/brand-logo.svg",
             width: 1200,
             height: 1200,
             alt: "Best Web Services in Bangalore - DukaanMitra"

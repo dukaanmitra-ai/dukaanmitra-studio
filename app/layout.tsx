@@ -63,7 +63,7 @@ export const metadata: Metadata = {
         description: "WhatsApp-first retail systems, Dukan Doctor kits (from ₹1,199), DukaanMitra Munim Jewellery ERP, and 40+ instant-deploy templates engineered by AEMY Intelligence Labs.",
         siteName: "DukaanMitra Studio",
         images: [{
-            url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+            url: "https://dukaanmitra.in/brand-logo.svg",
             width: 1200,
             height: 1200,
             alt: "DukaanMitra Studio — Bharat MSME OS & AEMY Intelligence Labs"
@@ -74,15 +74,15 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "DukaanMitra Studio — Bharat MSME OS, Jewellery ERP & AI Systems",
         description: "Built in Kanpur for Bharat MSMEs: WhatsApp Munim, Jewellery Live-Rate Storefronts, Dukan Doctor Kits (₹1,199–₹2,499) & AI Automation.",
-        images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+        images: ["https://dukaanmitra.in/brand-logo.svg"],
         creator: "@dukaanmitra",
     },
     icons: {
         icon: [
-            { url: "/mowglai-logo-new.jpg", type: "image/jpeg", sizes: "any" }
+            { url: "/brand-logo.svg", type: "image/jpeg", sizes: "any" }
         ],
         apple: [
-            { url: "/mowglai-logo-new.jpg", sizes: "180x180", type: "image/jpeg" }
+            { url: "/brand-logo.svg", sizes: "180x180", type: "image/jpeg" }
         ],
     },
     manifest: "/site.webmanifest",
@@ -238,8 +238,8 @@ export default function RootLayout({
                                         "name": "DukaanMitra Digital Agency",
                                         "alternateName": ["DukaanMitra Web Services", "DukaanMitra Web Development NCR", "DukaanMitra Technologies"],
                                         "url": "https://dukaanmitra.in",
-                                        "logo": "https://dukaanmitra.in/logo1.png",
-                                        "image": "https://dukaanmitra.in/logo1.png",
+                                        "logo": "https://dukaanmitra.in/brand-logo.svg",
+                                        "image": "https://dukaanmitra.in/brand-logo.svg",
                                         "priceRange": "₹5,000 - ₹50,000+ / $55 - $599+",
                                         "currenciesAccepted": "INR, USD, EUR, GBP",
                                         "paymentAccepted": "Cash, Credit Card, Debit Card, UPI, Net Banking, Razorpay, Stripe",

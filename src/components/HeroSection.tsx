@@ -9,24 +9,24 @@ import { ArrowRight, ScanLine } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const box1Images = [
-    "/images/templates/portfolio/port1-1.webp",
-    "/images/templates/portfolio/port2-2.webp",
-    "/images/templates/real-estate/re1-1.webp",
-    "/images/templates/real-estate/re2-2.webp",
+    "/images/systems/mitra-os.svg",
+    "/images/systems/munim-erp.svg",
+    "/images/systems/dukan-doctor.svg",
+    "/images/systems/aemy-ai-suite.svg",
 ];
 
 const box2Images = [
-    "/images/templates/yoga/yoga1-1.webp",
-    "/images/templates/yoga/yoga4-3.webp",
-    "/images/templates/gym/gym1-1.webp",
-    "/images/templates/gym/gym3-2.webp",
+    "/images/systems/tap-solar.svg",
+    "/images/systems/pets-janu.svg",
+    "/images/systems/banke-bihari.svg",
+    "/images/systems/kanha-interiors.svg",
 ];
 
 const box4Images = [
-    "/images/templates/school/school2-3.webp",
-    "/images/templates/school/school1-1.webp",
-    "/images/templates/ecommerce/ecom1-1.webp",
-    "/images/templates/ecommerce/ecom2-3.webp",
+    "/images/systems/tulika-salon.svg",
+    "/images/systems/agency-rest-os.svg",
+    "/images/systems/munim-erp.svg",
+    "/images/systems/mitra-os.svg",
 ];
 
 import { useNetwork } from "@/context/NetworkContext";

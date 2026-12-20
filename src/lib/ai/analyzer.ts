@@ -89,11 +89,11 @@ export function analyzeCompetitorUrl(rawUrl: string): CompetitorAnalysisResult {
     const sector = detectSectorFromUrlOrText(cleanUrl + ' ' + domain);
     const domainNameCapitalized = domain.split('.')[0].charAt(0).toUpperCase() + domain.split('.')[0].slice(1);
 
-    const templatesForSector = allTemplates[sector] || allTemplates['portfolio'] || [];
+    const templatesForSector = allTemplates[sector] || allTemplates['msme-os'] || [];
     const matchedT = templatesForSector[0] || ({
-        id: 'port-1',
-        title: 'Creative Agency',
-        features: ['Modern Next.js', 'Sub-second LCP', 'Lead Form']
+        id: 'mitra-os',
+        title: 'MitraOS & DukaanMitra Core',
+        features: ['WhatsApp Ingress', 'Sub-second LCP', 'UPI + GST Ledger']
     } as Template);
 
     const detectedSections = [

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         url: "https://dukaanmitra.in/catalogue/",
         images: [
             {
-                url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+                url: "https://dukaanmitra.in/brand-logo.svg",
                 width: 1200,
                 height: 1200,
                 alt: "DukaanMitra Official Business Catalogue"
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "Official Business Catalogue | DukaanMitra Digital Agency",
         description: "Explore what we do, our proven client platforms like More Interior, and how we function.",
-        images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+        images: ["https://dukaanmitra.in/brand-logo.svg"],
     }
 };
 

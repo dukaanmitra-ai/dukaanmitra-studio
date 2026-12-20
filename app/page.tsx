@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "DukaanMitra Studio",
     images: [
       {
-        url: "https://dukaanmitra.in/mowglai-logo-new.jpg",
+        url: "https://dukaanmitra.in/brand-logo.svg",
         width: 1200,
         height: 1200,
         alt: "DukaanMitra Studio — Bharat MSME OS & AEMY Intelligence Labs"
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "DukaanMitra Studio — Bharat MSME OS, Jewellery ERP & AI Systems",
     description: "WhatsApp-first retail storefronts, Jewellery live-rate ERP, and Dukan Doctor starter kits (₹1,199–₹2,499) by AEMY Intelligence Labs.",
-    images: ["https://dukaanmitra.in/mowglai-logo-new.jpg"],
+    images: ["https://dukaanmitra.in/brand-logo.svg"],
     creator: "@dukaanmitra",
     site: "@dukaanmitra",
   },
@@ -63,7 +63,7 @@ const jsonLdWebPage = {
   "name": "DukaanMitra - Best Web Services in NCR, Delhi, Noida & Kanpur",
   "description": "Premium web development and digital agency delivering the best web services in NCR, Delhi, Noida, and Kanpur. Specializing in Next.js, React, 3D websites, and AI-driven growth starting at ₹1,499 INR (Starter Kits & Storefronts).",
   "url": "https://dukaanmitra.in/",
-  "image": "https://dukaanmitra.in/mowglai-logo-new.jpg",
+  "image": "https://dukaanmitra.in/brand-logo.svg",
   "provider": {
     "@type": "Organization",
     "name": "DukaanMitra Digital Agency",

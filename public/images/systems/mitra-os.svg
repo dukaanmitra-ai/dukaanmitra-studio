@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#06070B"/>
+  <rect x="16" y="16" width="768" height="418" rx="24" fill="#0A0D12" stroke="#25D366" stroke-opacity="0.28" stroke-width="2"/>
+  <circle cx="710" cy="80" r="140" fill="#25D366" fill-opacity="0.08"/>
+  <rect x="40" y="42" width="180" height="30" rx="15" fill="#25D366" fill-opacity="0.18"/>
+  <text x="58" y="62" fill="#25D366" font-family="ui-monospace,monospace" font-size="13" font-weight="700" letter-spacing="1.5">FLAGSHIP CORE</text>
+  <text x="40" y="142" fill="#FAFAFA" font-family="system-ui,sans-serif" font-size="36" font-weight="800">MitraOS &amp; DukaanMitra Core</text>
+  <text x="40" y="185" fill="#A1A1AA" font-family="system-ui,sans-serif" font-size="20">WhatsApp-First Bharat Retail OS</text>
+  <line x1="40" y1="225" x2="760" y2="225" stroke="#27272A" stroke-width="1"/>
+  <text x="40" y="268" fill="#C59B57" font-family="ui-monospace,monospace" font-size="14" letter-spacing="2">AEMY INTELLIGENCE LABS · UDYAM-UP-43-0216729</text>
+  
+    <g transform="translate(40, 295)">
+      <rect width="225" height="62" rx="12" fill="#0F131A" stroke="#25D366" stroke-opacity="0.35"/>
+      <text x="18" y="38" fill="#FAFAFA" font-family="ui-monospace,monospace" font-size="16" font-weight="700">Voice -> Ledger</text>
+    </g>
+    <g transform="translate(285, 295)">
+      <rect width="225" height="62" rx="12" fill="#0F131A" stroke="#25D366" stroke-opacity="0.35"/>
+      <text x="18" y="38" fill="#FAFAFA" font-family="ui-monospace,monospace" font-size="16" font-weight="700">12+ Indic Dialects</text>
+    </g>
+    <g transform="translate(530, 295)">
+      <rect width="225" height="62" rx="12" fill="#0F131A" stroke="#25D366" stroke-opacity="0.35"/>
+      <text x="18" y="38" fill="#FAFAFA" font-family="ui-monospace,monospace" font-size="16" font-weight="700">Deterministic Sync</text>
+    </g>
+  <text x="40" y="405" fill="#71717A" font-family="ui-monospace,monospace" font-size="14">BUILT BY 1NSHARMA / DUKAANMITRA  ·  ₹2,499</text>
+</svg>

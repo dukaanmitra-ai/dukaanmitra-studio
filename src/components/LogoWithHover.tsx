@@ -46,7 +46,7 @@ export default function LogoWithHover({
                 style={{ width: iconSize, height: iconSize }}
             >
                 <Image
-                    src="/logo2.webp"
+                    src="/brand-logo.svg"
                     alt="DukaanMitra logo"
                     fill
                     className="object-cover"
@@ -75,15 +75,15 @@ export default function LogoWithHover({
                         className="overflow-hidden flex flex-col ml-3"
                     >
                         <span
-                            className="text-xl md:text-2xl font-display font-black text-[#F5D061] tracking-[0.15em] leading-none whitespace-nowrap"
+                            className="text-xl md:text-2xl font-display font-black text-[#C59B57] tracking-[0.15em] leading-none whitespace-nowrap"
                             style={{
-                                textShadow: "0 0 12px rgba(245,208,97,0.5)",
+                                textShadow: "0 0 12px rgba(197,155,87,0.45)",
                             }}
                         >
                             DUKAANMITRA
                         </span>
-                        <span className="font-body text-[8px] md:text-[9px] text-[#22c55e] tracking-[0.3em] uppercase font-bold mt-1 whitespace-nowrap">
-                            Digital Agency
+                        <span className="font-body text-[8px] md:text-[9px] text-[#25D366] tracking-[0.28em] uppercase font-bold mt-1 whitespace-nowrap">
+                            MitraOS · AEMY Labs
                         </span>
                     </motion.div>
                 )}

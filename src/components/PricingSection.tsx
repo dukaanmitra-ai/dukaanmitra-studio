@@ -79,11 +79,11 @@ const PricingSection = () => {
                 "relative p-10 md:p-12 glass-card border transition-all duration-400 hover:-translate-y-4 group flex flex-col h-full overflow-hidden",
                 plan.popular
                   ? (isDark
-                    ? "bg-[#0B1713]/95 border-primary shadow-[0_0_50px_rgba(var(--primary-rgb),0.3)]"
-                    : "bg-primary/5 border-primary/40 shadow-[0_0_50px_rgba(var(--primary-rgb),0.1)]")
+                    ? "bg-[#090B10]/95 border-[#C59B57] shadow-[0_0_50px_rgba(197,155,87,0.22)]"
+                    : "bg-primary/5 border-[#C59B57]/50 shadow-[0_0_50px_rgba(197,155,87,0.12)]")
                   : (isDark
-                    ? "bg-[#0B1713]/95 border-primary/20"
-                    : "bg-background/40 border-primary/20")
+                    ? "bg-[#090B10]/95 border-zinc-800"
+                    : "bg-background/70 border-zinc-200")
               )}
             >
               {/* Colored Glow Effects */}

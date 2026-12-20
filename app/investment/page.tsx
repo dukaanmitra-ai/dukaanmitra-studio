@@ -372,7 +372,7 @@ function InvestmentContent() {
                     subscription_id: data.subscription_id,
                     name: "DukaanMitra Care Plans",
                     description: plan.name,
-                    image: "/mowglai-logo-light.png",
+                    image: "/brand-logo.svg",
                     notes: {
                         plan: plan.name,
                         category: "care",

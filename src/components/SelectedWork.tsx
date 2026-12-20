@@ -10,51 +10,51 @@ import { useLanguage } from "@/context/LanguageContext";
 const projects = [
     {
         id: 1,
-        title: "Clarity Cartel",
-        category: "Strategic Business Consultancy",
-        image: "/assets/projects/clarity-cartel.png",
-        description: "A professional consultancy platform delivering actionable business strategies.",
-        link: "https://clarity-cartel.vercel.app/"
+        title: "MitraOS & DukaanMitra",
+        category: "WhatsApp Retail OS",
+        image: "/images/systems/mitra-os.svg",
+        description: "WhatsApp-first Hindi/Hinglish Retail OS, voice-note intent parser, and deterministic ledger for Indian Kirana & MSMEs.",
+        link: "https://dukaanmitra.in/"
     },
     {
         id: 2,
-        title: "iElevate",
-        category: "Business Growth & Coaching",
-        image: "/assets/projects/ielevate.png",
-        description: "A comprehensive platform for professional development and business scaling.",
-        link: "https://www.ielevate.in/"
+        title: "DukaanMitra Munim ERP",
+        category: "Jewellery & GST ERP",
+        image: "/images/systems/munim-erp.svg",
+        description: "Live 24K/22K/18K gold & 999/925 silver rate calculator, 3% GST double-entry khata, girvi ledger & dynamic UPI QR.",
+        link: "/previews/munim-erp.html"
     },
     {
         id: 3,
-        title: "DukaanMitra (MitraOS)",
-        category: "WhatsApp Retail OS",
-        image: "/assets/projects/jayhawk.webp",
-        description: "WhatsApp-first digital khata and AI Munim for Indian Kirana & MSME stores.",
-        link: "https://dukaanmitra.vercel.app/"
+        title: "Dukan Doctor Starter Packs",
+        category: "MSME Cashflow Engine",
+        image: "/images/systems/dukan-doctor.svg",
+        description: "18 active retail SKUs and 3 turnkey shop kits: Daily Packing (₹1,199), Counter Setup (₹1,499) & New Shop (₹2,499).",
+        link: "/previews/dukan-doctor.html"
     },
     {
         id: 4,
-        title: "More Interior",
-        category: "Interior Design Studio",
-        image: "/assets/projects/more-interior.webp",
-        description: "An immersive portfolio showcasing exquisite living spaces.",
-        link: "https://moreinterior.in/"
+        title: "TapSolar (Solar Hub & Wallet)",
+        category: "CleanTech & PM Surya Ghar",
+        image: "/images/systems/tap-solar.svg",
+        description: "Rooftop solar marketplace and P2P solar credit wallet with PM Surya Ghar kW & subsidy estimator.",
+        link: "/previews/tap-solar.html"
     },
     {
         id: 5,
-        title: "True Ratings",
-        category: "Movie & TV Ratings Platform",
-        image: "/assets/projects/true-ratings.png",
-        description: "A comprehensive database for tracking movie and TV show ratings, similar to IMDb.",
-        link: "https://true-ratings.vercel.app/"
+        title: "Kanha Construction & Interiors",
+        category: "Architecture & Interiors",
+        image: "/images/systems/kanha-interiors.svg",
+        description: "Turnkey commercial construction & interior showcase engineered for local Google visibility and site inquiries.",
+        link: "https://kanha-construction-interiors.vercel.app"
     },
     {
         id: 6,
-        title: "Kanha Construction & Interiors",
-        category: "Architecture & Interiors",
-        image: "/assets/projects/realty-xperts.svg",
-        description: "Commercial construction & interior design showcase built for local SEO and lead conversion.",
-        link: "https://kanha-construction-interiors.vercel.app"
+        title: "1nsharma-labs AI & FinOps Stack",
+        category: "Open-Core AI Infrastructure",
+        image: "/images/systems/aemy-ai-suite.svg",
+        description: "PromptArmor, TokenArmor, DroidArmor, SecretArmor, SlashGraph & OmniMCP — built in Kanpur under Apache-2.0 / MIT.",
+        link: "https://1nsharma-labs.github.io/1nsharma-labs/"
     }
 ];
 

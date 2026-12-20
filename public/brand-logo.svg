@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="100%" stop-color="#040507"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="90" y1="80" x2="420" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C585"/>
+      <stop offset="55%" stop-color="#C59B57"/>
+      <stop offset="100%" stop-color="#9A7234"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#ink)"/>
+  <rect x="18" y="18" width="476" height="476" rx="100" stroke="url(#gold)" stroke-width="6" stroke-opacity="0.45"/>
+  <!-- Mercantile Prism Shopfront Frame -->
+  <path d="M128 158L256 96L384 158V354L256 416L128 354V158Z" stroke="url(#gold)" stroke-width="14" stroke-linejoin="round" fill="#0F131A"/>
+  <!-- Stylized D + Ledger Bar Monogram -->
+  <path d="M190 176H252C306 176 340 208 340 256C340 304 306 336 252 336H190V176Z" stroke="#FAFAFA" stroke-width="26" stroke-linejoin="round"/>
+  <path d="M236 232H290" stroke="#C59B57" stroke-width="20" stroke-linecap="round"/>
+  <!-- WhatsApp Mint Live Status Spark -->
+  <circle cx="386" cy="126" r="24" fill="#25D366"/>
+  <circle cx="386" cy="126" r="34" stroke="#25D366" stroke-width="4" stroke-opacity="0.4"/>
+</svg>
