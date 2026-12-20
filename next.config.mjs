@@ -6,7 +6,11 @@ const withBundleAnalyzer = bundleAnalyzer({
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    output: process.env.NEXT_OUTPUT === 'standalone' ? 'standalone' : 'export',
+    output: process.env.VERCEL
+        ? undefined
+        : process.env.NEXT_OUTPUT === 'standalone'
+            ? 'standalone'
+            : 'export',
     trailingSlash: true,
     images: {
         unoptimized: true,
