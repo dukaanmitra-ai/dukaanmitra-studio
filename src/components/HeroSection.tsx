@@ -262,7 +262,7 @@ const HeroSection = () => {
                             className="relative aspect-[16/10] w-[24%] lg:w-[14vw] rounded-xl border border-[#C59B57]/35 overflow-hidden shadow-[0_18px_40px_rgba(0,0,0,0.45)] bg-[#090D12] pointer-events-auto z-10 transform-gpu"
                             style={slideshowStyle}
                         >
-                            <AnimatePresence mode="wait" initial={false}>
+                            <AnimatePresence initial={false}>
                                 <motion.div
                                     key={box1Images[slideIndex]}
                                     initial={{ opacity: 0, scale: 1.06 }}
@@ -292,7 +292,7 @@ const HeroSection = () => {
                             className="relative aspect-[16/10] w-[24%] lg:w-[14vw] rounded-xl border border-[#25D366]/35 overflow-hidden shadow-[0_18px_40px_rgba(0,0,0,0.45)] bg-[#090D12] pointer-events-auto z-10 transform-gpu"
                             style={slideshowStyle}
                         >
-                            <AnimatePresence mode="wait" initial={false}>
+                            <AnimatePresence initial={false}>
                                 <motion.div
                                     key={box2Images[slideIndex]}
                                     initial={{ opacity: 0, scale: 1.06 }}
@@ -337,7 +337,7 @@ const HeroSection = () => {
                                 className="relative aspect-[16/10] w-[18%] lg:w-[11vw] rounded-xl border border-[#C59B57]/35 overflow-hidden shadow-[0_18px_40px_rgba(0,0,0,0.45)] bg-[#090D12] pointer-events-auto z-10 transform-gpu"
                                 style={slideshowStyle}
                             >
-                                <AnimatePresence mode="wait" initial={false}>
+                                <AnimatePresence initial={false}>
                                     <motion.div
                                         key={box4Images[slideIndex]}
                                         initial={{ opacity: 0, scale: 1.06 }}
@@ -378,7 +378,7 @@ const HeroSection = () => {
                             className="relative aspect-[16/10] w-[48vw] rounded-xl border border-[#C59B57]/35 overflow-hidden shadow-[0_10px_24px_rgba(0,0,0,0.35)] bg-[#090D12] transform-gpu z-10"
                             style={slideshowStyle}
                         >
-                            <AnimatePresence mode="wait" initial={false}>
+                            <AnimatePresence initial={false}>
                                 <motion.div
                                     key={box1Images[slideIndex]}
                                     initial={{ opacity: 0 }}
@@ -464,7 +464,7 @@ const HeroSection = () => {
                                 className="relative aspect-[16/10] w-[32vw] rounded-lg border border-[#C59B57]/30 overflow-hidden shadow-[0_10px_20px_rgba(0,0,0,0.25)] bg-[#090D12] transform-gpu z-10"
                                 style={slideshowStyle}
                             >
-                                <AnimatePresence mode="wait" initial={false}>
+                                <AnimatePresence initial={false}>
                                     <motion.div
                                         key={box4Images[slideIndex]}
                                         initial={{ opacity: 0 }}
